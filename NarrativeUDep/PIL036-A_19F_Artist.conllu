@@ -1,0 +1,1508 @@
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 1
+1	all	_	_	RB	_	3	advmod	_	_
+2	right	_	_	RB	_	3	advmod	_	_
+3	back	_	_	RB	_	0	ROOT	_	_
+4	again	_	_	RB	_	3	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 2
+1	um	_	_	UH	_	0	ROOT	_	_
+2	okay	_	_	UH	_	1	discourse	_	_
+3	so	_	_	RB	_	6	advmod	_	_
+4	Pingu	_	_	NNP	_	6	nsubj	_	_
+5	he	_	_	PRP	_	6	nsubj	_	_
+6	has	_	_	VBZ	_	2	parataxis	_	_
+7	canvas	_	_	NN	_	6	obj	_	_
+8	in	_	_	IN	_	9	case	_	_
+9	hand	_	_	NN	_	7	nmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 3
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	walking	_	_	VBG	_	0	ROOT	_	_
+4	to	_	_	TO	_	7	case	_	_
+5	his	_	_	PRP$	_	7	nmod:poss	_	_
+6	little	_	_	JJ	_	7	amod	_	_
+7	shed	_	_	NN	_	3	obl	_	_
+8	it	_	_	PRP	_	9	expl	_	_
+9	looks	_	_	VBZ	_	3	parataxis	_	_
+10	like	_	_	IN	_	14	mark	_	_
+11	opens	_	_	VBZ	_	10	fixed	_	_
+12	the	_	_	DT	_	13	det	_	_
+13	door	_	_	NN	_	14	nsubj	_	_
+14	marches	_	_	VBZ	_	9	advcl	_	_
+15	on	_	_	RB	_	14	advmod	_	_
+16	in	_	_	RB	_	14	obl	_	_
+17	you	_	_	PRP	_	18	nsubj	_	_
+18	know	_	_	VBP	_	9	parataxis	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 4
+1	he	_	_	PRP	_	4	nsubj	_	_
+2	’s	_	_	VBZ	_	4	aux	_	_
+3	just	_	_	RB	_	4	advmod	_	_
+4	going	_	_	VBG	_	0	ROOT	_	_
+5	around	_	_	RB	_	4	advmod	_	_
+6	trying	_	_	VBG	_	4	advcl	_	_
+7	to	_	_	TO	_	8	mark	_	_
+8	find	_	_	VB	_	6	xcomp	_	_
+9	different	_	_	JJ	_	10	amod	_	_
+10	things	_	_	NNS	_	8	obj	_	_
+11	to	_	_	TO	_	12	mark	_	_
+12	use	_	_	VB	_	10	acl	_	_
+13	finds	_	_	VBZ	_	4	parataxis	_	_
+14	his	_	_	PRP$	_	15	nmod:poss	_	_
+15	sled	_	_	NN	_	13	obj	_	_
+16	puts	_	_	VBZ	_	13	parataxis	_	_
+17	his	_	_	PRP$	_	18	nmod:poss	_	_
+18	paper	_	_	NN	_	16	obj	_	_
+19	on	_	_	IN	_	21	case	_	_
+20	his	_	_	PRP$	_	21	nmod:poss	_	_
+21	sled	_	_	NN	_	16	obl	_	_
+22	goes	_	_	VBZ	_	4	parataxis	_	_
+23	into	_	_	IN	_	26	case	_	_
+24	his	_	_	PRP$	_	26	nmod:poss	_	_
+25	little	_	_	JJ	_	26	amod	_	_
+26	chest	_	_	NN	_	22	obl	_	_
+27	looking	_	_	VBG	_	22	advcl	_	_
+28	around	_	_	RB	_	27	advmod	_	_
+29	digging	_	_	VBG	_	27	advcl	_	_
+30	around	_	_	RB	_	29	advmod	_	_
+31	trying	_	_	VBG	_	27	advcl	_	_
+32	to	_	_	TO	_	33	mark	_	_
+33	find	_	_	VB	_	31	xcomp	_	_
+34	something	_	_	NN	_	33	obj	_	_
+35	or	_	_	CC	_	38	cc	_	_
+36	maybe	_	_	RB	_	38	advmod	_	_
+37	just	_	_	RB	_	38	advmod	_	_
+38	looking	_	_	VBG	_	27	conj	_	_
+39	for	_	_	IN	_	40	case	_	_
+40	something	_	_	NN	_	38	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 5
+1	but	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	finds	_	_	VBZ	_	0	ROOT	_	_
+4	what	_	_	WP	_	7	obl	_	_
+5	he	_	_	PRP	_	7	nsubj	_	_
+6	’s	_	_	VBZ	_	7	aux	_	_
+7	looking	_	_	VBG	_	3	ccomp	_	_
+8	for	_	_	IN	_	7	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 6
+1	and	_	_	CC	_	6	cc	_	_
+2	it	_	_	PRP	_	6	nsubj	_	_
+3	is	_	_	VBZ	_	6	cop	_	_
+4	a	_	_	DT	_	6	det	_	_
+5	big	_	_	JJ	_	6	amod	_	_
+6	suitcase	_	_	NN	_	0	ROOT	_	_
+7	opens	_	_	VBZ	_	6	csubj	_	_
+8	it	_	_	PRP	_	7	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 7
+1	oh	_	_	UH	_	3	discourse	_	_
+2	my	_	_	UH	_	3	nmod:poss	_	_
+3	gosh	_	_	UH	_	10	discourse	_	_
+4	and	_	_	CC	_	10	cc	_	_
+5	it	_	_	PRP	_	10	nsubj	_	_
+6	is	_	_	VBZ	_	10	cop	_	_
+7	all	_	_	PDT	_	10	det:predet	_	_
+8	his	_	_	PRP$	_	10	nmod:poss	_	_
+9	paint	_	_	NN	_	10	compound	_	_
+10	stuff	_	_	NN	_	0	ROOT	_	_
+11	perfect	_	_	JJ	_	10	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 8
+1	he	_	_	PRP	_	4	nsubj	_	_
+2	’s	_	_	VBZ	_	4	cop	_	_
+3	so	_	_	RB	_	4	advmod	_	_
+4	happy	_	_	JJ	_	0	ROOT	_	_
+5	about	_	_	IN	_	6	case	_	_
+6	it	_	_	PRP	_	4	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 9
+1	so	_	_	RB	_	3	advmod	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	puts	_	_	VBZ	_	0	ROOT	_	_
+4	it	_	_	PRP	_	3	obj	_	_
+5	on	_	_	IN	_	7	case	_	_
+6	his	_	_	PRP$	_	7	nmod:poss	_	_
+7	sled	_	_	NN	_	3	obl	_	_
+8	of	_	_	RB	_	3	discourse	_	_
+9	course	_	_	RB	_	8	fixed	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 10
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	grabs	_	_	VBZ	_	0	ROOT	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	rope	_	_	NN	_	4	obj	_	_
+7	for	_	_	IN	_	9	case	_	_
+8	the	_	_	DT	_	9	det	_	_
+9	sled	_	_	NN	_	6	nmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 11
+1	and	_	_	CC	_	4	cc	_	_
+2	he	_	_	PRP	_	4	nsubj	_	_
+3	’s	_	_	VBZ	_	4	aux	_	_
+4	pulling	_	_	VBG	_	0	ROOT	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	sled	_	_	NN	_	4	obj	_	_
+7	around	_	_	RB	_	4	advmod	_	_
+8	so	_	_	IN	_	12	mark	_	_
+9	that	_	_	IN	_	8	fixed	_	_
+10	he	_	_	PRP	_	12	nsubj	_	_
+11	can	_	_	MD	_	12	aux	_	_
+12	get	_	_	VB	_	4	advcl	_	_
+13	more	_	_	JJR	_	12	obj	_	_
+14	of	_	_	IN	_	16	case	_	_
+15	the	_	_	DT	_	16	det	_	_
+16	things	_	_	NNS	_	13	obl	_	_
+17	that	_	_	WDT	_	19	obj	_	_
+18	he	_	_	PRP	_	19	nsubj	_	_
+19	needs	_	_	VBZ	_	16	acl:relcl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 12
+1	like	_	_	UH	_	3	discourse	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	needs	_	_	VBZ	_	0	ROOT	_	_
+4	his	_	_	PRP$	_	5	nmod:poss	_	_
+5	easel	_	_	NN	_	3	obj	_	_
+6	throws	_	_	VBZ	_	3	conj	_	_
+7	his	_	_	PRP$	_	8	nmod:poss	_	_
+8	easel	_	_	NN	_	6	obj	_	_
+9	on	_	_	IN	_	11	case	_	_
+10	the	_	_	DT	_	11	det	_	_
+11	sled	_	_	NN	_	6	obl	_	_
+12	of	_	_	IN	_	16	advmod	_	_
+13	course	_	_	NN	_	12	fixed	_	_
+14	um	_	_	UH	_	16	discourse	_	_
+15	his	_	_	PRP$	_	16	nmod:poss	_	_
+16	hat	_	_	NN	_	6	parataxis	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 13
+1	oh	_	_	UH	_	3	discourse	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	noot	_	_	VB	_	0	ROOT	_	_
+4	noots	_	_	VBZ	_	3	obj	_	_
+5	in	_	_	IN	_	6	case	_	_
+6	British	_	_	JJ	_	3	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 14
+1	and	_	_	CC	_	5	cc	_	_
+2	now	_	_	RB	_	5	advmod	_	_
+3	he	_	_	PRP	_	5	nsubj	_	_
+4	’s	_	_	VBZ	_	5	aux	_	_
+5	trying	_	_	VBG	_	0	ROOT	_	_
+6	to	_	_	TO	_	7	mark	_	_
+7	act	_	_	VB	_	5	xcomp	_	_
+8	all	_	_	RB	_	7	advmod	_	_
+9	like	_	_	UH	_	7	discourse	_	_
+10	oh	_	_	UH	_	14	discourse	_	_
+11	ho	_	_	UH	_	10	flat	_	_
+12	ho	_	_	UH	_	10	discourse	_	_
+13	you	_	_	PRP	_	14	nsubj	_	_
+14	know	_	_	VBP	_	17	parataxis	_	_
+15	like	_	_	IN	_	17	discourse	_	_
+16	all	_	_	DT	_	17	advmod	_	_
+17	French	_	_	JJ	_	7	parataxis	_	_
+18	um	_	_	UH	_	17	discourse	_	_
+19	and	_	_	CC	_	20	cc	_	_
+20	heads	_	_	VBZ	_	17	conj	_	_
+21	out	_	_	IN	_	25	case	_	_
+22	of	_	_	IN	_	25	case	_	_
+23	his	_	_	PRP$	_	25	nmod:poss	_	_
+24	little	_	_	JJ	_	25	amod	_	_
+25	shed	_	_	NN	_	20	obl	_	_
+26	with	_	_	IN	_	28	case	_	_
+27	his	_	_	PRP$	_	28	nmod:poss	_	_
+28	like	_	_	IN	_	20	discourse	_	_
+29	with	_	_	IN	_	31	case	_	_
+30	his	_	_	PRP$	_	31	nmod:poss	_	_
+31	stuff	_	_	NN	_	20	obl	_	_
+32	on	_	_	IN	_	33	case	_	_
+33	top	_	_	NN	_	31	nmod	_	_
+34	of	_	_	IN	_	36	case	_	_
+35	his	_	_	PRP$	_	36	nmod:poss	_	_
+36	sled	_	_	NN	_	33	nmod	_	_
+37	heads	_	_	NNS	_	20	parataxis	_	_
+38	out	_	_	IN	_	41	case	_	_
+39	of	_	_	IN	_	41	case	_	_
+40	the	_	_	DT	_	41	det	_	_
+41	shed	_	_	NN	_	37	obl	_	_
+42	in	_	_	IN	_	44	case	_	_
+43	the	_	_	DT	_	44	det	_	_
+44	sled	_	_	NN	_	41	nmod	_	_
+45	walking	_	_	VBG	_	37	advcl	_	_
+46	around	_	_	RB	_	45	advmod	_	_
+47	you	_	_	PRP	_	48	nsubj	_	_
+48	know	_	_	VBP	_	45	parataxis	_	_
+49	trying	_	_	VBG	_	20	advcl	_	_
+50	to	_	_	TO	_	52	mark	_	_
+51	get	_	_	VB	_	52	aux:pass	_	_
+52	inspired	_	_	JJ	_	49	xcomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 15
+1	he	_	_	PRP	_	5	nsubj	_	_
+2	’s	_	_	VBZ	_	5	cop	_	_
+3	just	_	_	RB	_	5	advmod	_	_
+4	an	_	_	DT	_	5	det	_	_
+5	artist	_	_	NN	_	0	ROOT	_	_
+6	trying	_	_	VBG	_	5	acl	_	_
+7	to	_	_	TO	_	9	mark	_	_
+8	get	_	_	VB	_	9	aux:pass	_	_
+9	inspired	_	_	JJ	_	6	xcomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 16
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	sees	_	_	VBZ	_	0	ROOT	_	_
+3	an	_	_	DT	_	4	det	_	_
+4	iceberg	_	_	NN	_	15	nsubj	_	_
+5	looking	_	_	VBG	_	4	acl	_	_
+6	at	_	_	IN	_	7	case	_	_
+7	it	_	_	PRP	_	5	obl	_	_
+8	scoping	_	_	VBG	_	4	acl	_	_
+9	her	_	_	PRP	_	8	obj	_	_
+10	out	_	_	RP	_	8	compound:prt	_	_
+11	looking	_	_	VBG	_	4	acl	_	_
+12	at	_	_	IN	_	14	case	_	_
+13	the	_	_	DT	_	14	det	_	_
+14	height	_	_	NN	_	11	obl	_	_
+15	look	_	_	VB	_	2	ccomp	_	_
+16	at	_	_	IN	_	18	case	_	_
+17	the	_	_	DT	_	18	det	_	_
+18	size	_	_	NN	_	15	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 17
+1	and	_	_	CC	_	5	cc	_	_
+2	he	_	_	PRP	_	5	nsubj:pass	_	_
+3	is	_	_	VBZ	_	5	aux:pass	_	_
+4	not	_	_	RB	_	5	advmod	_	_
+5	inspired	_	_	JJ	_	0	ROOT	_	_
+6	by	_	_	IN	_	7	case	_	_
+7	it	_	_	PRP	_	5	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 18
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	says	_	_	VBZ	_	0	ROOT	_	_
+3	nah	_	_	UH	_	5	discourse	_	_
+4	not	_	_	RB	_	5	advmod	_	_
+5	all	_	_	RB	_	2	ccomp	_	_
+6	about	_	_	IN	_	8	case	_	_
+7	that	_	_	DT	_	8	det	_	_
+8	one	_	_	NN	_	5	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 19
+1	so	_	_	RB	_	3	advmod	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	’s	_	_	VBZ	_	0	ROOT	_	_
+4	like	_	_	UH	_	3	compound:prt	_	_
+5	fuck	_	_	VB	_	9	discourse	_	_
+6	it	_	_	PRP	_	5	obj	_	_
+7	I	_	_	PRP	_	9	nsubj	_	_
+8	am	_	_	VBP	_	9	aux	_	_
+9	going	_	_	VBG	_	3	ccomp	_	_
+10	to	_	_	TO	_	12	mark	_	_
+11	just	_	_	RB	_	12	advmod	_	_
+12	keep	_	_	VB	_	9	xcomp	_	_
+13	walking	_	_	VBG	_	12	xcomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 20
+1	I	_	_	PRP	_	3	nsubj	_	_
+2	am	_	_	VBP	_	3	aux	_	_
+3	gon	_	_	VBG	_	0	ROOT	_	_
+4	na	_	_	TO	_	5	mark	_	_
+5	find	_	_	VB	_	3	xcomp	_	_
+6	something	_	_	NN	_	5	obj	_	_
+7	better	_	_	JJR	_	6	amod	_	_
+8	’cause	_	_	IN	_	13	mark	_	_
+9	that	_	_	DT	_	10	det	_	_
+10	iceberg	_	_	NN	_	13	nsubj	_	_
+11	was	_	_	VBD	_	13	cop	_	_
+12	not	_	_	RB	_	13	advmod	_	_
+13	it	_	_	PRP	_	5	advcl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 21
+1	that	_	_	DT	_	5	nsubj	_	_
+2	was	_	_	VBD	_	5	cop	_	_
+3	not	_	_	RB	_	5	advmod	_	_
+4	the	_	_	DT	_	5	det	_	_
+5	iceberg	_	_	NN	_	0	ROOT	_	_
+6	for	_	_	IN	_	7	case	_	_
+7	me	_	_	PRP	_	5	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 22
+1	so	_	_	RB	_	3	advmod	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	hops	_	_	VBZ	_	0	ROOT	_	_
+4	on	_	_	IN	_	6	case	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	sled	_	_	NN	_	3	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 23
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	’s	_	_	VBZ	_	0	ROOT	_	_
+3	like	_	_	UH	_	2	compound:prt	_	_
+4	you	_	_	PRP	_	5	nsubj	_	_
+5	know	_	_	VB	_	2	ccomp	_	_
+6	what	_	_	WP	_	5	obj	_	_
+7	?	_	_	.	_	2	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 24
+1	Imma	_	_	MD	_	3	nsubj	_	_
+2	be	_	_	VB	_	3	cop	_	_
+3	here	_	_	RB	_	0	ROOT	_	_
+4	for	_	_	IN	_	6	case	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	minute	_	_	NN	_	10	obl	_	_
+7	might	_	_	MD	_	10	aux	_	_
+8	as	_	_	RB	_	10	advmod	_	_
+9	well	_	_	RB	_	8	fixed	_	_
+10	go	_	_	VB	_	3	parataxis	_	_
+11	sled	_	_	NN	_	10	xcomp	_	_
+12	to	_	_	TO	_	13	mark	_	_
+13	find	_	_	VB	_	10	advcl	_	_
+14	my	_	_	PRP$	_	15	nmod:poss	_	_
+15	inspiration	_	_	NN	_	13	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 25
+1	oh	_	_	UH	_	4	discourse	_	_
+2	and	_	_	CC	_	4	cc	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	falls	_	_	VBZ	_	0	ROOT	_	_
+5	off	_	_	RP	_	6	case	_	_
+6	it	_	_	PRP	_	4	obl	_	_
+7	because	_	_	IN	_	9	mark	_	_
+8	he	_	_	PRP	_	9	nsubj	_	_
+9	found	_	_	VBD	_	4	advcl	_	_
+10	it	_	_	PRP	_	9	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 26
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	found	_	_	VBD	_	0	ROOT	_	_
+3	the	_	_	DT	_	4	det	_	_
+4	iceberg	_	_	NN	_	2	obj	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	inspiration	_	_	NN	_	2	xcomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 27
+1	oh	_	_	UH	_	3	discourse	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	does	_	_	VBZ	_	0	ROOT	_	_
+4	a	_	_	DT	_	7	det	_	_
+5	little	_	_	JJ	_	7	amod	_	_
+6	hand	_	_	NN	_	7	compound	_	_
+7	thing	_	_	NN	_	3	obj	_	_
+8	to	_	_	TO	_	10	mark	_	_
+9	like	_	_	UH	_	10	discourse	_	_
+10	see	_	_	VB	_	3	advcl	_	_
+11	like	_	_	IN	_	13	discourse	_	_
+12	different	_	_	JJ	_	13	amod	_	_
+13	dimensions	_	_	NNS	_	10	obj	_	_
+14	and	_	_	CC	_	15	cc	_	_
+15	shit	_	_	NN	_	13	conj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 28
+1	and	_	_	CC	_	3	cc	_	_
+2	um	_	_	UH	_	3	discourse	_	_
+3	sets	_	_	VBZ	_	0	ROOT	_	_
+4	up	_	_	RP	_	3	compound:prt	_	_
+5	his	_	_	PRP$	_	6	nmod:poss	_	_
+6	easel	_	_	NN	_	3	obj	_	_
+7	of	_	_	RB	_	9	advmod	_	_
+8	course	_	_	RB	_	7	fixed	_	_
+9	gets	_	_	VBZ	_	3	parataxis	_	_
+10	his	_	_	PRP$	_	12	nmod:poss	_	_
+11	paint	_	_	NN	_	12	compound	_	_
+12	supplies	_	_	NNS	_	9	obj	_	_
+13	ready	_	_	JJ	_	9	xcomp	_	_
+14	set	_	_	VB	_	9	conj	_	_
+15	in	_	_	IN	_	14	compound:prt	_	_
+16	her	_	_	PRP	_	14	obl	_	_
+17	all	_	_	DT	_	14	advmod	_	_
+18	up	_	_	RP	_	14	compound:prt	_	_
+19	checking	_	_	VBG	_	14	advcl	_	_
+20	his	_	_	PRP$	_	21	nmod:poss	_	_
+21	brush	_	_	NN	_	19	obj	_	_
+22	making	_	_	VBG	_	14	advcl	_	_
+23	sure	_	_	JJ	_	22	xcomp	_	_
+24	that	_	_	IN	_	28	mark	_	_
+25	she	_	_	PRP	_	28	nsubj	_	_
+26	’s	_	_	VBZ	_	28	aux	_	_
+27	straight	_	_	RB	_	28	advmod	_	_
+28	got	_	_	VBN	_	23	ccomp	_	_
+29	his	_	_	PRP$	_	30	nmod:poss	_	_
+30	paint	_	_	NN	_	28	obj	_	_
+31	set	_	_	VBN	_	28	xcomp	_	_
+32	up	_	_	RP	_	31	compound:prt	_	_
+33	starts	_	_	VBZ	_	28	xcomp	_	_
+34	painting	_	_	VBG	_	33	xcomp	_	_
+35	makes	_	_	VBZ	_	9	parataxis	_	_
+36	the	_	_	DT	_	37	det	_	_
+37	outline	_	_	NN	_	35	obj	_	_
+38	of	_	_	IN	_	40	case	_	_
+39	the	_	_	DT	_	40	det	_	_
+40	iceberg	_	_	NN	_	37	nmod	_	_
+41	beautiful	_	_	JJ	_	35	xcomp	_	_
+42	absolutely	_	_	RB	_	43	advmod	_	_
+43	beautiful	_	_	JJ	_	41	parataxis	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 29
+1	um	_	_	UH	_	0	ROOT	_	_
+2	and	_	_	CC	_	5	cc	_	_
+3	he	_	_	PRP	_	5	nsubj	_	_
+4	’s	_	_	VBZ	_	5	aux	_	_
+5	killing	_	_	VBG	_	0	ROOT	_	_
+6	it	_	_	PRP	_	5	obj	_	_
+7	you	_	_	PRP	_	8	nsubj	_	_
+8	know	_	_	VBP	_	5	parataxis	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 30
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	looking	_	_	VBG	_	0	ROOT	_	_
+4	at	_	_	IN	_	6	case	_	_
+5	his	_	_	PRP$	_	6	nmod:poss	_	_
+6	work	_	_	NN	_	3	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 31
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	’s	_	_	VBZ	_	0	ROOT	_	_
+3	like	_	_	UH	_	5	mark	_	_
+4	I	_	_	PRP	_	5	nsubj	_	_
+5	did	_	_	VBD	_	2	ccomp	_	_
+6	that	_	_	DT	_	5	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 32
+1	fuck	_	_	UH	_	4	discourse	_	_
+2	yeah	_	_	UH	_	4	discourse	_	_
+3	I	_	_	PRP	_	4	nsubj	_	_
+4	did	_	_	VBD	_	0	ROOT	_	_
+5	that	_	_	DT	_	4	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 33
+1	so	_	_	RB	_	4	advmod	_	_
+2	now	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	’s	_	_	VBZ	_	0	ROOT	_	_
+5	like	_	_	UH	_	4	compound:prt	_	_
+6	you	_	_	PRP	_	7	nsubj	_	_
+7	know	_	_	VB	_	4	ccomp	_	_
+8	what	_	_	WP	_	7	obj	_	_
+9	?	_	_	.	_	4	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 34
+1	Imma	_	_	MD	_	2	nsubj	_	_
+2	make	_	_	VB	_	0	ROOT	_	_
+3	it	_	_	PRP	_	2	obj	_	_
+4	into	_	_	IN	_	6	case	_	_
+5	more	_	_	JJR	_	6	amod	_	_
+6	detail	_	_	NN	_	2	obl	_	_
+7	’cause	_	_	IN	_	11	mark	_	_
+8	I	_	_	PRP	_	11	nsubj	_	_
+9	am	_	_	VBP	_	11	cop	_	_
+10	just	_	_	RB	_	11	advmod	_	_
+11	professional	_	_	JJ	_	2	advcl	_	_
+12	like	_	_	IN	_	13	case	_	_
+13	that	_	_	DT	_	11	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 35
+1	and	_	_	CC	_	4	cc	_	_
+2	so	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	starts	_	_	VBZ	_	0	ROOT	_	_
+5	um	_	_	UH	_	6	discourse	_	_
+6	making	_	_	VBG	_	4	xcomp	_	_
+7	more	_	_	JJR	_	8	amod	_	_
+8	stuff	_	_	NN	_	6	obj	_	_
+9	sculpting	_	_	VBG	_	4	advcl	_	_
+10	her	_	_	PRP	_	9	obj	_	_
+11	out	_	_	RP	_	9	compound:prt	_	_
+12	making	_	_	VBG	_	9	advcl	_	_
+13	dimensions	_	_	NNS	_	12	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 36
+1	and	_	_	CC	_	5	cc	_	_
+2	he	_	_	PRP	_	5	nsubj	_	_
+3	’s	_	_	VBZ	_	5	aux	_	_
+4	just	_	_	RB	_	5	advmod	_	_
+5	having	_	_	VBG	_	0	ROOT	_	_
+6	a	_	_	DT	_	9	det	_	_
+7	great	_	_	JJ	_	9	amod	_	_
+8	old	_	_	JJ	_	9	amod	_	_
+9	time	_	_	NN	_	5	obj	_	_
+10	making	_	_	VBG	_	5	advcl	_	_
+11	the	_	_	DT	_	12	det	_	_
+12	background	_	_	NN	_	10	obj	_	_
+13	oh	_	_	UH	_	5	discourse	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 37
+1	and	_	_	CC	_	5	cc	_	_
+2	then	_	_	RB	_	5	advmod	_	_
+3	his	_	_	PRP$	_	5	nmod:poss	_	_
+4	seal	_	_	NN	_	5	compound	_	_
+5	friend	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 38
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	cop	_	_
+3	here	_	_	RB	_	0	ROOT	_	_
+4	again	_	_	RB	_	3	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 39
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	pops	_	_	VBZ	_	0	ROOT	_	_
+3	back	_	_	RB	_	2	advmod	_	_
+4	in	_	_	RB	_	2	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 40
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	’s	_	_	VBZ	_	0	ROOT	_	_
+4	just	_	_	RB	_	3	advmod	_	_
+5	like	_	_	UH	_	3	compound:prt	_	_
+6	yo	_	_	UH	_	9	discourse	_	_
+7	what	_	_	WP	_	9	nsubj	_	_
+8	is	_	_	VBZ	_	9	cop	_	_
+9	up	_	_	RB	_	3	ccomp	_	_
+10	man	_	_	NN	_	9	vocative	_	_
+11	?	_	_	.	_	3	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 41
+1	like	_	_	UH	_	2	discourse	_	_
+2	what	_	_	WP	_	0	ROOT	_	_
+3	you	_	_	PRP	_	4	nsubj	_	_
+4	trying	_	_	VBG	_	2	acl:relcl	_	_
+5	to	_	_	TO	_	6	mark	_	_
+6	do	_	_	VB	_	4	xcomp	_	_
+7	?	_	_	.	_	2	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 42
+1	um	_	_	UH	_	0	ROOT	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	like	_	_	IN	_	1	parataxis	_	_
+4	scurries	_	_	VBZ	_	3	obj	_	_
+5	to	_	_	TO	_	7	case	_	_
+6	the	_	_	DT	_	7	det	_	_
+7	front	_	_	NN	_	4	nmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 43
+1	he	_	_	PRP	_	4	nsubj	_	_
+2	’s	_	_	VBZ	_	4	aux	_	_
+3	like	_	_	IN	_	4	discourse	_	_
+4	hopping	_	_	VBG	_	0	ROOT	_	_
+5	around	_	_	RB	_	4	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 44
+1	like	_	_	UH	_	0	ROOT	_	_
+2	ooh	_	_	UH	_	4	discourse	_	_
+3	I	_	_	PRP	_	4	nsubj	_	_
+4	have	_	_	VBP	_	0	ROOT	_	_
+5	an	_	_	DT	_	6	det	_	_
+6	idea	_	_	NN	_	4	obj	_	_
+7	like	_	_	UH	_	8	discourse	_	_
+8	paint	_	_	VB	_	4	parataxis	_	_
+9	me	_	_	PRP	_	8	obj	_	_
+10	bruh	_	_	NN	_	8	discourse	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 45
+1	and	_	_	CC	_	4	cc	_	_
+2	so	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	’s	_	_	VBZ	_	0	ROOT	_	_
+5	like	_	_	UH	_	4	compound:prt	_	_
+6	okay	_	_	UH	_	9	discourse	_	_
+7	yeah	_	_	UH	_	9	discourse	_	_
+8	sure	_	_	UH	_	9	discourse	_	_
+9	fuck	_	_	UH	_	4	discourse	_	_
+10	what	_	_	WP	_	14	obj	_	_
+11	I	_	_	PRP	_	14	nsubj	_	_
+12	was	_	_	VBD	_	14	aux	_	_
+13	just	_	_	RB	_	14	advmod	_	_
+14	doing	_	_	VBG	_	9	parataxis	_	_
+15	even	_	_	RB	_	18	advmod	_	_
+16	though	_	_	IN	_	18	mark	_	_
+17	it	_	_	PRP	_	18	expl	_	_
+18	took	_	_	VBD	_	14	advcl	_	_
+19	me	_	_	PRP	_	18	iobj	_	_
+20	like	_	_	IN	_	21	discourse	_	_
+21	hours	_	_	NNS	_	18	obj	_	_
+22	to	_	_	TO	_	23	mark	_	_
+23	find	_	_	VB	_	18	csubj	_	_
+24	this	_	_	DT	_	25	det	_	_
+25	iceberg	_	_	NN	_	23	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 46
+1	like	_	_	UH	_	4	discourse	_	_
+2	I	_	_	PRP	_	4	nsubj	_	_
+3	am	_	_	VBP	_	4	aux	_	_
+4	gon	_	_	VBG	_	0	ROOT	_	_
+5	na	_	_	TO	_	7	mark	_	_
+6	just	_	_	RB	_	7	advmod	_	_
+7	drop	_	_	VB	_	4	xcomp	_	_
+8	it	_	_	PRP	_	7	obj	_	_
+9	and	_	_	CC	_	10	cc	_	_
+10	draw	_	_	VB	_	7	conj	_	_
+11	you	_	_	PRP	_	10	obj	_	_
+12	instead	_	_	RB	_	10	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 47
+1	so	_	_	RB	_	3	advmod	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	sets	_	_	VBZ	_	0	ROOT	_	_
+4	up	_	_	RP	_	3	compound:prt	_	_
+5	his	_	_	PRP$	_	8	nmod:poss	_	_
+6	little	_	_	JJ	_	8	amod	_	_
+7	iceberg	_	_	NN	_	8	compound	_	_
+8	stool	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 48
+1	he	_	_	PRP	_	4	nsubj	_	_
+2	’s	_	_	VBZ	_	4	cop	_	_
+3	all	_	_	RB	_	4	advmod	_	_
+4	posing	_	_	VBG	_	0	ROOT	_	_
+5	and	_	_	CC	_	6	cc	_	_
+6	shit	_	_	NN	_	4	conj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 49
+1	he	_	_	PRP	_	4	nsubj	_	_
+2	’s	_	_	VBZ	_	4	cop	_	_
+3	all	_	_	RB	_	4	advmod	_	_
+4	happy	_	_	JJ	_	0	ROOT	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 50
+1	Pingu	_	_	NNP	_	5	nsubj	_	_
+2	is	_	_	VBZ	_	5	cop	_	_
+3	like	_	_	UH	_	5	case	_	_
+4	Imma	_	_	MD	_	5	compound	_	_
+5	art	_	_	VB	_	0	ROOT	_	_
+6	this	_	_	DT	_	7	det	_	_
+7	thing	_	_	NN	_	5	nmod:npmod	_	_
+8	up	_	_	RP	_	7	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 51
+1	so	_	_	RB	_	3	advmod	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	starts	_	_	VBZ	_	0	ROOT	_	_
+4	painting	_	_	VBG	_	3	xcomp	_	_
+5	starts	_	_	VBZ	_	3	xcomp	_	_
+6	painting	_	_	VBG	_	5	xcomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 52
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	doing	_	_	VBG	_	0	ROOT	_	_
+4	really	_	_	RB	_	5	advmod	_	_
+5	good	_	_	RB	_	3	advmod	_	_
+6	too	_	_	RB	_	3	advmod	_	_
+7	like	_	_	IN	_	12	discourse	_	_
+8	it	_	_	PRP	_	12	nsubj	_	_
+9	is	_	_	VBZ	_	12	cop	_	_
+10	a	_	_	DT	_	12	det	_	_
+11	nice	_	_	JJ	_	12	amod	_	_
+12	painting	_	_	NN	_	3	advcl	_	_
+13	too	_	_	RB	_	12	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 53
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	looks	_	_	VBZ	_	0	ROOT	_	_
+4	so	_	_	RB	_	5	advmod	_	_
+5	cute	_	_	JJ	_	3	xcomp	_	_
+6	and	_	_	CC	_	8	cc	_	_
+7	so	_	_	RB	_	8	advmod	_	_
+8	happy	_	_	JJ	_	5	conj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 54
+1	oh	_	_	UH	_	5	discourse	_	_
+2	now	_	_	RB	_	5	advmod	_	_
+3	he	_	_	PRP	_	5	nsubj	_	_
+4	’s	_	_	VBZ	_	5	cop	_	_
+5	mad	_	_	JJ	_	0	ROOT	_	_
+6	though	_	_	RB	_	5	advmod	_	_
+7	’cause	_	_	IN	_	9	mark	_	_
+8	he	_	_	PRP	_	9	nsubj	_	_
+9	switched	_	_	VBD	_	5	advcl	_	_
+10	up	_	_	RP	_	9	compound:prt	_	_
+11	on	_	_	IN	_	12	case	_	_
+12	him	_	_	PRP	_	9	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 55
+1	like	_	_	UH	_	3	discourse	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	’s	_	_	VBZ	_	0	ROOT	_	_
+4	like	_	_	UH	_	3	compound:prt	_	_
+5	how	_	_	WRB	_	8	advmod	_	_
+6	am	_	_	VBP	_	8	aux:pass	_	_
+7	I	_	_	PRP	_	8	nsubj:pass	_	_
+8	supposed	_	_	VBN	_	3	ccomp	_	_
+9	to	_	_	TO	_	10	mark	_	_
+10	paint	_	_	VB	_	8	xcomp	_	_
+11	you	_	_	PRP	_	10	obj	_	_
+12	if	_	_	IN	_	15	mark	_	_
+13	you	_	_	PRP	_	15	nsubj	_	_
+14	are	_	_	VBP	_	15	cop	_	_
+15	about	_	_	IN	_	10	advcl	_	_
+16	to	_	_	TO	_	17	mark	_	_
+17	start	_	_	VB	_	15	xcomp	_	_
+18	moving	_	_	VBG	_	17	xcomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 56
+1	like	_	_	UH	_	4	discourse	_	_
+2	this	_	_	DT	_	4	nsubj	_	_
+3	is	_	_	VBZ	_	4	cop	_	_
+4	why	_	_	WRB	_	0	ROOT	_	_
+5	they	_	_	PRP	_	6	nsubj	_	_
+6	used	_	_	VBD	_	4	advcl:relcl	_	_
+7	to	_	_	TO	_	8	mark	_	_
+8	paint	_	_	VB	_	6	xcomp	_	_
+9	bowls	_	_	NNS	_	8	obj	_	_
+10	of	_	_	IN	_	11	case	_	_
+11	fruit	_	_	NN	_	9	nmod	_	_
+12	because	_	_	IN	_	18	mark	_	_
+13	bowls	_	_	NNS	_	18	nsubj	_	_
+14	of	_	_	IN	_	15	case	_	_
+15	fruit	_	_	NN	_	13	nmod	_	_
+16	do	_	_	VBP	_	18	aux	_	_
+17	n’t	_	_	RB	_	18	advmod	_	_
+18	move	_	_	VB	_	6	advcl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 57
+1	and	_	_	CC	_	5	cc	_	_
+2	you	_	_	PRP	_	5	nsubj	_	_
+3	are	_	_	VBP	_	5	aux	_	_
+4	fucking	_	_	UH	_	5	advmod	_	_
+5	moving	_	_	VBG	_	0	ROOT	_	_
+6	bruh	_	_	UH	_	5	obj	_	_
+7	like	_	_	UH	_	5	discourse	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 58
+1	can	_	_	MD	_	4	aux	_	_
+2	you	_	_	PRP	_	4	nsubj	_	_
+3	like	_	_	IN	_	4	discourse	_	_
+4	sit	_	_	VB	_	0	ROOT	_	_
+5	still	_	_	RB	_	4	advmod	_	_
+6	?	_	_	.	_	4	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 59
+1	and	_	_	CC	_	4	cc	_	_
+2	so	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	’s	_	_	VBZ	_	0	ROOT	_	_
+5	like	_	_	UH	_	4	compound:prt	_	_
+6	okay	_	_	UH	_	7	discourse	_	_
+7	pick	_	_	VB	_	4	ccomp	_	_
+8	your	_	_	PRP$	_	10	nmod:poss	_	_
+9	fucking	_	_	JJ	_	10	amod	_	_
+10	pose	_	_	NN	_	7	obj	_	_
+11	already	_	_	RB	_	7	advmod	_	_
+12	and	_	_	CC	_	14	cc	_	_
+13	just	_	_	RB	_	14	advmod	_	_
+14	stay	_	_	VB	_	7	conj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 60
+1	and	_	_	CC	_	4	cc	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	seal	_	_	NN	_	4	nsubj	_	_
+4	is	_	_	VBZ	_	0	ROOT	_	_
+5	like	_	_	UH	_	4	compound:prt	_	_
+6	okay	_	_	UH	_	8	discourse	_	_
+7	I	_	_	PRP	_	8	nsubj	_	_
+8	got	_	_	VBD	_	4	ccomp	_	_
+9	you	_	_	PRP	_	8	obj	_	_
+10	got	_	_	VBD	_	8	conj	_	_
+11	you	_	_	PRP	_	10	obj	_	_
+12	got	_	_	VBD	_	8	parataxis	_	_
+13	you	_	_	PRP	_	12	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 61
+1	like	_	_	UH	_	5	discourse	_	_
+2	finally	_	_	RB	_	5	advmod	_	_
+3	I	_	_	PRP	_	5	nsubj	_	_
+4	was	_	_	VBD	_	5	aux	_	_
+5	working	_	_	VBG	_	0	ROOT	_	_
+6	things	_	_	NNS	_	5	obj	_	_
+7	out	_	_	RP	_	5	compound:prt	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 62
+1	but	_	_	CC	_	3	cc	_	_
+2	I	_	_	PRP	_	3	nsubj	_	_
+3	think	_	_	VBP	_	0	ROOT	_	_
+4	I	_	_	PRP	_	5	nsubj	_	_
+5	found	_	_	VBD	_	3	ccomp	_	_
+6	my	_	_	PRP$	_	7	nmod:poss	_	_
+7	one	_	_	NN	_	5	obj	_	_
+8	that	_	_	WDT	_	9	nsubj	_	_
+9	catches	_	_	VBZ	_	7	acl:relcl	_	_
+10	my	_	_	PRP$	_	12	nmod:poss	_	_
+11	best	_	_	JJS	_	12	amod	_	_
+12	angles	_	_	NNS	_	9	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 63
+1	and	_	_	CC	_	4	cc	_	_
+2	so	_	_	RB	_	4	advmod	_	_
+3	Pingu	_	_	NNP	_	4	nsubj	_	_
+4	is	_	_	VBZ	_	0	ROOT	_	_
+5	like	_	_	UH	_	4	compound:prt	_	_
+6	alright	_	_	UH	_	4	discourse	_	_
+7	let	_	_	VB	_	4	parataxis	_	_
+8	me	_	_	PRP	_	7	obj	_	_
+9	get	_	_	VB	_	7	xcomp	_	_
+10	to	_	_	TO	_	11	case	_	_
+11	work	_	_	NN	_	9	obl	_	_
+12	start	_	_	VB	_	7	parataxis	_	_
+13	sculpting	_	_	VBG	_	12	xcomp	_	_
+14	it	_	_	PRP	_	13	obj	_	_
+15	start	_	_	VB	_	7	parataxis	_	_
+16	out	_	_	RP	_	15	compound:prt	_	_
+17	sculpting	_	_	VBG	_	15	xcomp	_	_
+18	it	_	_	PRP	_	17	obj	_	_
+19	out	_	_	RP	_	17	compound:prt	_	_
+20	oh	_	_	UH	_	4	discourse	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 64
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	wants	_	_	VBZ	_	0	ROOT	_	_
+4	to	_	_	TO	_	5	mark	_	_
+5	switch	_	_	VB	_	3	xcomp	_	_
+6	up	_	_	RP	_	5	compound:prt	_	_
+7	again	_	_	RB	_	5	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 65
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	wants	_	_	VBZ	_	0	ROOT	_	_
+3	to	_	_	TO	_	4	mark	_	_
+4	switch	_	_	VB	_	2	xcomp	_	_
+5	again	_	_	RB	_	4	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 66
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	was	_	_	VBD	_	3	cop	_	_
+3	angry	_	_	JJ	_	0	ROOT	_	_
+4	choking	_	_	VBG	_	3	advcl	_	_
+5	him	_	_	PRP	_	4	obj	_	_
+6	out	_	_	RP	_	4	compound:prt	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 67
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	’s	_	_	VBZ	_	0	ROOT	_	_
+3	like	_	_	UH	_	2	compound:prt	_	_
+4	why	_	_	WRB	_	9	advmod	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	fuck	_	_	UH	_	4	det	_	_
+7	would	_	_	MD	_	9	aux	_	_
+8	you	_	_	PRP	_	9	nsubj	_	_
+9	do	_	_	VB	_	2	ccomp	_	_
+10	that	_	_	DT	_	9	obj	_	_
+11	?	_	_	.	_	2	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 68
+1	I	_	_	PRP	_	5	nsubj	_	_
+2	was	_	_	VBD	_	5	cop	_	_
+3	in	_	_	IN	_	5	case	_	_
+4	the	_	_	DT	_	5	det	_	_
+5	middle	_	_	NN	_	0	ROOT	_	_
+6	of	_	_	IN	_	8	case	_	_
+7	this	_	_	DT	_	8	det	_	_
+8	shit	_	_	NN	_	5	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 69
+1	and	_	_	CC	_	9	cc	_	_
+2	so	_	_	RB	_	9	advmod	_	_
+3	now	_	_	RB	_	9	advmod	_	_
+4	his	_	_	PRP$	_	6	nmod:poss	_	_
+5	seal	_	_	NN	_	6	compound	_	_
+6	friend	_	_	NN	_	9	nsubj:outer	_	_
+7	is	_	_	VBZ	_	9	cop	_	_
+8	like	_	_	UH	_	9	discourse	_	_
+9	fuck	_	_	UH	_	0	ROOT	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 70
+1	like	_	_	UH	_	5	discourse	_	_
+2	I	_	_	PRP	_	5	nsubj	_	_
+3	am	_	_	VBP	_	5	cop	_	_
+4	all	_	_	RB	_	5	advmod	_	_
+5	sad	_	_	JJ	_	0	ROOT	_	_
+6	now	_	_	RB	_	5	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 71
+1	Pingu	_	_	NNP	_	2	nsubj	_	_
+2	draws	_	_	VBZ	_	0	ROOT	_	_
+3	himself	_	_	PRP	_	2	obj	_	_
+4	oh	_	_	UH	_	2	xcomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 72
+1	and	_	_	CC	_	8	cc	_	_
+2	now	_	_	RB	_	8	advmod	_	_
+3	for	_	_	IN	_	4	case	_	_
+4	revenge	_	_	NN	_	8	obl	_	_
+5	the	_	_	DT	_	7	det	_	_
+6	seal	_	_	NN	_	7	compound	_	_
+7	friend	_	_	NN	_	8	nsubj	_	_
+8	splashes	_	_	VBZ	_	0	ROOT	_	_
+9	paint	_	_	NN	_	8	obj	_	_
+10	on	_	_	IN	_	13	case	_	_
+11	Pingu	_	_	NNP	_	13	nmod:poss	_	_
+12	's	_	_	POS	_	11	case	_	_
+13	work	_	_	NN	_	8	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 73
+1	and	_	_	CC	_	4	cc	_	_
+2	Pingu	_	_	NNP	_	4	nsubj:pass	_	_
+3	is	_	_	VBZ	_	4	aux:pass	_	_
+4	upset	_	_	JJ	_	0	ROOT	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 74
+1	he	_	_	PRP	_	3	nsubj:pass	_	_
+2	is	_	_	VBZ	_	3	aux:pass	_	_
+3	angered	_	_	VBN	_	0	ROOT	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 75
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	is	_	_	VBZ	_	0	ROOT	_	_
+3	like	_	_	UH	_	2	compound:prt	_	_
+4	how	_	_	WRB	_	6	advmod	_	_
+5	fucking	_	_	UH	_	6	discourse	_	_
+6	dare	_	_	VBP	_	2	ccomp	_	_
+7	you	_	_	PRP	_	6	nsubj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 76
+1	and	_	_	CC	_	4	cc	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	seal	_	_	NN	_	4	nsubj	_	_
+4	is	_	_	VBZ	_	0	ROOT	_	_
+5	just	_	_	RB	_	4	advmod	_	_
+6	like	_	_	UH	_	4	discourse	_	_
+7	fuck	_	_	UH	_	10	discourse	_	_
+8	yeah	_	_	UH	_	10	discourse	_	_
+9	I	_	_	PRP	_	10	nsubj	_	_
+10	did	_	_	VBD	_	4	ccomp	_	_
+11	that	_	_	DT	_	10	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 77
+1	I	_	_	PRP	_	5	nsubj	_	_
+2	am	_	_	VBP	_	5	cop	_	_
+3	a	_	_	DT	_	5	det	_	_
+4	fucking	_	_	JJ	_	5	amod	_	_
+5	instigator	_	_	NN	_	0	ROOT	_	_
+6	like	_	_	UH	_	7	discourse	_	_
+7	believe	_	_	VB	_	5	parataxis	_	_
+8	it	_	_	PRP	_	7	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 78
+1	and	_	_	CC	_	4	cc	_	_
+2	so	_	_	RB	_	4	advmod	_	_
+3	Pingu	_	_	NNP	_	4	nsubj	_	_
+4	is	_	_	VBZ	_	0	ROOT	_	_
+5	like	_	_	UH	_	7	discourse	_	_
+6	you	_	_	PRP	_	7	nsubj	_	_
+7	know	_	_	VB	_	4	ccomp	_	_
+8	what	_	_	WP	_	7	obj	_	_
+9	?	_	_	.	_	4	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 79
+1	I	_	_	PRP	_	3	nsubj	_	_
+2	can	_	_	MD	_	3	aux	_	_
+3	retaliate	_	_	VB	_	0	ROOT	_	_
+4	too	_	_	RB	_	3	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 80
+1	you	_	_	PRP	_	6	nsubj	_	_
+2	are	_	_	VBP	_	6	cop	_	_
+3	not	_	_	RB	_	6	advmod	_	_
+4	the	_	_	DT	_	6	det	_	_
+5	only	_	_	JJ	_	6	amod	_	_
+6	one	_	_	NN	_	0	ROOT	_	_
+7	who	_	_	WP	_	9	nsubj	_	_
+8	can	_	_	MD	_	9	aux	_	_
+9	throw	_	_	VB	_	6	acl:relcl	_	_
+10	paint	_	_	NN	_	9	obj	_	_
+11	bitch	_	_	NN	_	9	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 81
+1	and	_	_	CC	_	4	cc	_	_
+2	so	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	gets	_	_	VBZ	_	0	ROOT	_	_
+5	out	_	_	RP	_	4	compound:prt	_	_
+6	that	_	_	DT	_	8	det	_	_
+7	green	_	_	JJ	_	8	amod	_	_
+8	paint	_	_	NN	_	4	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 82
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	’s	_	_	VBZ	_	5	cop	_	_
+3	like	_	_	UH	_	5	mark	_	_
+4	Imma	_	_	MD	_	5	compound	_	_
+5	squirt	_	_	VB	_	0	ROOT	_	_
+6	it	_	_	PRP	_	5	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 83
+1	and	_	_	CC	_	5	cc	_	_
+2	the	_	_	DT	_	4	det	_	_
+3	other	_	_	JJ	_	4	amod	_	_
+4	seal	_	_	NN	_	5	nsubj	_	_
+5	is	_	_	VBZ	_	0	ROOT	_	_
+6	like	_	_	UH	_	5	compound:prt	_	_
+7	no	_	_	UH	_	11	discourse	_	_
+8	you	_	_	PRP	_	11	nsubj	_	_
+9	wo	_	_	MD	_	11	aux	_	_
+10	n't	_	_	RB	_	11	advmod	_	_
+11	starts	_	_	VBZ	_	5	ccomp	_	_
+12	rolling	_	_	VBG	_	11	xcomp	_	_
+13	around	_	_	RB	_	12	advmod	_	_
+14	as	_	_	IN	_	17	case	_	_
+15	his	_	_	PRP$	_	17	nmod:poss	_	_
+16	like	_	_	UH	_	17	discourse	_	_
+17	defense	_	_	NN	_	12	obl	_	_
+18	um	_	_	UH	_	20	discourse	_	_
+19	or	_	_	CC	_	20	cc	_	_
+20	maneuver	_	_	NN	_	11	parataxis	_	_
+21	not	_	_	RB	_	22	advmod	_	_
+22	mechaneuver	_	_	XX	_	11	parataxis	_	_
+23	:	_	_	:	_	5	punct	_	_
+24	nonwords	_	_	NNS	_	25	compound	_	_
+25	maneuver	_	_	NN	_	5	parataxis	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 84
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	’s	_	_	VBZ	_	0	ROOT	_	_
+3	like	_	_	UH	_	2	compound:prt	_	_
+4	no	_	_	UH	_	6	discourse	_	_
+5	you	_	_	PRP	_	6	nsubj	_	_
+6	wo	_	_	MD	_	2	ccomp	_	_
+7	n't	_	_	RB	_	6	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 85
+1	but	_	_	CC	_	3	cc	_	_
+2	you	_	_	PRP	_	3	nsubj	_	_
+3	know	_	_	VB	_	0	ROOT	_	_
+4	what	_	_	WP	_	7	obj	_	_
+5	I	_	_	PRP	_	7	nsubj	_	_
+6	will	_	_	MD	_	7	aux	_	_
+7	do	_	_	VB	_	3	ccomp	_	_
+8	?	_	_	.	_	3	punct	_	_
+9	bam	_	_	UH	_	10	discourse	_	_
+10	tail	_	_	NN	_	16	nsubj	_	_
+11	onto	_	_	IN	_	14	case	_	_
+12	the	_	_	DT	_	14	det	_	_
+13	paint	_	_	NN	_	14	compound	_	_
+14	splashes	_	_	VBZ	_	10	nmod	_	_
+15	everywhere	_	_	RB	_	14	advmod	_	_
+16	gets	_	_	VBZ	_	0	ROOT	_	_
+17	both	_	_	DT	_	16	obj	_	_
+18	of	_	_	IN	_	19	case	_	_
+19	them	_	_	PRP	_	17	nmod	_	_
+20	painted	_	_	VBN	_	16	xcomp	_	_
+21	up	_	_	RP	_	20	compound:prt	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 86
+1	and	_	_	CC	_	3	cc	_	_
+2	Pingu	_	_	NNP	_	3	nsubj	_	_
+3	was	_	_	VBD	_	0	ROOT	_	_
+4	like	_	_	UH	_	3	compound:prt	_	_
+5	ah	_	_	UH	_	7	discourse	_	_
+6	like	_	_	UH	_	7	discourse	_	_
+7	fucker	_	_	NN	_	3	ccomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 87
+1	like	_	_	UH	_	4	mark	_	_
+2	it	_	_	PRP	_	4	nsubj	_	_
+3	just	_	_	RB	_	4	advmod	_	_
+4	blew	_	_	VBD	_	0	ROOT	_	_
+5	up	_	_	RP	_	4	compound:prt	_	_
+6	in	_	_	IN	_	8	case	_	_
+7	your	_	_	PRP$	_	8	nmod:poss	_	_
+8	face	_	_	NN	_	4	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 88
+1	you	_	_	PRP	_	2	nsubj	_	_
+2	suck	_	_	VBP	_	0	ROOT	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 89
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	’s	_	_	VBZ	_	0	ROOT	_	_
+4	like	_	_	UH	_	3	compound:prt	_	_
+5	you	_	_	PRP	_	6	nsubj	_	_
+6	know	_	_	VB	_	3	ccomp	_	_
+7	what	_	_	WP	_	6	obj	_	_
+8	?	_	_	.	_	3	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 90
+1	I	_	_	PRP	_	2	nsubj	_	_
+2	need	_	_	VBP	_	0	ROOT	_	_
+3	to	_	_	TO	_	5	mark	_	_
+4	just	_	_	RB	_	5	advmod	_	_
+5	close	_	_	VB	_	2	xcomp	_	_
+6	up	_	_	RP	_	5	compound:prt	_	_
+7	shop	_	_	NN	_	5	obj	_	_
+8	for	_	_	IN	_	10	case	_	_
+9	the	_	_	DT	_	10	det	_	_
+10	day	_	_	NN	_	5	obl	_	_
+11	save	_	_	VB	_	5	conj	_	_
+12	my	_	_	PRP$	_	13	nmod:poss	_	_
+13	paint	_	_	NN	_	11	obj	_	_
+14	save	_	_	VB	_	5	conj	_	_
+15	my	_	_	PRP$	_	16	nmod:poss	_	_
+16	everything	_	_	NN	_	14	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 91
+1	and	_	_	CC	_	4	cc	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	seal	_	_	NN	_	4	nsubj	_	_
+4	is	_	_	VBZ	_	0	ROOT	_	_
+5	like	_	_	UH	_	4	compound:prt	_	_
+6	you	_	_	PRP	_	7	nsubj	_	_
+7	know	_	_	VB	_	4	ccomp	_	_
+8	what	_	_	WP	_	7	obj	_	_
+9	?	_	_	.	_	4	punct	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 92
+1	Imma	_	_	MD	_	2	nsubj	_	_
+2	help	_	_	VB	_	0	ROOT	_	_
+3	you	_	_	PRP	_	2	obj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 93
+1	we	_	_	PRP	_	3	nsubj	_	_
+2	are	_	_	VBP	_	3	cop	_	_
+3	chill	_	_	JJ	_	0	ROOT	_	_
+4	now	_	_	RB	_	3	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 94
+1	let	_	_	VB	_	0	ROOT	_	_
+2	me	_	_	PRP	_	1	obj	_	_
+3	just	_	_	RB	_	4	advmod	_	_
+4	balance	_	_	VB	_	1	xcomp	_	_
+5	your	_	_	PRP$	_	6	nmod:poss	_	_
+6	easel	_	_	NN	_	4	obj	_	_
+7	on	_	_	IN	_	9	case	_	_
+8	my	_	_	PRP$	_	9	nmod:poss	_	_
+9	nose	_	_	NN	_	4	obl	_	_
+10	and	_	_	CC	_	12	cc	_	_
+11	like	_	_	UH	_	12	discourse	_	_
+12	make	_	_	VB	_	4	conj	_	_
+13	it	_	_	PRP	_	12	obj	_	_
+14	like	_	_	IN	_	18	discourse	_	_
+15	a	_	_	DT	_	18	det	_	_
+16	fun	_	_	JJ	_	18	amod	_	_
+17	little	_	_	JJ	_	18	amod	_	_
+18	thing	_	_	NN	_	12	xcomp	_	_
+19	show	_	_	VB	_	12	xcomp	_	_
+20	off	_	_	RP	_	19	compound:prt	_	_
+21	for	_	_	IN	_	22	case	_	_
+22	you	_	_	PRP	_	19	obl	_	_
+23	a	_	_	DT	_	25	det	_	_
+24	little	_	_	JJ	_	25	amod	_	_
+25	bit	_	_	NN	_	26	obl:npmod	_	_
+26	rizz	_	_	VB	_	4	conj	_	_
+27	you	_	_	PRP	_	26	obj	_	_
+28	back	_	_	RB	_	29	advmod	_	_
+29	up	_	_	RP	_	26	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 95
+1	and	_	_	CC	_	3	cc	_	_
+2	Pingu	_	_	NNP	_	3	nsubj	_	_
+3	is	_	_	VBZ	_	0	ROOT	_	_
+4	like	_	_	UH	_	3	compound:prt	_	_
+5	noot	_	_	UH	_	3	discourse	_	_
+6	noot	_	_	UH	_	3	discourse	_	_
+7	fuck	_	_	UH	_	10	discourse	_	_
+8	yeah	_	_	UH	_	10	discourse	_	_
+9	you	_	_	PRP	_	10	nsubj	_	_
+10	rizz	_	_	VBP	_	3	parataxis	_	_
+11	me	_	_	PRP	_	10	obj	_	_
+12	back	_	_	RB	_	13	advmod	_	_
+13	up	_	_	RP	_	10	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 96
+1	like	_	_	UH	_	4	mark	_	_
+2	I	_	_	PRP	_	4	nsubj	_	_
+3	am	_	_	VBP	_	4	cop	_	_
+4	happy	_	_	JJ	_	0	ROOT	_	_
+5	now	_	_	RB	_	4	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 97
+1	like	_	_	UH	_	2	discourse	_	_
+2	let	_	_	VB	_	0	ROOT	_	_
+3	us	_	_	PRP	_	2	obj	_	_
+4	go	_	_	VB	_	2	xcomp	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 98
+1	let	_	_	VB	_	0	ROOT	_	_
+2	us	_	_	PRP	_	1	obj	_	_
+3	head	_	_	VB	_	1	xcomp	_	_
+4	out	_	_	RP	_	3	compound:prt	_	_
+5	together	_	_	RB	_	3	advmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 99
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	said	_	_	VBD	_	0	ROOT	_	_
+4	yo	_	_	UH	_	3	obj	_	_
+5	like	_	_	UH	_	6	discourse	_	_
+6	let	_	_	VB	_	3	ccomp	_	_
+7	us	_	_	PRP	_	6	obj	_	_
+8	go	_	_	VB	_	6	xcomp	_	_
+9	back	_	_	RB	_	8	advmod	_	_
+10	to	_	_	TO	_	12	case	_	_
+11	my	_	_	PRP$	_	12	nmod:poss	_	_
+12	place	_	_	NN	_	9	obl	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 100
+1	and	_	_	CC	_	6	cc	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	seal	_	_	NN	_	5	nsubj	_	_
+4	is	_	_	VBZ	_	5	cop	_	_
+5	like	_	_	UH	_	6	discourse	_	_
+6	alright	_	_	UH	_	0	ROOT	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 101
+1	and	_	_	CC	_	6	cc	_	_
+2	now	_	_	RB	_	6	advmod	_	_
+3	they	_	_	PRP	_	6	nsubj	_	_
+4	are	_	_	VBP	_	6	aux	_	_
+5	both	_	_	DT	_	6	advmod	_	_
+6	headed	_	_	VBN	_	0	ROOT	_	_
+7	back	_	_	RB	_	6	advmod	_	_
+8	to	_	_	TO	_	11	case	_	_
+9	Pingu	_	_	NNP	_	11	nmod:poss	_	_
+10	's	_	_	POS	_	9	case	_	_
+11	place	_	_	NN	_	7	obl	_	_
+12	leaving	_	_	VBG	_	6	advcl	_	_
+13	a	_	_	DT	_	14	det	_	_
+14	mess	_	_	NN	_	12	obj	_	_
+15	on	_	_	IN	_	17	case	_	_
+16	the	_	_	DT	_	17	det	_	_
+17	thing	_	_	NN	_	14	nmod	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 102
+1	but	_	_	CC	_	3	cc	_	_
+2	it	_	_	PRP	_	3	expl	_	_
+3	turns	_	_	VBZ	_	0	ROOT	_	_
+4	out	_	_	RP	_	3	compound:prt	_	_
+5	that	_	_	DT	_	6	det	_	_
+6	mess	_	_	NN	_	10	nsubj	_	_
+7	is	_	_	VBZ	_	10	cop	_	_
+8	a	_	_	DT	_	10	det	_	_
+9	fireworks	_	_	NNS	_	10	compound	_	_
+10	show	_	_	NN	_	3	ccomp	_	_
+11	or	_	_	CC	_	12	cc	_	_
+12	bouquet	_	_	NN	_	10	conj	_	_
+13	of	_	_	IN	_	14	case	_	_
+14	flowers	_	_	NNS	_	12	nmod	_	_
+15	or	_	_	CC	_	16	cc	_	_
+16	something	_	_	NN	_	10	conj	_	_
+
+# participantId = PIL036-A_19F
+# textType = Artist
+# cUnit = 103
+1	but	_	_	CC	_	5	cc	_	_
+2	it	_	_	PRP	_	5	nsubj	_	_
+3	was	_	_	VBD	_	5	cop	_	_
+4	really	_	_	RB	_	5	advmod	_	_
+5	pretty	_	_	JJ	_	0	ROOT	_	_

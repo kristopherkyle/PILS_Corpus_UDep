@@ -1,0 +1,998 @@
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 1
+0	all	_	_	RB	_	_	_	_	[2]:-1
+1	right	_	_	RB	_	_	_	_	[2]:-1
+2	the	_	_	DT	_	_	_	_	[2]:-1
+3	penguin	_	_	NN	_	_	_	_	[2]:-1
+4	is	_	_	VBZ	_	_	_	_	[2]:-1
+5	walking	_	_	VBG	_	_	_	_	[4]:-1
+6	toward	_	_	IN	_	_	_	_	[4]:-1
+7	an	_	_	DT	_	_	_	_	[4]:-1
+8	igloo	_	_	NN	_	_	_	_	[4]:-1
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 2
+0	he	_	_	PRP	_	_	_	_	[6]:-2
+1	opens	_	_	VBZ	_	_	_	_	[6]:-2
+2	the	_	_	DT	_	_	_	_	[6]:-2
+3	door	_	_	NN	_	_	_	_	[6]:-2
+4	walks	_	_	VBZ	_	_	_	_	[8]:-2
+5	into	_	_	IN	_	_	_	_	[8]:-2
+6	his	_	_	PRP$	_	_	_	_	[8]:-2
+7	house	_	_	NN	_	_	_	_	[8]:-2
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 3
+0	there	_	_	EX	_	_	_	_	[10]:-3
+1	is	_	_	VBZ	_	_	_	_	[10]:-3
+2	a	_	_	DT	_	_	_	_	[10]:-3
+3	ladder	_	_	NN	_	_	_	_	[10]:-3
+4	in	_	_	IN	_	_	_	_	[10]:-3
+5	the	_	_	DT	_	_	_	_	[10]:-3
+6	background	_	_	NN	_	_	_	_	[10]:-3
+7	a	_	_	DT	_	_	_	_	[10]:-3
+8	table	_	_	NN	_	_	_	_	[10]:-3
+9	with	_	_	IN	_	_	_	_	[10]:-3
+10	a	_	_	DT	_	_	_	_	[10]:-3
+11	chair	_	_	NN	_	_	_	_	[10]:-3
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 4
+0	he	_	_	PRP	_	_	_	_	[12]:-4
+1	puts	_	_	VBZ	_	_	_	_	[12]:-4
+2	down	_	_	<<<<<	_	_	_	_	[12]:-4
+3	what	_	_	WP	_	_	_	_	[14]:-4
+4	appears	_	_	VBZ	_	_	_	_	[14]:-4
+5	to	_	_	TO	_	_	_	_	[14]:-4
+6	be	_	_	VB	_	_	_	_	[14]:-4
+7	some	_	_	DT	_	_	_	_	[14]:-4
+8	paper	_	_	NN	_	_	_	_	[14]:-4
+9	on	_	_	IN	_	_	_	_	[14]:-4
+10	a	_	_	DT	_	_	_	_	[14]:-4
+11	sled	_	_	<<<<<	_	_	_	_	[14]:-4
+12	walks	_	_	<<<<<	_	_	_	_	[16]:-4
+13	over	_	_	<<<<<	_	_	_	_	[16]:-4
+14	to	_	_	IN	_	_	_	_	[16]:-4
+15	a	_	_	DT	_	_	_	_	[16]:-4
+16	chest	_	_	NN	_	_	_	_	[16]:-4
+17	opens	_	_	VBZ	_	_	_	_	[18]:-4
+18	the	_	_	DT	_	_	_	_	[18]:-4
+19	chest	_	_	NN	_	_	_	_	[18]:-4
+20	starts	_	_	<<<<<	_	_	_	_	[20]:-4
+21	rummaging	_	_	VBG	_	_	_	_	[20]:-4
+22	through	_	_	IN	_	_	_	_	[20]:-4
+23	it	_	_	PRP	_	_	_	_	[20]:-4
+24	throwing	_	_	VBG	_	_	_	_	[20]:-4
+25	out	_	_	RP	_	_	_	_	[20]:-4
+26	paper	_	_	NN	_	_	_	_	[20]:-4
+27	airplanes	_	_	NNS	_	_	_	_	[20]:-4
+28	clay	_	_	NN	_	_	_	_	[22]:-4
+29	blocks	_	_	NNS	_	_	_	_	[22]:-4
+30	discovers	_	_	VBZ	_	_	_	_	[24]:-4
+31	a	_	_	DT	_	_	_	_	[26]:-4
+32	briefcase	_	_	NN	_	_	_	_	[26]:-4
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 5
+0	now	_	_	RB	_	_	_	_	[28]:-5
+1	he	_	_	PRP	_	_	_	_	[28]:-5
+2	’s	_	_	VBZ	_	_	_	_	[28]:-5
+3	opening	_	_	VBG	_	_	_	_	[28]:-5
+4	the	_	_	DT	_	_	_	_	[28]:-5
+5	briefcase	_	_	NN	_	_	_	_	[28]:-5
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 6
+0	and	_	_	CC	_	_	_	_	[28]:-6
+1	there	_	_	EX	_	_	_	_	[28]:-6
+2	is	_	_	VBZ	_	_	_	_	[28]:-6
+3	a	_	_	DT	_	_	_	_	[28]:-6
+4	lot	_	_	NN	_	_	_	_	[28]:-6
+5	of	_	_	IN	_	_	_	_	[28]:-6
+6	paint	_	_	NN	_	_	_	_	[28]:-6
+7	in	_	_	IN	_	_	_	_	[28]:-6
+8	it	_	_	PRP	_	_	_	_	[28]:-6
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 7
+0	now	_	_	RB	_	_	_	_	[30]:-7
+1	he	_	_	PRP	_	_	_	_	[30]:-7
+2	’s	_	_	VBZ	_	_	_	_	[30]:-7
+3	tying	_	_	VBG	_	_	_	_	[30]:-7
+4	a	_	_	DT	_	_	_	_	[30]:-7
+5	rope	_	_	NN	_	_	_	_	[30]:-7
+6	to	_	_	<<<<<	_	_	_	_	[30]:-7
+7	the	_	_	DT	_	_	_	_	[30]:-7
+8	sled	_	_	NN	_	_	_	_	[30]:-7
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 8
+0	and	_	_	CC	_	_	_	_	[30]:-8
+1	he	_	_	PRP	_	_	_	_	[30]:-8
+2	’s	_	_	VBZ	_	_	_	_	[30]:-8
+3	walking	_	_	VBG	_	_	_	_	[30]:-8
+4	out	_	_	<<<<<	_	_	_	_	[30]:-8
+5	of	_	_	IN	_	_	_	_	[30]:-8
+6	his	_	_	PRP$	_	_	_	_	[30]:-8
+7	house	_	_	NN	_	_	_	_	[30]:-8
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 9
+0	but	_	_	CC	_	_	_	_	[32]:-9
+1	first	_	_	RB	_	_	_	_	[32]:-9
+2	he	_	_	PRP	_	_	_	_	[34]:-9
+3	has	_	_	VBZ	_	_	_	_	[34]:-9
+4	to	_	_	TO	_	_	_	_	[34]:-9
+5	grab	_	_	VB	_	_	_	_	[34]:-9
+6	an	_	_	DT	_	_	_	_	[36]:-9
+7	easel	_	_	NN	_	_	_	_	[36]:-9
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 10
+0	he	_	_	PRP	_	_	_	_	[38]:-10
+1	puts	_	_	VBZ	_	_	_	_	[38]:-10
+2	the	_	_	DT	_	_	_	_	[38]:-10
+3	easel	_	_	NN	_	_	_	_	[38]:-10
+4	on	_	_	IN	_	_	_	_	[38]:-10
+5	top	_	_	NN	_	_	_	_	[38]:-10
+6	of	_	_	IN	_	_	_	_	[38]:-10
+7	the	_	_	DT	_	_	_	_	[38]:-10
+8	briefcase	_	_	NN	_	_	_	_	[38]:-10
+9	which	_	_	WDT	_	_	_	_	[38]:-10
+10	is	_	_	VBZ	_	_	_	_	[38]:-10
+11	on	_	_	IN	_	_	_	_	[38]:-10
+12	the	_	_	DT	_	_	_	_	[38]:-10
+13	sled	_	_	NN	_	_	_	_	[38]:-10
+14	goes	_	_	VBZ	_	_	_	_	[40]:-10
+15	back	_	_	RB	_	_	_	_	[40]:-10
+16	into	_	_	IN	_	_	_	_	[40]:-10
+17	a	_	_	DT	_	_	_	_	[40]:-10
+18	bucket	_	_	NN	_	_	_	_	[40]:-10
+19	grabs	_	_	VBZ	_	_	_	_	[42]:-10
+20	his	_	_	PRP$	_	_	_	_	[42]:-10
+21	nice	_	_	JJ	_	_	_	_	[42]:-10
+22	little	_	_	JJ	_	_	_	_	[42]:-10
+23	hat	_	_	NN	_	_	_	_	[42]:-10
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 11
+0	and	_	_	CC	_	_	_	_	[44]:-11
+1	now	_	_	RB	_	_	_	_	[44]:-11
+2	he	_	_	PRP	_	_	_	_	[44]:-11
+3	is	_	_	VBZ	_	_	_	_	[44]:-11
+4	leaving	_	_	VBG	_	_	_	_	[44]:-11
+5	the	_	_	DT	_	_	_	_	[44]:-11
+6	igloo	_	_	NN	_	_	_	_	[44]:-11
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 12
+0	let	_	_	VB	_	_	_	_	[46]:-12
+1	us	_	_	PRP	_	_	_	_	[46]:-12
+2	see	_	_	VB	_	_	_	_	[46]:-12
+3	looks	_	_	VBZ	_	_	_	_	[48]:-12
+4	like	_	_	IN	_	_	_	_	[48]:-12
+5	he	_	_	PRP	_	_	_	_	[48]:-12
+6	’s	_	_	VBZ	_	_	_	_	[48]:-12
+7	in	_	_	IN	_	_	_	_	[48]:-12
+8	Antarctica	_	_	<<<<<	_	_	_	_	[50]:-12
+9	or	_	_	CC	_	_	_	_	[50]:-12
+10	somewhere	_	_	RB	_	_	_	_	[50]:-12
+11	maybe	_	_	RB	_	_	_	_	[52]:-12
+12	the	_	_	DT	_	_	_	_	[52]:-12
+13	North	_	_	NNP	_	_	_	_	[52]:-12
+14	Pole	_	_	NNP	_	_	_	_	[52]:-12
+15	somewhere	_	_	RB	_	_	_	_	[54]:-12
+16	very	_	_	RB	_	_	_	_	[54]:-12
+17	cold	_	_	JJ	_	_	_	_	[54]:-12
+18	walking	_	_	VBG	_	_	_	_	[56]:-12
+19	past	_	_	IN	_	_	_	_	[56]:-12
+20	a	_	_	DT	_	_	_	_	[56]:-12
+21	lot	_	_	NN	_	_	_	_	[56]:-12
+22	of	_	_	IN	_	_	_	_	[56]:-12
+23	icebergs	_	_	NNS	_	_	_	_	[58]:-12
+24	xxx	_	_	<<<<<	_	_	_	_	[60]:-12
+25	a	_	_	DT	_	_	_	_	[60]:-12
+26	word	_	_	NN	_	_	_	_	[60]:-12
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 13
+0	I	_	_	PRP	_	_	_	_	[62]:-13
+1	do	_	_	VBP	_	_	_	_	[62]:-13
+2	n’t	_	_	RB	_	_	_	_	[62]:-13
+3	know	_	_	VB	_	_	_	_	[62]:-13
+4	um	_	_	UH	_	_	_	_	[62]:-13
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 14
+0	he	_	_	PRP	_	_	_	_	[64]:-14
+1	’s	_	_	VBZ	_	_	_	_	[64]:-14
+2	looking	_	_	VBG	_	_	_	_	[64]:-14
+3	for	_	_	IN	_	_	_	_	[64]:-14
+4	something	_	_	NN	_	_	_	_	[64]:-14
+5	to	_	_	TO	_	_	_	_	[64]:-14
+6	paint	_	_	VB	_	_	_	_	[64]:-14
+7	sees	_	_	VBZ	_	_	_	_	[66]:-14
+8	a	_	_	DT	_	_	_	_	[66]:-14
+9	nice	_	_	JJ	_	_	_	_	[66]:-14
+10	tall	_	_	JJ	_	_	_	_	[66]:-14
+11	sculpture	_	_	NN	_	_	_	_	[68]:-14
+12	ice	_	_	NN	_	_	_	_	[68]:-14
+13	object	_	_	NN	_	_	_	_	[68]:-14
+14	trying	_	_	VBG	_	_	_	_	[70]:-14
+15	to	_	_	TO	_	_	_	_	[70]:-14
+16	decide	_	_	VB	_	_	_	_	[70]:-14
+17	whether	_	_	IN	_	_	_	_	[70]:-14
+18	or	_	_	CC	_	_	_	_	[70]:-14
+19	not	_	_	RB	_	_	_	_	[70]:-14
+20	he	_	_	PRP	_	_	_	_	[70]:-14
+21	wants	_	_	VBZ	_	_	_	_	[70]:-14
+22	to	_	_	TO	_	_	_	_	[70]:-14
+23	paint	_	_	VB	_	_	_	_	[70]:-14
+24	it	_	_	PRP	_	_	_	_	[70]:-14
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 15
+0	he	_	_	PRP	_	_	_	_	[70]:-15
+1	is	_	_	VBZ	_	_	_	_	[70]:-15
+2	framing	_	_	VBG	_	_	_	_	[70]:-15
+3	it	_	_	PRP	_	_	_	_	[70]:-15
+4	decides	_	_	VBZ	_	_	_	_	[72]:-15
+5	no	_	_	<<<<<	_	_	_	_	[72]:-15
+6	this	_	_	DT	_	_	_	_	[72]:-15
+7	is	_	_	VBZ	_	_	_	_	[72]:-15
+8	not	_	_	RB	_	_	_	_	[72]:-15
+9	good	_	_	JJ	_	_	_	_	[72]:-15
+10	enough	_	_	RB	_	_	_	_	[72]:-15
+11	for	_	_	IN	_	_	_	_	[72]:-15
+12	me	_	_	PRP	_	_	_	_	[72]:-15
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 16
+0	now	_	_	RB	_	_	_	_	[74]:-16
+1	he	_	_	PRP	_	_	_	_	[74]:-16
+2	continues	_	_	VBZ	_	_	_	_	[74]:-16
+3	on	_	_	IN	_	_	_	_	[74]:-16
+4	his	_	_	PRP$	_	_	_	_	[74]:-16
+5	journey	_	_	NN	_	_	_	_	[74]:-16
+6	walking	_	_	VBG	_	_	_	_	[76]:-16
+7	past	_	_	IN	_	_	_	_	[76]:-16
+8	many	_	_	JJ	_	_	_	_	[76]:-16
+9	more	_	_	JJR	_	_	_	_	[76]:-16
+10	giant	_	_	JJ	_	_	_	_	[76]:-16
+11	chunks	_	_	NNS	_	_	_	_	[76]:-16
+12	of	_	_	IN	_	_	_	_	[76]:-16
+13	ice	_	_	NN	_	_	_	_	[78]:-16
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 17
+0	the	_	_	DT	_	_	_	_	[80]:-17
+1	background	_	_	NN	_	_	_	_	[80]:-17
+2	is	_	_	VBZ	_	_	_	_	[80]:-17
+3	blue	_	_	JJ	_	_	_	_	[80]:-17
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 18
+0	the	_	_	DT	_	_	_	_	[82]:-18
+1	snow	_	_	NN	_	_	_	_	[82]:-18
+2	is	_	_	VBZ	_	_	_	_	[82]:-18
+3	white	_	_	JJ	_	_	_	_	[82]:-18
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 19
+0	he	_	_	PRP	_	_	_	_	[84]:-19
+1	’s	_	_	VBZ	_	_	_	_	[84]:-19
+2	pushing	_	_	VBG	_	_	_	_	[84]:-19
+3	his	_	_	PRP$	_	_	_	_	[84]:-19
+4	sled	_	_	<<<<<	_	_	_	_	[84]:-19
+5	kind	_	_	<<<<<	_	_	_	_	[84]:-19
+6	of	_	_	<<<<<	_	_	_	_	[84]:-19
+7	like	_	_	<<<<<	_	_	_	_	[84]:-19
+8	you	_	_	PRP	_	_	_	_	[84]:-19
+9	would	_	_	MD	_	_	_	_	[84]:-19
+10	if	_	_	IN	_	_	_	_	[86]:-19
+11	you	_	_	PRP	_	_	_	_	[86]:-19
+12	were	_	_	VBD	_	_	_	_	[86]:-19
+13	riding	_	_	VBG	_	_	_	_	[86]:-19
+14	a	_	_	DT	_	_	_	_	[86]:-19
+15	grocery	_	_	NN	_	_	_	_	[86]:-19
+16	cart	_	_	NN	_	_	_	_	[86]:-19
+17	stumbles	_	_	<<<<<	_	_	_	_	[88]:-19
+18	upon	_	_	IN	_	_	_	_	[88]:-19
+19	a	_	_	DT	_	_	_	_	[88]:-19
+20	beautiful	_	_	JJ	_	_	_	_	[88]:-19
+21	looking	_	_	VBG	_	_	_	_	[88]:-19
+22	piece	_	_	NN	_	_	_	_	[88]:-19
+23	of	_	_	IN	_	_	_	_	[88]:-19
+24	ice	_	_	NN	_	_	_	_	[88]:-19
+25	stumbles	_	_	VBZ	_	_	_	_	[90]:-19
+26	to	_	_	<<<<<	_	_	_	_	[90]:-19
+27	the	_	_	DT	_	_	_	_	[90]:-19
+28	ground	_	_	NN	_	_	_	_	[90]:-19
+29	half	_	_	NN	_	_	_	_	[92]:-19
+30	falls	_	_	VBZ	_	_	_	_	[92]:-19
+31	off	_	_	<<<<<	_	_	_	_	[92]:-19
+32	stands	_	_	VBZ	_	_	_	_	[94]:-19
+33	up	_	_	<<<<<	_	_	_	_	[94]:-19
+34	puts	_	_	VBZ	_	_	_	_	[94]:-19
+35	the	_	_	DT	_	_	_	_	[94]:-19
+36	hat	_	_	NN	_	_	_	_	[94]:-19
+37	back	_	_	<<<<<	_	_	_	_	[94]:-19
+38	on	_	_	<<<<<	_	_	_	_	[94]:-19
+39	and	_	_	CC	_	_	_	_	[94]:-19
+40	begins	_	_	VBZ	_	_	_	_	[94]:-19
+41	framing	_	_	VBG	_	_	_	_	[94]:-19
+42	this	_	_	DT	_	_	_	_	[94]:-19
+43	new	_	_	JJ	_	_	_	_	[94]:-19
+44	wonderful	_	_	JJ	_	_	_	_	[96]:-19
+45	looking	_	_	VBG	_	_	_	_	[96]:-19
+46	artwork	_	_	NN	_	_	_	_	[98]:-19
+47	that	_	_	<<<<<	_	_	_	_	[98]:-19
+48	he	_	_	PRP	_	_	_	_	[98]:-19
+49	’s	_	_	VBZ	_	_	_	_	[98]:-19
+50	I	_	_	PRP	_	_	_	_	[98]:-19
+51	do	_	_	<<<<<	_	_	_	_	[98]:-19
+52	n’t	_	_	RB	_	_	_	_	[98]:-19
+53	even	_	_	RB	_	_	_	_	[98]:-19
+54	know	_	_	VB	_	_	_	_	[98]:-19
+55	okay	_	_	<<<<<	_	_	_	_	[100]:-19
+56	sets	_	_	VBZ	_	_	_	_	[100]:-19
+57	up	_	_	<<<<<	_	_	_	_	[100]:-19
+58	his	_	_	PRP$	_	_	_	_	[100]:-19
+59	easel	_	_	NN	_	_	_	_	[100]:-19
+60	gets	_	_	VBZ	_	_	_	_	[102]:-19
+61	his	_	_	PRP$	_	_	_	_	[102]:-19
+62	paint	_	_	NN	_	_	_	_	[102]:-19
+63	ready	_	_	JJ	_	_	_	_	[102]:-19
+64	begins	_	_	VBZ	_	_	_	_	[104]:-19
+65	to	_	_	TO	_	_	_	_	[104]:-19
+66	paint	_	_	VB	_	_	_	_	[104]:-19
+67	the	_	_	DT	_	_	_	_	[106]:-19
+68	ice	_	_	NN	_	_	_	_	[106]:-19
+69	starts	_	_	VBZ	_	_	_	_	[108]:-19
+70	with	_	_	IN	_	_	_	_	[108]:-19
+71	an	_	_	DT	_	_	_	_	[108]:-19
+72	outline	_	_	NN	_	_	_	_	[108]:-19
+73	in	_	_	IN	_	_	_	_	[108]:-19
+74	what	_	_	WP	_	_	_	_	[108]:-19
+75	appears	_	_	VBZ	_	_	_	_	[108]:-19
+76	to	_	_	TO	_	_	_	_	[108]:-19
+77	be	_	_	VB	_	_	_	_	[108]:-19
+78	black	_	_	JJ	_	_	_	_	[108]:-19
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 20
+0	um	_	_	UH	_	_	_	_	[110]:-20
+1	let	_	_	<<<<<	_	_	_	_	[110]:-20
+2	us	_	_	PRP	_	_	_	_	[110]:-20
+3	see	_	_	VB	_	_	_	_	[110]:-20
+4	he	_	_	PRP	_	_	_	_	[110]:-20
+5	still	_	_	RB	_	_	_	_	[110]:-20
+6	has	_	_	VBZ	_	_	_	_	[110]:-20
+7	his	_	_	PRP$	_	_	_	_	[110]:-20
+8	top	_	_	JJ	_	_	_	_	[110]:-20
+9	hat	_	_	NN	_	_	_	_	[110]:-20
+10	on	_	_	<<<<<	_	_	_	_	[110]:-20
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 21
+0	he	_	_	PRP	_	_	_	_	[112]:-21
+1	approves	_	_	VBZ	_	_	_	_	[112]:-21
+2	of	_	_	IN	_	_	_	_	[112]:-21
+3	his	_	_	PRP$	_	_	_	_	[112]:-21
+4	outline	_	_	NN	_	_	_	_	[112]:-21
+5	takes	_	_	VBZ	_	_	_	_	[114]:-21
+6	a	_	_	DT	_	_	_	_	[114]:-21
+7	better	_	_	<<<<<	_	_	_	_	[114]:-21
+8	look	_	_	NN	_	_	_	_	[114]:-21
+9	changes	_	_	VBZ	_	_	_	_	[114]:-21
+10	to	_	_	<<<<<	_	_	_	_	[114]:-21
+11	blue	_	_	<<<<<	_	_	_	_	[114]:-21
+12	I	_	_	PRP	_	_	_	_	[114]:-21
+13	think	_	_	<<<<<	_	_	_	_	[114]:-21
+14	adds	_	_	VBZ	_	_	_	_	[116]:-21
+15	in	_	_	<<<<<	_	_	_	_	[116]:-21
+16	some	_	_	DT	_	_	_	_	[116]:-21
+17	more	_	_	<<<<<	_	_	_	_	[116]:-21
+18	detail	_	_	NN	_	_	_	_	[116]:-21
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 22
+0	he	_	_	PRP	_	_	_	_	[116]:-22
+1	just	_	_	RB	_	_	_	_	[116]:-22
+2	doing	_	_	VBG	_	_	_	_	[116]:-22
+3	the	_	_	DT	_	_	_	_	[116]:-22
+4	basic	_	_	JJ	_	_	_	_	[116]:-22
+5	outlines	_	_	NNS	_	_	_	_	[116]:-22
+6	right	_	_	RB	_	_	_	_	[116]:-22
+7	now	_	_	RB	_	_	_	_	[116]:-22
+8	begins	_	_	VBZ	_	_	_	_	[118]:-22
+9	shading	_	_	VBG	_	_	_	_	[118]:-22
+10	I	_	_	PRP	_	_	_	_	[118]:-22
+11	believe	_	_	<<<<<	_	_	_	_	[118]:-22
+12	very	_	_	RB	_	_	_	_	[120]:-22
+13	meticulous	_	_	JJ	_	_	_	_	[120]:-22
+14	very	_	_	RB	_	_	_	_	[120]:-22
+15	well	_	_	RB	_	_	_	_	[120]:-22
+16	thought	_	_	<<<<<	_	_	_	_	[120]:-22
+17	out	_	_	RP	_	_	_	_	[120]:-22
+18	the	_	_	DT	_	_	_	_	[120]:-22
+19	penguin	_	_	NN	_	_	_	_	[120]:-22
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 23
+0	oh	_	_	UH	_	_	_	_	[122]:-23
+1	wow	_	_	UH	_	_	_	_	[122]:-23
+2	a	_	_	DT	_	_	_	_	[122]:-23
+3	seal	_	_	NN	_	_	_	_	[122]:-23
+4	has	_	_	VBZ	_	_	_	_	[122]:-23
+5	appeared	_	_	VBN	_	_	_	_	[122]:-23
+6	behind	_	_	IN	_	_	_	_	[122]:-23
+7	the	_	_	DT	_	_	_	_	[122]:-23
+8	er	_	_	UH	_	_	_	_	[124]:-23
+9	ice	_	_	NN	_	_	_	_	[124]:-23
+10	block	_	_	NN	_	_	_	_	[124]:-23
+11	kind	_	_	<<<<<	_	_	_	_	[126]:-23
+12	of	_	_	<<<<<	_	_	_	_	[126]:-23
+13	dancing	_	_	VBG	_	_	_	_	[126]:-23
+14	at	_	_	IN	_	_	_	_	[126]:-23
+15	him	_	_	PRP	_	_	_	_	[126]:-23
+16	trying	_	_	VBG	_	_	_	_	[126]:-23
+17	to	_	_	TO	_	_	_	_	[126]:-23
+18	get	_	_	VB	_	_	_	_	[126]:-23
+19	his	_	_	PRP$	_	_	_	_	[126]:-23
+20	attention	_	_	NN	_	_	_	_	[126]:-23
+21	shimmies	_	_	<<<<<	_	_	_	_	[128]:-23
+22	on	_	_	<<<<<	_	_	_	_	[128]:-23
+23	out	_	_	<<<<<	_	_	_	_	[128]:-23
+24	starts	_	_	VBZ	_	_	_	_	[128]:-23
+25	doing	_	_	VBG	_	_	_	_	[128]:-23
+26	another	_	_	DT	_	_	_	_	[128]:-23
+27	dance	_	_	NN	_	_	_	_	[128]:-23
+28	looks	_	_	VBZ	_	_	_	_	[130]:-23
+29	super	_	_	<<<<<	_	_	_	_	[130]:-23
+30	happy	_	_	JJ	_	_	_	_	[130]:-23
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 24
+0	the	_	_	DT	_	_	_	_	[130]:-24
+1	penguin	_	_	NN	_	_	_	_	[130]:-24
+2	says	_	_	VBZ	_	_	_	_	[130]:-24
+3	wait	_	_	<<<<<	_	_	_	_	[130]:-24
+4	let	_	_	<<<<<	_	_	_	_	[132]:-24
+5	me	_	_	PRP	_	_	_	_	[132]:-24
+6	paint	_	_	VB	_	_	_	_	[132]:-24
+7	you	_	_	PRP	_	_	_	_	[132]:-24
+8	gets	_	_	VBZ	_	_	_	_	[134]:-24
+9	rid	_	_	<<<<<	_	_	_	_	[134]:-24
+10	of	_	_	IN	_	_	_	_	[134]:-24
+11	his	_	_	PRP$	_	_	_	_	[134]:-24
+12	old	_	_	JJ	_	_	_	_	[134]:-24
+13	piece	_	_	NN	_	_	_	_	[134]:-24
+14	brings	_	_	VBZ	_	_	_	_	[136]:-24
+15	out	_	_	RP	_	_	_	_	[136]:-24
+16	a	_	_	DT	_	_	_	_	[136]:-24
+17	new	_	_	JJ	_	_	_	_	[136]:-24
+18	blank	_	_	JJ	_	_	_	_	[136]:-24
+19	canvas	_	_	NN	_	_	_	_	[136]:-24
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 25
+0	meanwhile	_	_	RB	_	_	_	_	[138]:-25
+1	the	_	_	DT	_	_	_	_	[138]:-25
+2	seal	_	_	NN	_	_	_	_	[138]:-25
+3	has	_	_	VBZ	_	_	_	_	[138]:-25
+4	brought	_	_	VBN	_	_	_	_	[138]:-25
+5	out	_	_	RP	_	_	_	_	[138]:-25
+6	a	_	_	DT	_	_	_	_	[138]:-25
+7	little	_	_	JJ	_	_	_	_	[138]:-25
+8	stand	_	_	NN	_	_	_	_	[140]:-25
+9	for	_	_	IN	_	_	_	_	[140]:-25
+10	him	_	_	PRP	_	_	_	_	[140]:-25
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 26
+0	seal	_	_	<<<<<	_	_	_	_	[142]:-26
+1	jumps	_	_	VBZ	_	_	_	_	[142]:-26
+2	on	_	_	IN	_	_	_	_	[142]:-26
+3	the	_	_	DT	_	_	_	_	[142]:-26
+4	stand	_	_	NN	_	_	_	_	[142]:-26
+5	does	_	_	VBZ	_	_	_	_	[142]:-26
+6	a	_	_	DT	_	_	_	_	[142]:-26
+7	little	_	_	JJ	_	_	_	_	[142]:-26
+8	happy	_	_	JJ	_	_	_	_	[142]:-26
+9	dance	_	_	NN	_	_	_	_	[142]:-26
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 27
+0	and	_	_	CC	_	_	_	_	[144]:-27
+1	the	_	_	DT	_	_	_	_	[144]:-27
+2	penguin	_	_	NN	_	_	_	_	[144]:-27
+3	begins	_	_	VBZ	_	_	_	_	[144]:-27
+4	painting	_	_	VBG	_	_	_	_	[144]:-27
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 28
+0	the	_	_	DT	_	_	_	_	[148]:-28
+1	seal	_	_	NN	_	_	_	_	[148]:-28
+2	is	_	_	VBZ	_	_	_	_	[148]:-28
+3	gray	_	_	JJ	_	_	_	_	[148]:-28
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 29
+0	but	_	_	CC	_	_	_	_	[148]:-29
+1	he	_	_	PRP	_	_	_	_	[148]:-29
+2	starts	_	_	VBZ	_	_	_	_	[148]:-29
+3	painting	_	_	VBG	_	_	_	_	[148]:-29
+4	in	_	_	IN	_	_	_	_	[150]:-29
+5	red	_	_	JJ	_	_	_	_	[150]:-29
+6	gots	_	_	<<<<<	_	_	_	_	[152]:-29
+7	the	_	_	DT	_	_	_	_	[152]:-29
+8	eyes	_	_	NNS	_	_	_	_	[152]:-29
+9	gets	_	_	VBZ	_	_	_	_	[152]:-29
+10	the	_	_	DT	_	_	_	_	[152]:-29
+11	mouth	_	_	NN	_	_	_	_	[152]:-29
+12	gets	_	_	VBZ	_	_	_	_	[152]:-29
+13	the	_	_	DT	_	_	_	_	[152]:-29
+14	smile	_	_	NN	_	_	_	_	[152]:-29
+15	then	_	_	RB	_	_	_	_	[152]:-29
+16	shakes	_	_	VBZ	_	_	_	_	[152]:-29
+17	his	_	_	PRP$	_	_	_	_	[152]:-29
+18	head	_	_	NN	_	_	_	_	[152]:-29
+19	because	_	_	IN	_	_	_	_	[152]:-29
+20	this	_	_	DT	_	_	_	_	[152]:-29
+21	seal	_	_	NN	_	_	_	_	[152]:-29
+22	has	_	_	VBZ	_	_	_	_	[152]:-29
+23	changed	_	_	VBN	_	_	_	_	[152]:-29
+24	poses	_	_	NNS	_	_	_	_	[154]:-29
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 30
+0	penguin	_	_	<<<<<	_	_	_	_	[156]:-30
+1	says	_	_	VBZ	_	_	_	_	[156]:-30
+2	no	_	_	<<<<<	_	_	_	_	[156]:-30
+3	that	_	_	<<<<<	_	_	_	_	[156]:-30
+4	is	_	_	VBZ	_	_	_	_	[156]:-30
+5	not	_	_	RB	_	_	_	_	[156]:-30
+6	okay	_	_	<<<<<	_	_	_	_	[156]:-30
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 31
+0	penguin	_	_	<<<<<	_	_	_	_	[158]:-31
+1	says	_	_	VBZ	_	_	_	_	[158]:-31
+2	what	_	_	WP	_	_	_	_	[158]:-31
+3	are	_	_	<<<<<	_	_	_	_	[158]:-31
+4	you	_	_	PRP	_	_	_	_	[158]:-31
+5	talking	_	_	VBG	_	_	_	_	[158]:-31
+6	about	_	_	IN	_	_	_	_	[158]:-31
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 32
+0	let	_	_	<<<<<	_	_	_	_	[158]:-32
+1	me	_	_	PRP	_	_	_	_	[158]:-32
+2	keep	_	_	VB	_	_	_	_	[158]:-32
+3	dancing	_	_	VBG	_	_	_	_	[158]:-32
+4	so	_	_	<<<<<	_	_	_	_	[160]:-32
+5	keep	_	_	VB	_	_	_	_	[160]:-32
+6	switching	_	_	VBG	_	_	_	_	[160]:-32
+7	up	_	_	<<<<<	_	_	_	_	[160]:-32
+8	the	_	_	DT	_	_	_	_	[160]:-32
+9	pose	_	_	NN	_	_	_	_	[160]:-32
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 33
+0	now	_	_	RB	_	_	_	_	[162]:-33
+1	he	_	_	PRP	_	_	_	_	[162]:-33
+2	’s	_	_	VBZ	_	_	_	_	[162]:-33
+3	laying	_	_	VBG	_	_	_	_	[162]:-33
+4	on	_	_	IN	_	_	_	_	[162]:-33
+5	his	_	_	PRP$	_	_	_	_	[162]:-33
+6	back	_	_	NN	_	_	_	_	[162]:-33
+7	doing	_	_	VBG	_	_	_	_	[162]:-33
+8	a	_	_	DT	_	_	_	_	[162]:-33
+9	little	_	_	JJ	_	_	_	_	[162]:-33
+10	worm	_	_	NN	_	_	_	_	[162]:-33
+11	in	_	_	IN	_	_	_	_	[162]:-33
+12	the	_	_	DT	_	_	_	_	[162]:-33
+13	air	_	_	NN	_	_	_	_	[162]:-33
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 34
+0	penguin	_	_	<<<<<	_	_	_	_	[164]:-34
+1	says	_	_	VBZ	_	_	_	_	[164]:-34
+2	nuh	_	_	UH	_	_	_	_	[164]:-34
+3	uh	_	_	UH	_	_	_	_	[164]:-34
+4	uh	_	_	UH	_	_	_	_	[164]:-34
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 35
+0	now	_	_	RB	_	_	_	_	[166]:-35
+1	he	_	_	PRP	_	_	_	_	[166]:-35
+2	's	_	_	VBZ	_	_	_	_	[166]:-35
+3	gotten	_	_	VBN	_	_	_	_	[166]:-35
+4	rid	_	_	<<<<<	_	_	_	_	[166]:-35
+5	of	_	_	IN	_	_	_	_	[166]:-35
+6	the	_	_	DT	_	_	_	_	[166]:-35
+7	first	_	_	JJ	_	_	_	_	[166]:-35
+8	portrait	_	_	NN	_	_	_	_	[166]:-35
+9	get	_	_	VB	_	_	_	_	[168]:-35
+10	some	_	_	DT	_	_	_	_	[168]:-35
+11	yellow	_	_	JJ	_	_	_	_	[168]:-35
+12	paint	_	_	NN	_	_	_	_	[168]:-35
+13	out	_	_	RP	_	_	_	_	[168]:-35
+14	and	_	_	CC	_	_	_	_	[168]:-35
+15	starts	_	_	VBZ	_	_	_	_	[168]:-35
+16	painting	_	_	VBG	_	_	_	_	[168]:-35
+17	the	_	_	DT	_	_	_	_	[168]:-35
+18	seal	_	_	NN	_	_	_	_	[168]:-35
+19	's	_	_	POS	_	_	_	_	[168]:-35
+20	new	_	_	JJ	_	_	_	_	[168]:-35
+21	pose	_	_	NN	_	_	_	_	[168]:-35
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 36
+0	seal	_	_	NN	_	_	_	_	[170]:-36
+1	is	_	_	VBZ	_	_	_	_	[170]:-36
+2	on	_	_	IN	_	_	_	_	[170]:-36
+3	his	_	_	PRP$	_	_	_	_	[170]:-36
+4	side	_	_	NN	_	_	_	_	[170]:-36
+5	in	_	_	IN	_	_	_	_	[170]:-36
+6	this	_	_	DT	_	_	_	_	[170]:-36
+7	one	_	_	<<<<<	_	_	_	_	[170]:-36
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 37
+0	but	_	_	CC	_	_	_	_	[172]:-37
+1	wait	_	_	<<<<<	_	_	_	_	[172]:-37
+2	the	_	_	DT	_	_	_	_	[172]:-37
+3	seal	_	_	NN	_	_	_	_	[172]:-37
+4	stood	_	_	VBD	_	_	_	_	[172]:-37
+5	up	_	_	<<<<<	_	_	_	_	[172]:-37
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 38
+0	and	_	_	CC	_	_	_	_	[174]:-38
+1	now	_	_	RB	_	_	_	_	[174]:-38
+2	the	_	_	DT	_	_	_	_	[174]:-38
+3	penguin	_	_	NN	_	_	_	_	[174]:-38
+4	has	_	_	VBZ	_	_	_	_	[174]:-38
+5	to	_	_	TO	_	_	_	_	[174]:-38
+6	restart	_	_	VB	_	_	_	_	[174]:-38
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 39
+0	penguin	_	_	<<<<<	_	_	_	_	[176]:-39
+1	walks	_	_	VBZ	_	_	_	_	[176]:-39
+2	over	_	_	<<<<<	_	_	_	_	[176]:-39
+3	to	_	_	<<<<<	_	_	_	_	[176]:-39
+4	seal	_	_	NN	_	_	_	_	[176]:-39
+5	starts	_	_	VBZ	_	_	_	_	[176]:-39
+6	choking	_	_	VBG	_	_	_	_	[176]:-39
+7	him	_	_	PRP	_	_	_	_	[176]:-39
+8	out	_	_	RP	_	_	_	_	[176]:-39
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 40
+0	seal	_	_	NN	_	_	_	_	[178]:-40
+1	gets	_	_	VBZ	_	_	_	_	[178]:-40
+2	all	_	_	RB	_	_	_	_	[178]:-40
+3	sad	_	_	JJ	_	_	_	_	[178]:-40
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 41
+0	cuts	_	_	<<<<<	_	_	_	_	[180]:-41
+1	to	_	_	<<<<<	_	_	_	_	[180]:-41
+2	the	_	_	DT	_	_	_	_	[180]:-41
+3	penguin	_	_	NN	_	_	_	_	[180]:-41
+4	getting	_	_	VBG	_	_	_	_	[182]:-41
+5	a	_	_	DT	_	_	_	_	[182]:-41
+6	new	_	_	JJ	_	_	_	_	[182]:-41
+7	canvas	_	_	NN	_	_	_	_	[184]:-41
+8	starts	_	_	VBZ	_	_	_	_	[188]:-41
+9	painting	_	_	VBG	_	_	_	_	[188]:-41
+10	a	_	_	DT	_	_	_	_	[188]:-41
+11	picture	_	_	NN	_	_	_	_	[188]:-41
+12	of	_	_	IN	_	_	_	_	[188]:-41
+13	the	_	_	DT	_	_	_	_	[188]:-41
+14	sad	_	_	JJ	_	_	_	_	[188]:-41
+15	seal	_	_	NN	_	_	_	_	[188]:-41
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 42
+0	seal	_	_	NN	_	_	_	_	[190]:-42
+1	realizes	_	_	VBZ	_	_	_	_	[190]:-42
+2	this	_	_	DT	_	_	_	_	[190]:-42
+3	throws	_	_	VBZ	_	_	_	_	[192]:-42
+4	red	_	_	JJ	_	_	_	_	[192]:-42
+5	paint	_	_	NN	_	_	_	_	[192]:-42
+6	at	_	_	IN	_	_	_	_	[192]:-42
+7	it	_	_	PRP	_	_	_	_	[192]:-42
+8	ruins	_	_	<<<<<	_	_	_	_	[192]:-42
+9	the	_	_	DT	_	_	_	_	[192]:-42
+10	painting	_	_	<<<<<	_	_	_	_	[192]:-42
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 43
+0	and	_	_	CC	_	_	_	_	[194]:-43
+1	now	_	_	RB	_	_	_	_	[194]:-43
+2	they	_	_	PRP	_	_	_	_	[194]:-43
+3	are	_	_	VBP	_	_	_	_	[194]:-43
+4	in	_	_	IN	_	_	_	_	[194]:-43
+5	a	_	_	DT	_	_	_	_	[194]:-43
+6	quarrel	_	_	NN	_	_	_	_	[194]:-43
+7	kind	_	_	<<<<<	_	_	_	_	[196]:-43
+8	of	_	_	<<<<<	_	_	_	_	[196]:-43
+9	beefing	_	_	VBG	_	_	_	_	[196]:-43
+10	right	_	_	RB	_	_	_	_	[196]:-43
+11	now	_	_	RB	_	_	_	_	[196]:-43
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 44
+0	single	_	_	JJ	_	_	_	_	[198]:-44
+1	is	_	_	VBZ	_	_	_	_	[198]:-44
+2	dancing	_	_	VBG	_	_	_	_	[198]:-44
+3	trying	_	_	VBG	_	_	_	_	[198]:-44
+4	to	_	_	TO	_	_	_	_	[198]:-44
+5	have	_	_	VB	_	_	_	_	[198]:-44
+6	a	_	_	DT	_	_	_	_	[198]:-44
+7	good	_	_	JJ	_	_	_	_	[198]:-44
+8	time	_	_	NN	_	_	_	_	[198]:-44
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 45
+0	penguin	_	_	NN	_	_	_	_	[200]:-45
+1	grabs	_	_	VBZ	_	_	_	_	[200]:-45
+2	green	_	_	JJ	_	_	_	_	[200]:-45
+3	paint	_	_	NN	_	_	_	_	[200]:-45
+4	shakes	_	_	VBZ	_	_	_	_	[202]:-45
+5	his	_	_	PRP$	_	_	_	_	[202]:-45
+6	head	_	_	NN	_	_	_	_	[202]:-45
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 46
+0	seal	_	_	<<<<<	_	_	_	_	[204]:-46
+1	is	_	_	VBZ	_	_	_	_	[204]:-46
+2	looking	_	_	VBG	_	_	_	_	[204]:-46
+3	at	_	_	IN	_	_	_	_	[204]:-46
+4	the	_	_	DT	_	_	_	_	[204]:-46
+5	previous	_	_	JJ	_	_	_	_	[204]:-46
+6	artworks	_	_	NNS	_	_	_	_	[204]:-46
+7	does	_	_	VBZ	_	_	_	_	[204]:-46
+8	not	_	_	RB	_	_	_	_	[204]:-46
+9	approve	_	_	VB	_	_	_	_	[204]:-46
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 47
+0	now	_	_	RB	_	_	_	_	[206]:-47
+1	he	_	_	PRP	_	_	_	_	[206]:-47
+2	’s	_	_	VBZ	_	_	_	_	[206]:-47
+3	rolling	_	_	VBG	_	_	_	_	[206]:-47
+4	around	_	_	<<<<<	_	_	_	_	[206]:-47
+5	like	_	_	IN	_	_	_	_	[206]:-47
+6	a	_	_	DT	_	_	_	_	[206]:-47
+7	tire	_	_	NN	_	_	_	_	[206]:-47
+8	did	_	_	VBD	_	_	_	_	[208]:-47
+9	n’t	_	_	RB	_	_	_	_	[208]:-47
+10	know	_	_	VB	_	_	_	_	[208]:-47
+11	that	_	_	<<<<<	_	_	_	_	[208]:-47
+12	was	_	_	VBD	_	_	_	_	[208]:-47
+13	possible	_	_	JJ	_	_	_	_	[208]:-47
+14	while	_	_	IN	_	_	_	_	[210]:-47
+15	the	_	_	DT	_	_	_	_	[210]:-47
+16	penguin	_	_	NN	_	_	_	_	[210]:-47
+17	chases	_	_	VBZ	_	_	_	_	[210]:-47
+18	him	_	_	PRP	_	_	_	_	[210]:-47
+19	around	_	_	<<<<<	_	_	_	_	[210]:-47
+20	with	_	_	IN	_	_	_	_	[210]:-47
+21	paint	_	_	NN	_	_	_	_	[210]:-47
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 48
+0	now	_	_	RB	_	_	_	_	[212]:-48
+1	they	_	_	PRP	_	_	_	_	[212]:-48
+2	are	_	_	VBP	_	_	_	_	[212]:-48
+3	beefing	_	_	VBG	_	_	_	_	[212]:-48
+4	again	_	_	RB	_	_	_	_	[212]:-48
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 49
+0	seal	_	_	<<<<<	_	_	_	_	[212]:-49
+1	is	_	_	VBZ	_	_	_	_	[212]:-49
+2	saying	_	_	VBG	_	_	_	_	[212]:-49
+3	nuh	_	_	UH	_	_	_	_	[212]:-49
+4	uh	_	_	UH	_	_	_	_	[212]:-49
+5	uh	_	_	UH	_	_	_	_	[212]:-49
+6	shakes	_	_	VBZ	_	_	_	_	[214]:-49
+7	his	_	_	PRP$	_	_	_	_	[214]:-49
+8	head	_	_	NN	_	_	_	_	[214]:-49
+9	starts	_	_	VBZ	_	_	_	_	[214]:-49
+10	dancing	_	_	VBG	_	_	_	_	[214]:-49
+11	again	_	_	RB	_	_	_	_	[214]:-49
+12	and	_	_	CC	_	_	_	_	[214]:-49
+13	squirts	_	_	VBZ	_	_	_	_	[214]:-49
+14	a	_	_	DT	_	_	_	_	[214]:-49
+15	ton	_	_	NN	_	_	_	_	[216]:-49
+16	of	_	_	IN	_	_	_	_	[216]:-49
+17	paint	_	_	NN	_	_	_	_	[216]:-49
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 50
+0	now	_	_	RB	_	_	_	_	[218]:-50
+1	they	_	_	PRP	_	_	_	_	[218]:-50
+2	are	_	_	VBP	_	_	_	_	[218]:-50
+3	both	_	_	<<<<<	_	_	_	_	[218]:-50
+4	covered	_	_	VBN	_	_	_	_	[218]:-50
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 51
+0	seal	_	_	NN	_	_	_	_	[218]:-51
+1	is	_	_	VBZ	_	_	_	_	[218]:-51
+2	covered	_	_	VBN	_	_	_	_	[218]:-51
+3	in	_	_	IN	_	_	_	_	[218]:-51
+4	orange	_	_	JJ	_	_	_	_	[218]:-51
+5	paint	_	_	NN	_	_	_	_	[218]:-51
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 52
+0	penguin	_	_	<<<<<	_	_	_	_	[220]:-52
+1	is	_	_	VBZ	_	_	_	_	[220]:-52
+2	very	_	_	RB	_	_	_	_	[220]:-52
+3	happy	_	_	JJ	_	_	_	_	[220]:-52
+4	job	_	_	NN	_	_	_	_	[220]:-52
+5	well	_	_	RB	_	_	_	_	[220]:-52
+6	done	_	_	<<<<<	_	_	_	_	[220]:-52
+7	packs	_	_	VBZ	_	_	_	_	[222]:-52
+8	his	_	_	PRP$	_	_	_	_	[222]:-52
+9	stuff	_	_	NN	_	_	_	_	[222]:-52
+10	back	_	_	<<<<<	_	_	_	_	[222]:-52
+11	into	_	_	IN	_	_	_	_	[222]:-52
+12	the	_	_	DT	_	_	_	_	[222]:-52
+13	sled	_	_	NN	_	_	_	_	[222]:-52
+14	closes	_	_	VBZ	_	_	_	_	[224]:-52
+15	the	_	_	DT	_	_	_	_	[224]:-52
+16	chest	_	_	NN	_	_	_	_	[224]:-52
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 53
+0	and	_	_	CC	_	_	_	_	[226]:-53
+1	the	_	_	DT	_	_	_	_	[228]:-53
+2	seal	_	_	NN	_	_	_	_	[228]:-53
+3	begins	_	_	VBZ	_	_	_	_	[230]:-53
+4	to	_	_	TO	_	_	_	_	[230]:-53
+5	balance	_	_	<<<<<	_	_	_	_	[230]:-53
+6	the	_	_	DT	_	_	_	_	[230]:-53
+7	easel	_	_	NN	_	_	_	_	[230]:-53
+8	on	_	_	IN	_	_	_	_	[230]:-53
+9	his	_	_	PRP$	_	_	_	_	[230]:-53
+10	nose	_	_	NN	_	_	_	_	[230]:-53
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 54
+0	this	_	_	DT	_	_	_	_	[232]:-54
+1	is	_	_	VBZ	_	_	_	_	[232]:-54
+2	a	_	_	DT	_	_	_	_	[232]:-54
+3	wonderful	_	_	JJ	_	_	_	_	[232]:-54
+4	sight	_	_	NN	_	_	_	_	[232]:-54
+5	to	_	_	TO	_	_	_	_	[232]:-54
+6	see	_	_	VB	_	_	_	_	[234]:-54
+7	says	_	_	VBZ	_	_	_	_	[234]:-54
+8	the	_	_	DT	_	_	_	_	[234]:-54
+9	penguin	_	_	NN	_	_	_	_	[234]:-54
+10	very	_	_	RB	_	_	_	_	[236]:-54
+11	joyous	_	_	JJ	_	_	_	_	[236]:-54
+12	very	_	_	RB	_	_	_	_	[236]:-54
+13	happy	_	_	JJ	_	_	_	_	[236]:-54
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 55
+0	and	_	_	CC	_	_	_	_	[238]:-55
+1	I	_	_	PRP	_	_	_	_	[238]:-55
+2	think	_	_	<<<<<	_	_	_	_	[238]:-55
+3	they	_	_	PRP	_	_	_	_	[238]:-55
+4	are	_	_	VBP	_	_	_	_	[238]:-55
+5	friends	_	_	NNS	_	_	_	_	[238]:-55
+6	again	_	_	RB	_	_	_	_	[238]:-55
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 56
+0	but	_	_	CC	_	_	_	_	[240]:-56
+1	the	_	_	DT	_	_	_	_	[242]:-56
+2	penguin	_	_	NN	_	_	_	_	[242]:-56
+3	has	_	_	VBZ	_	_	_	_	[242]:-56
+4	to	_	_	TO	_	_	_	_	[242]:-56
+5	leave	_	_	VB	_	_	_	_	[242]:-56
+6	so	_	_	<<<<<	_	_	_	_	[244]:-56
+7	he	_	_	PRP	_	_	_	_	[244]:-56
+8	walks	_	_	VBZ	_	_	_	_	[244]:-56
+9	away	_	_	RB	_	_	_	_	[244]:-56
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 57
+0	the	_	_	DT	_	_	_	_	[246]:-57
+1	seal	_	_	NN	_	_	_	_	[246]:-57
+2	appears	_	_	VBZ	_	_	_	_	[246]:-57
+3	to	_	_	TO	_	_	_	_	[246]:-57
+4	be	_	_	VB	_	_	_	_	[246]:-57
+5	following	_	_	VBG	_	_	_	_	[246]:-57
+6	him	_	_	PRP	_	_	_	_	[246]:-57
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 58
+0	oh	_	_	UH	_	_	_	_	[250]:-58
+1	now	_	_	RB	_	_	_	_	[250]:-58
+2	they	_	_	PRP	_	_	_	_	[250]:-58
+3	are	_	_	VBP	_	_	_	_	[250]:-58
+4	off	_	_	<<<<<	_	_	_	_	[250]:-58
+5	the	_	_	DT	_	_	_	_	[250]:-58
+6	screen	_	_	NN	_	_	_	_	[250]:-58
+
+# participantId = PIL033-A_20M
+# textType = Artist
+# cUnit = 59
+0	and	_	_	CC	_	_	_	_	[252]:-59
+1	there	_	_	EX	_	_	_	_	[252]:-59
+2	is	_	_	VBZ	_	_	_	_	[252]:-59
+3	a	_	_	DT	_	_	_	_	[252]:-59
+4	beautiful	_	_	JJ	_	_	_	_	[252]:-59
+5	maybe	_	_	RB	_	_	_	_	[254]:-59
+6	flowery	_	_	JJ	_	_	_	_	[256]:-59
+7	painting	_	_	<<<<<	_	_	_	_	[256]:-59
+8	left	_	_	<<<<<	_	_	_	_	[258]:-59
+9	behind	_	_	<<<<<	_	_	_	_	[258]:-59

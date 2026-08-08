@@ -1,0 +1,355 @@
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 1
+1	he	_	_	PRP	_	2	reparandum	_	_
+2	he	_	_	PRP	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 2
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	asks	_	_	VBZ	_	0	ROOT	_	_
+3	his	_	_	PRP$	_	4	nmod:poss	_	_
+4	dad	_	_	NN	_	2	iobj	_	_
+5	to	_	_	TO	_	6	mark	_	_
+6	take	_	_	VB	_	2	xcomp	_	_
+7	him	_	_	PRP	_	6	obj	_	_
+8	to	_	_	TO	_	10	case	_	_
+9	a	_	_	DT	_	10	det	_	_
+10	party	_	_	NN	_	6	obl	_	_
+11	to	_	_	TO	_	13	mark	_	_
+12	just	_	_	RB	_	13	advmod	_	_
+13	play	_	_	VB	_	6	advcl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 3
+1	and	_	_	CC	_	3	cc	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	end	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 4
+1	it	_	_	PRP	_	6	nsubj	_	_
+2	is	_	_	VBZ	_	6	cop	_	_
+3	a	_	_	DT	_	6	det	_	_
+4	really	_	_	RB	_	5	advmod	_	_
+5	quick	_	_	JJ	_	6	amod	_	_
+6	story	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 5
+1	and	_	_	CC	_	4	cc	_	_
+2	they	_	_	PRP	_	4	nsubj	_	_
+3	were	_	_	VBD	_	4	aux	_	_
+4	walking	_	_	VBG	_	0	ROOT	_	_
+5	to	_	_	TO	_	7	case	_	_
+6	the	_	_	DT	_	7	det	_	_
+7	door	_	_	NN	_	4	obl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 6
+1	um	_	_	UH	_	4	discourse	_	_
+2	he	_	_	PRP	_	4	nsubj	_	_
+3	just	_	_	RB	_	4	advmod	_	_
+4	went	_	_	VBD	_	0	ROOT	_	_
+5	to	_	_	TO	_	7	case	_	_
+6	a	_	_	DT	_	7	det	_	_
+7	party	_	_	NN	_	4	obl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 7
+1	and	_	_	CC	_	5	cc	_	_
+2	he	_	_	PRP	_	5	nsubj	_	_
+3	’s	_	_	VBZ	_	5	cop	_	_
+4	already	_	_	RB	_	5	advmod	_	_
+5	there	_	_	RB	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 8
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	got	_	_	VBD	_	0	ROOT	_	_
+4	like	_	_	UH	_	3	discourse	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	paper	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 9
+1	and	_	_	CC	_	4	cc	_	_
+2	they	_	_	PRP	_	4	nsubj	_	_
+3	are	_	_	VBP	_	4	aux	_	_
+4	going	_	_	VBG	_	0	ROOT	_	_
+5	turn	_	_	VB	_	4	xcomp	_	_
+6	them	_	_	PRP	_	5	obj	_	_
+7	into	_	_	IN	_	9	case	_	_
+8	a	_	_	DT	_	9	det	_	_
+9	hat	_	_	NN	_	5	obl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 10
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	a	_	_	DT	_	4	det	_	_
+4	boat	_	_	NN	_	0	ROOT	_	_
+5	so	_	_	RB	_	4	advmod	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 11
+1	and	_	_	CC	_	5	cc	_	_
+2	then	_	_	RB	_	5	advmod	_	_
+3	they	_	_	PRP	_	5	nsubj	_	_
+4	are	_	_	VBP	_	5	aux	_	_
+5	gon	_	_	VBG	_	0	ROOT	_	_
+6	na	_	_	TO	_	7	mark	_	_
+7	celebrate	_	_	VB	_	5	xcomp	_	_
+8	what	_	_	WP	_	11	obj	_	_
+9	they	_	_	PRP	_	11	nsubj	_	_
+10	are	_	_	VBP	_	11	aux	_	_
+11	doing	_	_	VBG	_	7	ccomp	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 12
+1	the	_	_	DT	_	2	det	_	_
+2	end	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 13
+1	and	_	_	CC	_	4	cc	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	penguin	_	_	NN	_	4	nsubj	_	_
+4	fell	_	_	VBD	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 14
+1	it	_	_	PRP	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 15
+1	is	_	_	VBZ	_	3	cop	_	_
+2	too	_	_	RB	_	3	advmod	_	_
+3	funny	_	_	JJ	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 16
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	they	_	_	PRP	_	4	nsubj	_	_
+4	did	_	_	VBD	_	0	ROOT	_	_
+5	the	_	_	DT	_	4	punct	_	_
+6	proposal	_	_	NN	_	4	punct	_	_
+7	and	_	_	CC	_	8	cc	_	_
+8	have	_	_	VB	_	6	conj	_	_
+9	a	_	_	DT	_	8	advmod	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 17
+1	they	_	_	PRP	_	3	nsubj	_	_
+2	were	_	_	VBD	_	3	aux	_	_
+3	doing	_	_	VBG	_	0	ROOT	_	_
+4	something	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 18
+1	the	_	_	DT	_	2	det	_	_
+2	end	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 19
+1	they	_	_	PRP	_	3	nsubj	_	_
+2	were	_	_	VBD	_	3	aux	_	_
+3	going	_	_	VBG	_	0	ROOT	_	_
+4	to	_	_	TO	_	5	mark	_	_
+5	go	_	_	VB	_	3	xcomp	_	_
+6	back	_	_	RB	_	5	advmod	_	_
+7	to	_	_	TO	_	9	case	_	_
+8	their	_	_	PRP$	_	9	nmod:poss	_	_
+9	lair	_	_	NN	_	6	obl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 20
+1	but	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	they	_	_	PRP	_	4	nsubj	_	_
+4	headed	_	_	VBD	_	0	ROOT	_	_
+5	to	_	_	TO	_	7	case	_	_
+6	a	_	_	DT	_	7	det	_	_
+7	pond	_	_	NN	_	4	obl	_	_
+8	to	_	_	TO	_	9	mark	_	_
+9	do	_	_	VB	_	4	advcl	_	_
+10	something	_	_	NN	_	9	obj	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 21
+1	and	_	_	CC	_	6	cc	_	_
+2	then	_	_	RB	_	6	advmod	_	_
+3	they	_	_	PRP	_	6	nsubj	_	_
+4	um	_	_	UH	_	6	discourse	_	_
+5	music	_	_	NN	_	6	compound	_	_
+6	door	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 22
+1	why	_	_	WRB	_	0	ROOT	_	_
+2	?	_	_	.	_	1	advcl:relcl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 23
+1	well	_	_	UH	_	3	discourse	_	_
+2	I	_	_	PRP	_	3	nsubj	_	_
+3	like	_	_	VBP	_	0	ROOT	_	_
+4	doing	_	_	VBG	_	3	xcomp	_	_
+5	it	_	_	PRP	_	4	obj	_	_
+6	like	_	_	IN	_	7	case	_	_
+7	this	_	_	DT	_	4	obl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 24
+1	it	_	_	PRP	_	2	nsubj	_	_
+2	is	_	_	VBZ	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 25
+1	and	_	_	CC	_	4	cc	_	_
+2	they	_	_	PRP	_	4	nsubj	_	_
+3	were	_	_	VBD	_	4	aux	_	_
+4	going	_	_	VBG	_	0	ROOT	_	_
+5	away	_	_	RB	_	4	advmod	_	_
+6	to	_	_	TO	_	7	mark	_	_
+7	do	_	_	VB	_	4	advcl	_	_
+8	it	_	_	PRP	_	7	obj	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 26
+1	the	_	_	DT	_	2	det	_	_
+2	end	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 27
+1	and	_	_	CC	_	3	cc	_	_
+2	they	_	_	PRP	_	3	nsubj	_	_
+3	slided	_	_	VBD	_	0	ROOT	_	_
+4	down	_	_	IN	_	6	case	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	slide	_	_	NN	_	3	obl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 28
+1	the	_	_	DT	_	2	det	_	_
+2	end	_	_	NN	_	0	ROOT	_	_
+3	?	_	_	.	_	2	punct	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 29
+1	I	_	_	PRP	_	3	nsubj	_	_
+2	already	_	_	RB	_	3	advmod	_	_
+3	told	_	_	VBD	_	0	ROOT	_	_
+4	you	_	_	PRP	_	3	iobj	_	_
+5	the	_	_	DT	_	8	det	_	_
+6	um	_	_	UH	_	8	discourse	_	_
+7	swimming	_	_	NN	_	8	compound	_	_
+8	part	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 30
+1	so	_	_	RB	_	3	advmod	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	end	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 31
+1	and	_	_	CC	_	4	cc	_	_
+2	they	_	_	PRP	_	4	nsubj	_	_
+3	are	_	_	VBP	_	4	aux	_	_
+4	going	_	_	VBG	_	0	ROOT	_	_
+5	home	_	_	RB	_	4	advmod	_	_
+6	to	_	_	TO	_	8	case	_	_
+7	their	_	_	PRP$	_	8	nmod:poss	_	_
+8	parents	_	_	NNS	_	4	obl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 32
+1	but	_	_	CC	_	3	cc	_	_
+2	they	_	_	PRP	_	3	nsubj	_	_
+3	discovered	_	_	VBD	_	0	ROOT	_	_
+4	a	_	_	DT	_	5	det	_	_
+5	pond	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 33
+1	the	_	_	DT	_	2	det	_	_
+2	end	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 34
+1	too	_	_	RB	_	2	advmod	_	_
+2	much	_	_	RB	_	0	ROOT	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 35
+1	mister	_	_	NNP	_	0	ROOT	_	_
+2	awesome	_	_	NNP	_	1	discourse	_	_
+3	yeah	_	_	UH	_	1	discourse	_	_
+4	yeah	_	_	UH	_	1	discourse	_	_
+5	yeah	_	_	UH	_	1	flat	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 36
+1	and	_	_	CC	_	4	cc	_	_
+2	they	_	_	PRP	_	4	nsubj	_	_
+3	yeah	_	_	UH	_	4	discourse	_	_
+4	did	_	_	VBD	_	0	ROOT	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	proposal	_	_	NN	_	4	obj	_	_
+7	I	_	_	PRP	_	8	nsubj	_	_
+8	mean	_	_	VBP	_	10	parataxis	_	_
+9	they	_	_	PRP	_	10	nsubj	_	_
+10	headed	_	_	VBD	_	8	ccomp	_	_
+11	to	_	_	TO	_	13	case	_	_
+12	a	_	_	DT	_	13	det	_	_
+13	lake	_	_	NN	_	10	obl	_	_
+
+# participantId = PIL007-C_69M
+# textType = School
+# cUnit = 37
+1	and	_	_	CC	_	3	cc	_	_
+2	they	_	_	PRP	_	3	nsubj	_	_
+3	discovered	_	_	VBD	_	0	ROOT	_	_
+4	um	_	_	UH	_	8	discourse	_	_
+5	um	_	_	UH	_	8	discourse	_	_
+6	a	_	_	DT	_	8	det	_	_
+7	boat	_	_	NN	_	8	compound	_	_
+8	thing	_	_	NN	_	3	obj	_	_

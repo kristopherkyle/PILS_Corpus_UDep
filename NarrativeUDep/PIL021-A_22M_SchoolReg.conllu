@@ -1,0 +1,878 @@
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 1
+1	okay	_	_	UH	_	9	discourse	_	[2]:-1
+2	so	_	_	RB	_	9	advmod	_	[2]:-1
+3	a	_	_	DT	_	5	det	_	[4]:-1
+4	little	_	_	JJ	_	5	amod	_	[6]:-1
+5	penguin	_	_	NN	_	9	nsubj	_	[6]:-1
+6	he	_	_	PRP	_	7	nsubj	_	[6]:-1
+7	looks	_	_	VBZ	_	5	acl:relcl	_	[6]:-1
+8	young	_	_	JJ	_	7	xcomp	_	[6]:-1
+9	walks	_	_	VBZ	_	0	ROOT	_	[6]:-1
+10	in	_	_	IN	_	14	case	_	[6]:-1
+11	uh	_	_	UH	_	10	fixed	_	[8]:-1
+12	to	_	_	TO	_	14	case	_	[8]:-1
+13	a	_	_	DT	_	14	det	_	[8]:-1
+14	room	_	_	NN	_	9	obl	_	[8]:-1
+15	and	_	_	CC	_	16	cc	_	[8]:-1
+16	starts	_	_	VBZ	_	9	conj	_	[8]:-1
+17	yelling	_	_	VBG	_	16	xcomp	_	[8]:-1
+18	and	_	_	CC	_	19	cc	_	[8]:-1
+19	stomping	_	_	VBG	_	17	conj	_	[8]:-1
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 2
+1	um	_	_	UH	_	4	discourse	_	[10]:-2
+2	then	_	_	RB	_	4	advmod	_	[10]:-2
+3	there	_	_	EX	_	4	expl	_	[10]:-2
+4	is	_	_	VBZ	_	0	ROOT	_	[10]:-2
+5	an	_	_	DT	_	7	det	_	[10]:-2
+6	older	_	_	JJR	_	7	amod	_	[10]:-2
+7	penguin	_	_	NN	_	4	nsubj	_	[10]:-2
+8	,	_	_	,	_	7	punct	_	[10]:-2
+9	doing	_	_	VBG	_	7	acl	_	[10]:-
+10	some	_	_	DT	_	11	det	_	[10]:-2
+11	ironing	_	_	NN	_	9	obj	_	[10]:-2
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 3
+1	it	_	_	PRP	_	2	expl	_	[12]:-3
+2	seems	_	_	VBZ	_	0	ROOT	_	[12]:-3
+3	to	_	_	TO	_	6	mark	_	[12]:-3
+4	be	_	_	VB	_	6	cop	_	[12]:-3
+5	his	_	_	PRP$	_	6	nmod:poss	_	[12]:-3
+6	mother	_	_	NN	_	2	xcomp	_	[12]:-3
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 4
+1	um	_	_	UH	_	4	discourse	_	[14]:-4
+2	he	_	_	PRP	_	4	nsubj	_	[16]:-4
+3	’s	_	_	VBZ	_	4	aux	_	[16]:-4
+4	shouting	_	_	VBG	_	0	ROOT	_	[16]:-4
+5	at	_	_	IN	_	6	case	_	[16]:-4
+6	her	_	_	PRP	_	4	obl	_	[16]:-4
+7	and	_	_	CC	_	8	cc	_	[16]:-4
+8	flapping	_	_	VBG	_	4	conj	_	[16]:-4
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 5
+1	and	_	_	CC	_	5	cc	_	[18]:-5
+2	now	_	_	RB	_	5	advmod	_	[18]:-5
+3	she	_	_	PRP	_	5	nsubj	_	[18]:-5
+4	’s	_	_	VBZ	_	5	aux	_	[18]:-5
+5	calling	_	_	VBG	_	0	ROOT	_	[18]:-5
+6	for	_	_	IN	_	7	case	_	[18]:-5
+7	Pingu	_	_	NNP	_	5	obl	_	[20]:-5
+8	who	_	_	WP	_	11	nsubj	_	[22]:-5
+9	is	_	_	VBZ	_	11	aux	_	[22]:-5
+10	uh	_	_	UH	_	11	discourse	_	[22]:-5
+11	reading	_	_	VBG	_	7	acl:relcl	_	[22]:-5
+12	a	_	_	DT	_	13	det	_	[22]:-5
+13	book	_	_	NN	_	11	obj	_	[22]:-5
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 6
+1	and	_	_	CC	_	8	cc	_	[24]:-6
+2	now	_	_	RB	_	8	advmod	_	[24]:-6
+3	presumably	_	_	RB	_	8	advmod	_	[26]:-6
+4	his	_	_	PRP$	_	6	nmod:poss	_	[26]:-6
+5	little	_	_	JJ	_	6	amod	_	[26]:-
+6	brother	_	_	NN	_	8	nsubj	_	[26]:-6
+7	is	_	_	VBZ	_	8	aux	_	[26]:-6
+8	coming	_	_	VBG	_	0	ROOT	_	[26]:-6
+9	up	_	_	RB	_	8	compound:prt	_	[26]:-6
+10	to	_	_	TO	_	11	case	_	[26]:-6
+11	him	_	_	PRP	_	8	obl	_	[26]:-6
+12	uh	_	_	UH	_	13	discourse	_	[28]:-6
+13	trying	_	_	VBG	_	8	parataxis	_	[28]:-6
+14	to	_	_	TO	_	15	mark	_	[28]:-6
+15	convince	_	_	VB	_	13	xcomp	_	[28]:-6
+16	him	_	_	PRP	_	15	iobj	_	[28]:-6
+17	of	_	_	IN	_	18	case	_	[28]:-6
+18	something	_	_	NN	_	15	obl	_	[28]:-6
+19	and	_	_	CC	_	20	cc	_	[28]:-6
+20	pointing	_	_	VBG	_	13	conj	_	[28]:-6
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 7
+1	and	_	_	CC	_	3	cc	_	[30]:-7
+2	Pingu	_	_	NNP	_	3	nsubj	_	[30]:-7
+3	agrees	_	_	VBZ	_	0	ROOT	_	[30]:-7
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 8
+1	uh	_	_	UH	_	3	discourse	_	[32]:-8
+2	they	_	_	PRP	_	3	nsubj	_	[32]:-8
+3	leave	_	_	VBP	_	0	ROOT	_	[32]:-8
+4	the	_	_	DT	_	5	det	_	[32]:-8
+5	house	_	_	NN	_	3	obj	_	[32]:-8
+6	and	_	_	CC	_	7	cc	_	[34]:-8
+7	see	_	_	VB	_	3	conj	_	[34]:-8
+8	two	_	_	CD	_	10	nummod	_	[34]:-8
+9	other	_	_	JJ	_	10	amod	_	[34]:-8
+10	penguins	_	_	NNS	_	7	obj	_	[34]:-8
+11	on	_	_	IN	_	13	case	_	[34]:-8
+12	some	_	_	DT	_	13	det	_	[34]:-8
+13	sleds	_	_	NNS	_	10	nmod	_	[34]:-8
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 9
+1	and	_	_	CC	_	4	cc	_	[36]:-9
+2	the	_	_	DT	_	3	det	_	[36]:-9
+3	penguins	_	_	NNS	_	4	nsubj	_	[36]:-9
+4	wave	_	_	VBP	_	0	ROOT	_	[36]:-9
+5	over	_	_	RP	_	4	advmod	_	[36]:-9
+6	at	_	_	IN	_	7	case	_	[36]:-9
+7	them	_	_	PRP	_	4	obl	_	[36]:-9
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 10
+1	um	_	_	UH	_	3	dep	_	[38]:-10
+2	it	_	_	PRP	_	3	expl	_	[38]:-10
+3	seems	_	_	VBZ	_	0	ROOT	_	[38]:-10
+4	they	_	_	PRP	_	6	nsubj	_	[38]:-10
+5	are	_	_	VBP	_	6	aux	_	[38]:-10
+6	trying	_	_	VBG	_	3	csubj	_	[38]:-10
+7	to	_	_	TO	_	8	mark	_	[38]:-10
+8	convince	_	_	VB	_	6	xcomp	_	[40]:-10
+9	them	_	_	PRP	_	8	obj	_	[40]:-10
+10	to	_	_	TO	_	11	mark	_	[40]:-10
+11	come	_	_	VB	_	8	xcomp	_	[40]:-10
+12	sled	_	_	VB	_	11	obj	_	[40]:-10
+13	with	_	_	IN	_	14	case	_	[40]:-10
+14	them	_	_	PRP	_	11	obl	_	[40]:-10
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 11
+1	uh	_	_	UH	_	6	discourse	_	[42]:-11
+2	but	_	_	CC	_	6	cc	_	[44]:-11
+3	the	_	_	DT	_	5	det	_	[44]:-11
+4	little	_	_	JJ	_	5	amod	_	[44]:-11
+5	penguin	_	_	NN	_	6	nsubj	_	[44]:-11
+6	says	_	_	VBZ	_	0	ROOT	_	[44]:-11
+7	no	_	_	UH	_	6	discourse	_	[44]:-11
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 12
+1	and	_	_	CC	_	4	cc	_	[44]:-12
+2	then	_	_	RB	_	4	advmod	_	[44]:-12
+3	Pingu	_	_	NNP	_	4	nsubj	_	[44]:-12
+4	says	_	_	VBZ	_	0	ROOT	_	[44]:-12
+5	no	_	_	UH	_	4	ccomp	_	[44]:-12
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 13
+1	and	_	_	CC	_	3	cc	_	[44]:-13
+2	they	_	_	PRP	_	3	nsubj	_	[44]:-13
+3	leave	_	_	VBP	_	0	ROOT	_	[44]:-13
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 14
+1	um	_	_	UH	_	0	ROOT	_	[46]:-14
+2	and	_	_	CC	_	10	cc	_	[48]:-14
+3	the	_	_	DT	_	6	det	_	[50]:-14
+4	uh	_	_	UH	_	6	discourse	_	[50]:-14
+5	other	_	_	JJ	_	6	amod	_	[52]:-14
+6	penguins	_	_	NNS	_	10	nsubj	_	[52]:-14
+7	are	_	_	VBP	_	10	cop	_	[52]:-14
+8	uh	_	_	UH	_	10	discourse	_	[54]:-14
+9	not	_	_	RB	_	10	advmod	_	[54]:-14
+10	happy	_	_	JJ	_	0	ROOT	_	[54]:-14
+11	about	_	_	IN	_	12	case	_	[54]:-14
+12	it	_	_	PRP	_	10	obl	_	[54]:-14
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 15
+1	now	_	_	RB	_	3	advmod	_	[56]:-15
+2	they	_	_	PRP	_	3	nsubj	_	[56]:-15
+3	arrive	_	_	VBP	_	0	ROOT	_	[56]:-15
+4	either	_	_	CC	_	6	cc:preconj	_	[58]:-15
+5	at	_	_	IN	_	6	case	_	[58]:-15
+6	what	_	_	WP	_	3	obl	_	[58]:-15
+7	seems	_	_	VBZ	_	6	acl:relcl	_	[58]:-15
+8	to	_	_	TO	_	11	mark	_	[58]:-15
+9	be	_	_	VB	_	11	cop	_	[58]:-15
+10	a	_	_	DT	_	11	det	_	[58]:-15
+11	school	_	_	NN	_	7	xcomp	_	[58]:-15
+12	or	_	_	CC	_	15	cc	_	[58]:-15
+13	possibly	_	_	RB	_	15	advmod	_	[58]:-15
+14	a	_	_	DT	_	15	det	_	[58]:-15
+15	party	_	_	NN	_	11	conj	_	[58]:-15
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 16
+1	um	_	_	UH	_	3	dep	_	[60]:-16
+2	there	_	_	EX	_	3	expl	_	[62]:-16
+3	is	_	_	VBZ	_	0	ROOT	_	[62]:-16
+4	uh	_	_	UH	_	6	discourse	_	[62]:-16
+5	like	_	_	UH	_	6	discourse	_	[64]:-16
+6	childrens	_	_	NNS	_	8	nmod:poss	_	[64]:-16
+7	'	_	_	POS	_	6	case	_	[64]:-16
+8	drawings	_	_	NNS	_	3	nsubj	_	[64]:-16
+9	on	_	_	IN	_	12	case	_	[64]:-16
+10	a	_	_	DT	_	12	det	_	[64]:-16
+11	big	_	_	JJ	_	12	amod	_	[64]:-16
+12	board	_	_	NN	_	3	obl	_	[64]:-16
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 17
+1	and	_	_	CC	_	8	cc	_	[64]:-17
+2	uh	_	_	UH	_	8	discourse	_	[64]:-17
+3	Pingu	_	_	NNP	_	8	nsubj	_	[64]:-17
+4	and	_	_	CC	_	6	cc	_	[64]:-17
+5	his	_	_	PRP$	_	6	nmod:poss	_	[64]:-17
+6	brother	_	_	NN	_	3	conj	_	[64]:-17
+7	are	_	_	VBP	_	8	aux	_	[64]:-17
+8	shaking	_	_	VBG	_	0	ROOT	_	[66]:-17
+9	the	_	_	DT	_	10	det	_	[66]:-17
+10	hand	_	_	NN	_	8	obj	_	[66]:-17
+11	of	_	_	IN	_	14	case	_	[66]:-17
+12	uh	_	_	UH	_	14	discourse	_	[66]:-17
+13	the	_	_	DT	_	14	det	_	[68]:-17
+14	teacher	_	_	NN	_	10	nmod	_	[68]:-17
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 18
+1	um	_	_	UH	_	3	discourse	_	[70]:-18
+2	there	_	_	EX	_	3	expl	_	[72]:-18
+3	is	_	_	VBZ	_	0	ROOT	_	[72]:-18
+4	three	_	_	CD	_	8	nummod	_	[72]:-18
+5	other	_	_	JJ	_	8	amod	_	[72]:-18
+6	uh	_	_	UH	_	8	discourse	_	[74]:-18
+7	young	_	_	JJ	_	8	amod	_	[74]:-18
+8	penguins	_	_	NNS	_	3	nsubj	_	[74]:-18
+9	Pingu	_	_	NNP	_	12	nmod:poss	_	[74]:-18
+10	's	_	_	POS	_	9	case	_	[74]:-18
+11	little	_	_	JJ	_	12	amod	_	[74]:-18
+12	brother	_	_	NN	_	14	nmod:poss	_	[74]:-18
+13	's	_	_	POS	_	12	case	_	[74]:-18
+14	age	_	_	NN	_	8	conj	_	[74]:-18
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 19
+1	and	_	_	CC	_	4	cc	_	[74]:-19
+2	they	_	_	PRP	_	4	nsubj	_	[74]:-19
+3	are	_	_	VBP	_	4	aux	_	[74]:-19
+4	holding	_	_	VBG	_	0	ROOT	_	[74]:-19
+5	pieces	_	_	NNS	_	4	obj	_	[74]:-19
+6	of	_	_	IN	_	7	case	_	[74]:-19
+7	paper	_	_	NN	_	5	nmod	_	[74]:-19
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 20
+1	um	_	_	UH	_	0	ROOT	_	[76]:-20
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 21
+1	Pingu	_	_	NNP	_	3	nmod:poss	_	[78]:-21
+2	's	_	_	POS	_	1	case	_	[78]:-21
+3	brother	_	_	NN	_	4	nsubj	_	[78]:-21
+4	falls	_	_	VBZ	_	0	ROOT	_	[78]:-21
+5	down	_	_	RP	_	4	advmod	_	[78]:-21
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 22
+1	Pingu	_	_	NNP	_	2	nsubj	_	[80]:-22
+2	picks	_	_	VBZ	_	0	ROOT	_	[80]:-22
+3	him	_	_	PRP	_	2	obj	_	[80]:-22
+4	up	_	_	RP	_	2	compound:prt	_	[80]:-22
+5	and	_	_	CC	_	6	cc	_	[80]:-22
+6	scolds	_	_	VBZ	_	2	conj	_	[80]:-22
+7	him	_	_	PRP	_	6	obj	_	[80]:-22
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 23
+1	um	_	_	UH	_	0	ROOT	_	[82]:-23
+2	and	_	_	CC	_	7	cc	_	[82]:-23
+3	now	_	_	RB	_	7	advmod	_	[82]:-23
+4	the	_	_	DT	_	5	det	_	[82]:-23
+5	teacher	_	_	NN	_	7	nsubj	_	[82]:-23
+6	is	_	_	VBZ	_	7	aux	_	[82]:-23
+7	explaining	_	_	VBG	_	0	ROOT	_	[82]:-23
+8	what	_	_	WP	_	10	obj	_	[82]:-23
+9	to	_	_	TO	_	10	mark	_	[82]:-23
+10	do	_	_	VB	_	7	ccomp	_	[82]:-23
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 24
+1	uh	_	_	UH	_	2	discourse	_	[84]:-24
+2	looks	_	_	VBZ	_	0	ROOT	_	[84]:-24
+3	like	_	_	IN	_	6	mark	_	[84]:-24
+4	they	_	_	PRP	_	6	nsubj	_	[84]:-24
+5	are	_	_	VBP	_	6	aux	_	[84]:-24
+6	doing	_	_	VBG	_	2	advcl	_	[84]:-24
+7	origami	_	_	NN	_	6	obj	_	[84]:-24
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 25
+1	um	_	_	UH	_	0	ROOT	_	[86]:-25
+2	and	_	_	CC	_	10	cc	_	[88]:-25
+3	uh	_	_	UH	_	10	discourse	_	[88]:-25
+4	Pingu	_	_	NNP	_	7	nmod:poss	_	[88]:-25
+5	's	_	_	POS	_	4	case	_	[88]:-25
+6	little	_	_	JJ	_	7	amod	_	[88]:-25
+7	brother	_	_	NN	_	10	nsubj	_	[88]:-25
+8	uh	_	_	UH	_	10	discourse	_	[90]:-25
+9	uh	_	_	UH	_	10	discourse	_	[92]:-25
+10	seems	_	_	VBZ	_	1	conj	_	[92]:-25
+11	um	_	_	UH	_	14	discourse	_	[94]:-25
+12	like	_	_	UH	_	14	discourse	_	[96]:-25
+13	he	_	_	PRP	_	14	nsubj	_	[96]:-25
+14	feels	_	_	VBZ	_	10	parataxis	_	[96]:-25
+15	he	_	_	PRP	_	18	nsubj	_	[96]:-25
+16	does	_	_	VBZ	_	18	aux	_	[98]:-25
+17	n't	_	_	RB	_	18	advmod	_	[98]:-25
+18	know	_	_	VB	_	14	ccomp	_	[98]:-25
+19	how	_	_	WRB	_	21	advmod	_	[98]:-25
+20	to	_	_	TO	_	21	mark	_	[98]:-25
+21	do	_	_	VB	_	18	ccomp	_	[98]:-25
+22	it	_	_	PRP	_	21	obj	_	[98]:-25
+23	,	_	_	,	_	1	punct	_	[98]:-25
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 26
+1	and	_	_	CC	_	4	cc	_	[98]:-26
+2	he	_	_	PRP	_	4	nsubj	_	[98]:-26
+3	’s	_	_	VBZ	_	4	aux	_	[98]:-26
+4	getting	_	_	VBG	_	0	ROOT	_	[98]:-26
+5	dejected	_	_	JJ	_	4	xcomp	_	[98]:-26
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 27
+1	um	_	_	UH	_	4	discourse	_	[100]:-27
+2	then	_	_	RB	_	4	advmod	_	[102]:-27
+3	Pingu	_	_	NNP	_	4	nsubj	_	[102]:-27
+4	goes	_	_	VBZ	_	0	ROOT	_	[102]:-27
+5	over	_	_	RB	_	4	compound:prt	_	[102]:-27
+6	to	_	_	TO	_	8	case	_	[102]:-27
+7	the	_	_	DT	_	8	det	_	[102]:-27
+8	teacher	_	_	NN	_	4	obl	_	[102]:-27
+9	and	_	_	CC	_	10	cc	_	[104]:-27
+10	gets	_	_	VBZ	_	4	conj	_	[104]:-27
+11	some	_	_	DT	_	13	det	_	[106]:-27
+12	more	_	_	JJR	_	13	amod	_	[106]:-27
+13	pieces	_	_	NNS	_	10	obj	_	[106]:-27
+14	of	_	_	IN	_	15	case	_	[106]:-27
+15	paper	_	_	NN	_	13	nmod	_	[106]:-27
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 28
+1	again	_	_	RB	_	5	advmod	_	[108]:-28
+2	the	_	_	DT	_	4	det	_	[108]:-28
+3	little	_	_	JJ	_	4	amod	_	[108]:-28
+4	brother	_	_	NN	_	5	nsubj	_	[108]:-28
+5	fails	_	_	VBZ	_	0	ROOT	_	[108]:-28
+6	at	_	_	IN	_	9	case	_	[108]:-28
+7	uh	_	_	UH	_	9	discourse	_	[108]:-28
+8	the	_	_	DT	_	9	det	_	[108]:-28
+9	origami	_	_	NN	_	5	obl	_	[108]:-28
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 29
+1	and	_	_	CC	_	4	cc	_	[108]:-29
+2	then	_	_	RB	_	4	advmod	_	[108]:-29
+3	Pingu	_	_	NNP	_	4	nsubj	_	[108]:-29
+4	helps	_	_	VBZ	_	0	ROOT	_	[108]:-29
+5	him	_	_	PRP	_	4	obj	_	[108]:-29
+6	and	_	_	CC	_	7	cc	_	[110]:-29
+7	makes	_	_	VBZ	_	4	conj	_	[110]:-29
+8	uh	_	_	UH	_	9	discourse	_	[110]:-29
+9	himself	_	_	PRP	_	7	obj	_	[110]:-29
+10	and	_	_	CC	_	12	cc	_	[110]:-29
+11	the	_	_	DT	_	12	det	_	[110]:-29
+12	brother	_	_	NN	_	9	conj	_	[110]:-29
+13	both	_	_	DT	_	15	advmod	_	[110]:-29
+14	origami	_	_	NN	_	15	compound	_	[112]:-29
+15	hats	_	_	NNS	_	9	conj	_	[112]:-29
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 30
+1	now	_	_	RB	_	7	advmod	_	[114]:-30
+2	all	_	_	DT	_	7	nsubj	_	[114]:-30
+3	of	_	_	IN	_	5	case	_	[114]:-30
+4	the	_	_	DT	_	5	det	_	[114]:-30
+5	penguins	_	_	NNS	_	2	nmod	_	[114]:-30
+6	are	_	_	VBP	_	7	aux	_	[114]:-30
+7	celebrating	_	_	VBG	_	0	ROOT	_	[114]:-30
+8	because	_	_	IN	_	10	mark	_	[114]:-30
+9	they	_	_	PRP	_	10	nsubj	_	[114]:-30
+10	have	_	_	VBP	_	7	advcl	_	[114]:-30
+11	hats	_	_	NNS	_	10	obj	_	[114]:-30
+12	on	_	_	RP	_	10	xcomp	_	[114]:-30
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 31
+1	uh	_	_	UH	_	4	discourse	_	[116]:-31
+2	the	_	_	DT	_	3	det	_	[116]:-31
+3	scene	_	_	NN	_	4	nsubj	_	[116]:-31
+4	changes	_	_	VBZ	_	0	ROOT	_	[116]:-31
+5	and	_	_	CC	_	10	cc	_	[116]:-31
+6	the	_	_	DT	_	7	det	_	[116]:-31
+7	teacher	_	_	NN	_	10	nsubj	_	[116]:-31
+8	is	_	_	VBZ	_	10	aux	_	[116]:-31
+9	uh	_	_	UH	_	10	discourse	_	[118]:-31
+10	putting	_	_	VBG	_	4	conj	_	[118]:-31
+11	on	_	_	RP	_	10	compound:prt	_	[118]:-31
+12	a	_	_	DT	_	13	det	_	[122]:-31
+13	record	_	_	NN	_	10	obj	_	[122]:-31
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 32
+1	um	_	_	UH	_	0	ROOT	_	[124]:-32
+2	and	_	_	CC	_	8	cc	_	[126]:-32
+3	now	_	_	RB	_	8	advmod	_	[126]:-32
+4	all	_	_	PDT	_	6	det:predet	_	[126]:-32
+5	the	_	_	DT	_	6	det	_	[126]:-32
+6	penguins	_	_	NNS	_	8	nsubj	_	[126]:-32
+7	are	_	_	VBP	_	8	aux	_	[126]:-32
+8	getting	_	_	VBG	_	0	ROOT	_	[126]:-32
+9	in	_	_	IN	_	11	case	_	[126]:-32
+10	a	_	_	DT	_	11	det	_	[126]:-32
+11	line	_	_	NN	_	8	obl	_	[126]:-32
+12	and	_	_	CC	_	13	cc	_	[126]:-32
+13	clapping	_	_	VBG	_	8	conj	_	[128]:-32
+14	and	_	_	CC	_	15	cc	_	[128]:-32
+15	dancing	_	_	VBG	_	13	conj	_	[128]:-32
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 33
+1	um	_	_	UH	_	8	reparandum	_	[130]:-33
+2	and	_	_	CC	_	8	cc	_	[132]:-33
+3	uh	_	_	UH	_	8	discourse	_	[132]:-33
+4	yeah	_	_	UH	_	8	discourse	_	[134]:-33
+5	now	_	_	RB	_	8	advmod	_	[134]:-33
+6	they	_	_	PRP	_	8	nsubj	_	[134]:-33
+7	are	_	_	VBP	_	8	aux	_	[134]:-33
+8	dancing	_	_	VBG	_	0	ROOT	_	[134]:-33
+9	in	_	_	IN	_	11	case	_	[134]:-33
+10	a	_	_	DT	_	11	det	_	[134]:-33
+11	circle	_	_	NN	_	8	obl	_	[134]:-33
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 34
+1	another	_	_	DT	_	3	det	_	[136]:-34
+2	scene	_	_	NN	_	3	compound	_	[136]:-34
+3	change	_	_	NN	_	0	ROOT	_	[136]:-34
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 35
+1	and	_	_	CC	_	5	cc	_	[136]:-35
+2	they	_	_	PRP	_	5	nsubj	_	[136]:-35
+3	are	_	_	VBP	_	5	aux	_	[136]:-35
+4	all	_	_	DT	_	5	advmod	_	[136]:-35
+5	playing	_	_	VBG	_	0	ROOT	_	[136]:-35
+6	on	_	_	IN	_	8	case	_	[136]:-35
+7	a	_	_	DT	_	8	det	_	[136]:-35
+8	slide	_	_	NN	_	5	obl	_	[136]:-35
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 36
+1	Pingu	_	_	NNP	_	2	nsubj	_	[138]:-36
+2	goes	_	_	VBZ	_	0	ROOT	_	[138]:-36
+3	first	_	_	RB	_	2	advmod	_	[138]:-36
+4	and	_	_	CC	_	5	cc	_	[138]:-36
+5	slides	_	_	VBZ	_	2	conj	_	[138]:-36
+6	down	_	_	RB	_	5	advmod	_	[138]:-36
+7	and	_	_	CC	_	8	cc	_	[138]:-36
+8	ends	_	_	VBZ	_	2	conj	_	[138]:-36
+9	up	_	_	RP	_	8	compound:prt	_	[138]:-36
+10	on	_	_	IN	_	12	case	_	[138]:-36
+11	his	_	_	PRP$	_	12	nmod:poss	_	[138]:-36
+12	belly	_	_	NN	_	8	obl	_	[138]:-36
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 37
+1	um	_	_	UH	_	7	discourse	_	[140]:-37
+2	then	_	_	RB	_	7	advmod	_	[142]:-37
+3	the	_	_	DT	_	5	det	_	[142]:-37
+4	littler	_	_	JJR	_	5	amod	_	[142]:-37
+5	penguins	_	_	NNS	_	7	nsubj	_	[142]:-37
+6	are	_	_	VBP	_	7	aux	_	[142]:-37
+7	going	_	_	VBG	_	0	ROOT	_	[142]:-37
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 38
+1	Pingu	_	_	NNP	_	2	nsubj	_	[142]:-38
+2	waves	_	_	VBZ	_	0	ROOT	_	[142]:-38
+3	them	_	_	PRP	_	2	obj	_	[142]:-38
+4	down	_	_	RP	_	2	compound:prt	_	[142]:-38
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 39
+1	and	_	_	CC	_	4	cc	_	[144]:-39
+2	then	_	_	RB	_	4	advmod	_	[144]:-39
+3	they	_	_	PRP	_	4	nsubj	_	[144]:-39
+4	run	_	_	VBP	_	0	ROOT	_	[144]:-39
+5	into	_	_	IN	_	6	case	_	[144]:-39
+6	him	_	_	PRP	_	4	obl	_	[144]:-39
+7	and	_	_	CC	_	9	cc	_	[144]:-39
+8	he	_	_	PRP	_	9	nsubj	_	[144]:-39
+9	falls	_	_	VBZ	_	4	conj	_	[144]:-39
+10	over	_	_	RB	_	9	compound:prt	_	[144]:-39
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 40
+1	another	_	_	DT	_	3	det	_	[146]:-40
+2	scene	_	_	NN	_	3	compound	_	[146]:-40
+3	change	_	_	NN	_	0	ROOT	_	[146]:-40
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 41
+1	and	_	_	CC	_	7	cc	_	[146]:-41
+2	now	_	_	RB	_	7	advmod	_	[146]:-41
+3	the	_	_	DT	_	4	det	_	[146]:-41
+4	teacher	_	_	NN	_	7	nsubj	_	[146]:-41
+5	is	_	_	VBZ	_	7	aux	_	[146]:-41
+6	uh	_	_	UH	_	7	discourse	_	[146]:-41
+7	reading	_	_	VBG	_	0	ROOT	_	[146]:-41
+8	a	_	_	DT	_	9	det	_	[146]:-41
+9	story	_	_	NN	_	7	obj	_	[146]:-41
+10	to	_	_	TO	_	13	case	_	[146]:-41
+11	all	_	_	PDT	_	13	det:predet	_	[146]:-41
+12	the	_	_	DT	_	13	det	_	[146]:-41
+13	penguins	_	_	NNS	_	7	obl	_	[146]:-41
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 42
+1	um	_	_	UH	_	4	dep	_	[148]:-42
+2	another	_	_	DT	_	4	det	_	[150]:-42
+3	scene	_	_	NN	_	4	compound	_	[150]:-42
+4	change	_	_	NN	_	0	ROOT	_	[150]:-42
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 43
+1	and	_	_	CC	_	6	cc	_	[150]:-43
+2	now	_	_	RB	_	6	advmod	_	[150]:-43
+3	uh	_	_	UH	_	6	discourse	_	[150]:-43
+4	she	_	_	PRP	_	6	nsubj	_	[150]:-43
+5	’s	_	_	VBZ	_	6	aux	_	[150]:-43
+6	waving	_	_	VBG	_	0	ROOT	_	[150]:-43
+7	goodbye	_	_	UH	_	6	obj	_	[150]:-43
+8	to	_	_	TO	_	13	case	_	[150]:-43
+9	the	_	_	DT	_	13	det	_	[150]:-43
+10	three	_	_	CD	_	13	nummod	_	[150]:-43
+11	other	_	_	JJ	_	13	amod	_	[150]:-43
+12	little	_	_	JJ	_	13	amod	_	[150]:-43
+13	penguins	_	_	NNS	_	6	obl	_	[150]:-43
+14	as	_	_	IN	_	18	mark	_	[152]:-43
+15	uh	_	_	UH	_	18	discourse	_	[152]:-43
+16	their	_	_	PRP$	_	17	nmod:poss	_	[154]:-43
+17	parent	_	_	NN	_	18	nsubj	_	[154]:-43
+18	picks	_	_	VBZ	_	6	advcl	_	[154]:-43
+19	them	_	_	PRP	_	18	obj	_	[154]:-43
+20	up	_	_	RP	_	18	compound:prt	_	[154]:-43
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 44
+1	um	_	_	UH	_	4	dep	_	[156]:-44
+2	she	_	_	PRP	_	4	nsubj	_	[158]:-44
+3	politely	_	_	RB	_	4	advmod	_	[158]:-44
+4	waves	_	_	VBZ	_	0	ROOT	_	[158]:-44
+5	at	_	_	IN	_	6	case	_	[158]:-44
+6	Pingu	_	_	NNP	_	4	obl	_	[158]:-44
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 45
+1	and	_	_	CC	_	3	cc	_	[160]:-45
+2	then	_	_	RB	_	3	advmod	_	[160]:-45
+3	bends	_	_	VBZ	_	0	ROOT	_	[160]:-45
+4	down	_	_	RP	_	3	compound:prt	_	[160]:-45
+5	and	_	_	CC	_	7	cc	_	[160]:-45
+6	uh	_	_	UH	_	7	discourse	_	[162]:-45
+7	smiles	_	_	VBZ	_	3	conj	_	[162]:-45
+8	and	_	_	CC	_	9	cc	_	[162]:-45
+9	talks	_	_	VBZ	_	7	conj	_	[162]:-45
+10	to	_	_	TO	_	14	case	_	[162]:-45
+11	Pingu	_	_	NNP	_	14	nmod:poss	_	[162]:-45
+12	's	_	_	POS	_	11	case	_	[162]:-45
+13	little	_	_	JJ	_	14	amod	_	[162]:-45
+14	brother	_	_	NN	_	9	obl	_	[162]:-45
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 46
+1	um	_	_	UH	_	3	dep	_	[164]:-46
+2	she	_	_	PRP	_	3	nsubj	_	[164]:-46
+3	shakes	_	_	VBZ	_	0	ROOT	_	[164]:-46
+4	Pingu	_	_	NNP	_	6	nmod:poss	_	[164]:-46
+5	's	_	_	POS	_	4	case	_	[164]:-46
+6	hand	_	_	NN	_	3	obj	_	[164]:-46
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 47
+1	and	_	_	CC	_	8	cc	_	[166]:-47
+2	then	_	_	RB	_	8	advmod	_	[166]:-47
+3	Pingu	_	_	NNP	_	8	nsubj	_	[168]:-47
+4	and	_	_	CC	_	6	cc	_	[168]:-47
+5	the	_	_	DT	_	6	det	_	[168]:-47
+6	brother	_	_	NN	_	3	conj	_	[168]:-47
+7	are	_	_	VBP	_	8	cop	_	[168]:-47
+8	off	_	_	RB	_	0	ROOT	_	[168]:-47
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 48
+1	uh	_	_	UH	_	3	discourse	_	[170]:-48
+2	they	_	_	PRP	_	3	nsubj	_	[170]:-48
+3	come	_	_	VBP	_	0	ROOT	_	[170]:-48
+4	upon	_	_	IN	_	7	case	_	[170]:-48
+5	the	_	_	DT	_	7	det	_	[170]:-48
+6	two	_	_	CD	_	7	nummod	_	[170]:-48
+7	penguins	_	_	NNS	_	3	obl	_	[170]:-48
+8	they	_	_	PRP	_	9	nsubj	_	[170]:-48
+9	saw	_	_	VBD	_	7	acl:relcl	_	[170]:-48
+10	earlier	_	_	RBR	_	11	amod	_	[170]:-48
+11	sledding	_	_	VBG	_	9	xcomp	_	[170]:-48
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 49
+1	um	_	_	UH	_	0	ROOT	_	[172]:-49
+2	and	_	_	CC	_	9	cc	_	[174]:-49
+3	uh	_	_	UH	_	9	discourse	_	[174]:-49
+4	they	_	_	PRP	_	9	nsubj	_	[174]:-49
+5	are	_	_	VBP	_	9	cop	_	[174]:-49
+6	by	_	_	IN	_	9	case	_	[174]:-49
+7	like	_	_	IN	_	9	discourse	_	[176]:-49
+8	a	_	_	DT	_	9	det	_	[176]:-49
+9	pond	_	_	NN	_	0	ROOT	_	[176]:-49
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 50
+1	and	_	_	CC	_	5	cc	_	[178]:-50
+2	uh	_	_	UH	_	5	discourse	_	[180]:-50
+3	they	_	_	PRP	_	5	nsubj	_	[180]:-50
+4	are	_	_	VBP	_	5	aux	_	[180]:-50
+5	waving	_	_	VBG	_	0	ROOT	_	[180]:-50
+6	them	_	_	PRP	_	5	obj	_	[180]:-50
+7	over	_	_	RP	_	5	compound:prt	_	[180]:-50
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 51
+1	and	_	_	CC	_	4	cc	_	[182]:-51
+2	then	_	_	RB	_	4	advmod	_	[182]:-51
+3	Pingu	_	_	NNP	_	4	nsubj	_	[182]:-51
+4	gets	_	_	VBZ	_	0	ROOT	_	[182]:-51
+5	an	_	_	DT	_	6	det	_	[182]:-51
+6	idea	_	_	NN	_	4	obj	_	[182]:-51
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 52
+1	and	_	_	CC	_	3	cc	_	[182]:-52
+2	he	_	_	PRP	_	3	nsubj	_	[182]:-52
+3	changes	_	_	VBZ	_	0	ROOT	_	[182]:-52
+4	the	_	_	DT	_	6	det	_	[182]:-52
+5	origami	_	_	NN	_	6	compound	_	[182]:-52
+6	hat	_	_	NN	_	3	obj	_	[182]:-52
+7	into	_	_	IN	_	9	case	_	[184]:-52
+8	a	_	_	DT	_	9	det	_	[184]:-52
+9	boat	_	_	NN	_	3	obl	_	[184]:-52
+10	puts	_	_	VBZ	_	3	parataxis	_	[186]:-52
+11	it	_	_	PRP	_	10	obj	_	[186]:-52
+12	on	_	_	IN	_	14	case	_	[186]:-52
+13	the	_	_	DT	_	14	det	_	[186]:-52
+14	water	_	_	NN	_	10	obl	_	[186]:-52
+15	and	_	_	CC	_	16	cc	_	[186]:-52
+16	blows	_	_	VBZ	_	10	conj	_	[186]:-52
+17	it	_	_	PRP	_	16	obj	_	[186]:-52
+18	towards	_	_	IN	_	22	case	_	[186]:-52
+19	the	_	_	DT	_	22	det	_	[186]:-52
+20	other	_	_	JJ	_	22	amod	_	[186]:-52
+21	two	_	_	CD	_	22	nummod	_	[186]:-52
+22	penguins	_	_	NNS	_	16	obl	_	[186]:-52
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 53
+1	suddenly	_	_	RB	_	3	advmod	_	[188]:-53
+2	they	_	_	PRP	_	3	nsubj	_	[190]:-53
+3	start	_	_	VBP	_	0	ROOT	_	[190]:-53
+4	um	_	_	UH	_	5	discourse	_	[190]:-53
+5	throwing	_	_	VBG	_	3	xcomp	_	[192]:-53
+6	snowballs	_	_	NNS	_	5	obj	_	[192]:-53
+7	at	_	_	IN	_	9	case	_	[192]:-53
+8	the	_	_	DT	_	9	det	_	[192]:-53
+9	boat	_	_	NN	_	5	obl	_	[192]:-53
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 54
+1	um	_	_	UH	_	0	ROOT	_	[194]:-54
+2	and	_	_	CC	_	4	cc	_	[196]:-54
+3	they	_	_	PRP	_	4	nsubj	_	[196]:-54
+4	miss	_	_	VBP	_	0	ROOT	_	[196]:-54
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 55
+1	and	_	_	CC	_	5	cc	_	[198]:-55
+2	somehow	_	_	RB	_	5	advmod	_	[198]:-55
+3	the	_	_	DT	_	4	det	_	[198]:-55
+4	boat	_	_	NN	_	5	nsubj	_	[198]:-55
+5	starts	_	_	VBZ	_	0	ROOT	_	[198]:-55
+6	moving	_	_	VBG	_	5	xcomp	_	[198]:-55
+7	um	_	_	UH	_	6	discourse	_	[200]:-55
+8	out	_	_	IN	_	11	case	_	[204]:-55
+9	of	_	_	IN	_	11	case	_	[204]:-55
+10	the	_	_	DT	_	11	det	_	[204]:-55
+11	line	_	_	NN	_	6	obl	_	[204]:-55
+12	of	_	_	IN	_	13	case	_	[204]:-55
+13	fire	_	_	NN	_	11	nmod	_	[204]:-55
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 56
+1	and	_	_	CC	_	9	cc	_	[206]:-56
+2	um	_	_	UH	_	5	discourse	_	[206]:-56
+3	the	_	_	DT	_	5	det	_	[208]:-56
+4	two	_	_	CD	_	5	nummod	_	[208]:-56
+5	penguins	_	_	NNS	_	9	nsubj	_	[208]:-56
+6	throwing	_	_	VBG	_	5	acl	_	[208]:-56
+7	snowballs	_	_	NNS	_	6	obj	_	[208]:-56
+8	are	_	_	VBP	_	9	aux	_	[208]:-56
+9	getting	_	_	VBG	_	0	ROOT	_	[208]:-56
+10	confused	_	_	JJ	_	9	xcomp	_	[208]:-56
+11	um	_	_	UH	_	9	discourse	_	[208]:-56
+12	and	_	_	CC	_	13	cc	_	[210]:-56
+13	asking	_	_	VBG	_	9	conj	_	[210]:-56
+14	each	_	_	DT	_	13	iobj	_	[210]:-56
+15	other	_	_	JJ	_	14	fixed	_	[210]:-56
+16	questions	_	_	NNS	_	13	obj	_	[210]:-56
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 57
+1	and	_	_	CC	_	6	cc	_	[212]:-57
+2	then	_	_	RB	_	6	advmod	_	[212]:-57
+3	uh	_	_	UH	_	6	discourse	_	[214]:-57
+4	a	_	_	DT	_	5	det	_	[216]:-57
+5	seal	_	_	NN	_	6	nsubj	_	[216]:-57
+6	emerges	_	_	VBZ	_	0	ROOT	_	[216]:-57
+7	from	_	_	IN	_	9	case	_	[216]:-57
+8	the	_	_	DT	_	9	det	_	[216]:-57
+9	water	_	_	NN	_	6	obl	_	[216]:-57
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 58
+1	and	_	_	CC	_	5	cc	_	[218]:-58
+2	he	_	_	PRP	_	5	nsubj	_	[218]:-58
+3	was	_	_	VBD	_	5	aux	_	[218]:-58
+4	uh	_	_	UH	_	5	discourse	_	[218]:-58
+5	moving	_	_	VBG	_	0	ROOT	_	[220]:-58
+6	the	_	_	DT	_	7	det	_	[220]:-58
+7	boat	_	_	NN	_	5	obj	_	[220]:-58
+8	around	_	_	RB	_	5	advmod	_	[220]:-58
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 59
+1	um	_	_	UH	_	0	ROOT	_	[222]:-59
+2	and	_	_	CC	_	5	cc	_	[222]:-59
+3	now	_	_	RB	_	5	advmod	_	[222]:-59
+4	he	_	_	PRP	_	5	nsubj	_	[222]:-59
+5	has	_	_	VBZ	_	0	ROOT	_	[222]:-59
+6	the	_	_	DT	_	7	det	_	[222]:-59
+7	boat	_	_	NN	_	5	obj	_	[222]:-59
+8	on	_	_	IN	_	10	case	_	[222]:-59
+9	his	_	_	PRP$	_	10	nmod:poss	_	[222]:-59
+10	nose	_	_	NN	_	5	xcomp	_	[222]:-59
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 60
+1	he	_	_	PRP	_	3	nsubj	_	[222]:-60
+2	’s	_	_	VBZ	_	3	aux	_	[222]:-60
+3	spinning	_	_	VBG	_	0	ROOT	_	[222]:-60
+4	it	_	_	PRP	_	3	obj	_	[222]:-60
+5	around	_	_	RB	_	3	advmod	_	[222]:-60
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 61
+1	he	_	_	PRP	_	3	nsubj	_	[222]:-61
+2	’s	_	_	VBZ	_	3	aux	_	[222]:-61
+3	doing	_	_	VBG	_	0	ROOT	_	[222]:-61
+4	tricks	_	_	NNS	_	3	obj	_	[222]:-61
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 62
+1	um	_	_	UH	_	7	dep	_	[224]:-62
+2	the	_	_	DT	_	4	det	_	[226]:-62
+3	two	_	_	CD	_	4	nummod	_	[226]:-62
+4	penguins	_	_	NNS	_	7	nsubj	_	[226]:-62
+5	throwing	_	_	VBG	_	4	acl	_	[226]:-62
+6	snowballs	_	_	NNS	_	5	obj	_	[226]:-62
+7	seem	_	_	VBP	_	0	ROOT	_	[226]:-62
+8	uh	_	_	UH	_	11	discourse	_	[228]:-62
+9	kind	_	_	RB	_	11	advmod	_	[230]:-62
+10	of	_	_	RB	_	9	fixed	_	[230]:-62
+11	angry	_	_	JJ	_	7	xcomp	_	[230]:-62
+
+# participantId = PIL021-A_22M
+# textType = SchoolReg
+# cUnit = 63
+1	but	_	_	CC	_	5	cc	_	[230]:-63
+2	as	_	_	IN	_	5	mark	_	[230]:-63
+3	the	_	_	DT	_	4	det	_	[230]:-63
+4	seal	_	_	NN	_	5	nsubj	_	[230]:-63
+5	continues	_	_	VBZ	_	0	ROOT	_	[230]:-63
+6	doing	_	_	VBG	_	5	xcomp	_	[230]:-63
+7	tricks	_	_	NNS	_	6	obj	_	[230]:-63
+8	and	_	_	CC	_	13	cc	_	[230]:-63
+9	Pingu	_	_	NNP	_	13	nsubj	_	[230]:-63
+10	and	_	_	CC	_	12	cc	_	[232]:-63
+11	the	_	_	DT	_	12	det	_	[232]:-63
+12	brother	_	_	NN	_	9	conj	_	[232]:-63
+13	start	_	_	VBP	_	5	conj	_	[232]:-63
+14	clapping	_	_	VBG	_	13	xcomp	_	[232]:-63

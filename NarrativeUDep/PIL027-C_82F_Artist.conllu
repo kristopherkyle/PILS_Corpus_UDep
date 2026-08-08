@@ -1,0 +1,316 @@
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 1
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	walking	_	_	VBG	_	0	ROOT	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 2
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	goes	_	_	VBZ	_	0	ROOT	_	_
+4	in	_	_	IN	_	6	case	_	_
+5	his	_	_	PRP$	_	6	nmod:poss	_	_
+6	house	_	_	NN	_	3	obl	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 3
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	looks	_	_	VBZ	_	0	ROOT	_	_
+4	into	_	_	IN	_	6	case	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	chest	_	_	NN	_	3	obl	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 4
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	finds	_	_	VBZ	_	0	ROOT	_	_
+4	a	_	_	DT	_	5	det	_	_
+5	suitcase	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 5
+1	and	_	_	CC	_	3	cc	_	_
+2	it	_	_	PRP	_	3	nsubj	_	_
+3	has	_	_	VBZ	_	0	ROOT	_	_
+4	paint	_	_	NN	_	3	obj	_	_
+5	inside	_	_	IN	_	3	advmod	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 6
+1	and	_	_	CC	_	4	cc	_	_
+2	he	_	_	PRP	_	4	nsubj	_	_
+3	’s	_	_	VBZ	_	4	aux	_	_
+4	going	_	_	VBG	_	0	ROOT	_	_
+5	to	_	_	TO	_	6	mark	_	_
+6	paint	_	_	VB	_	4	xcomp	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 7
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	puts	_	_	VBZ	_	0	ROOT	_	_
+4	on	_	_	RP	_	3	compound:prt	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	hat	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 8
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	goes	_	_	VBZ	_	0	ROOT	_	_
+5	outside	_	_	RB	_	4	advmod	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 9
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	walks	_	_	VBZ	_	0	ROOT	_	_
+4	and	_	_	CC	_	3	advmod	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 10
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	looking	_	_	VBG	_	0	ROOT	_	_
+4	at	_	_	IN	_	6	case	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	piece	_	_	NN	_	3	obl	_	_
+7	of	_	_	IN	_	8	case	_	_
+8	ice	_	_	NN	_	6	nmod	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 11
+1	and	_	_	CC	_	4	cc	_	_
+2	his	_	_	PRP$	_	3	nmod:poss	_	_
+3	hat	_	_	NN	_	4	nsubj	_	_
+4	falls	_	_	VBZ	_	0	ROOT	_	_
+5	off	_	_	RP	_	4	compound:prt	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 12
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	looks	_	_	VBZ	_	0	ROOT	_	_
+4	at	_	_	IN	_	6	case	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	piece	_	_	NN	_	3	obl	_	_
+7	of	_	_	IN	_	8	case	_	_
+8	ice	_	_	NN	_	6	nmod	_	_
+9	and	_	_	CC	_	11	cc	_	_
+10	then	_	_	RB	_	11	advmod	_	_
+11	starts	_	_	VBZ	_	3	conj	_	_
+12	painting	_	_	VBG	_	11	xcomp	_	_
+13	the	_	_	DT	_	14	det	_	_
+14	piece	_	_	NN	_	12	obj	_	_
+15	of	_	_	IN	_	16	case	_	_
+16	ice	_	_	NN	_	14	nmod	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 13
+1	and	_	_	CC	_	3	cc	_	_
+2	eh	_	_	UH	_	3	discourse	_	_
+3	he	_	_	PRP	_	0	ROOT	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 14
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	painting	_	_	VBG	_	0	ROOT	_	_
+4	it	_	_	PRP	_	3	obj	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 15
+1	and	_	_	CC	_	5	cc	_	_
+2	then	_	_	RB	_	5	advmod	_	_
+3	a	_	_	DT	_	4	det	_	_
+4	seal	_	_	NN	_	5	nsubj	_	_
+5	comes	_	_	VBZ	_	0	ROOT	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 16
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	wants	_	_	VBZ	_	0	ROOT	_	_
+4	him	_	_	PRP	_	3	obj	_	_
+5	to	_	_	TO	_	6	mark	_	_
+6	paint	_	_	VB	_	3	xcomp	_	_
+7	him	_	_	PRP	_	6	obj	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 17
+1	and	_	_	CC	_	3	cc	_	_
+2	she	_	_	PRP	_	3	nsubj	_	_
+3	jumps	_	_	VBZ	_	0	ROOT	_	_
+4	on	_	_	IN	_	6	case	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	piece	_	_	NN	_	3	obl	_	_
+7	of	_	_	IN	_	8	case	_	_
+8	ice	_	_	NN	_	6	nmod	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 18
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	starts	_	_	VBZ	_	0	ROOT	_	_
+4	painting	_	_	VBG	_	3	xcomp	_	_
+5	it	_	_	PRP	_	4	obj	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 19
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	keeps	_	_	VBZ	_	0	ROOT	_	_
+4	moving	_	_	VBG	_	3	xcomp	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 20
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	throws	_	_	VBZ	_	0	ROOT	_	_
+4	a	_	_	DT	_	5	det	_	_
+5	picture	_	_	NN	_	3	obj	_	_
+6	away	_	_	RB	_	3	advmod	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 21
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	starts	_	_	VBZ	_	0	ROOT	_	_
+4	painting	_	_	VBG	_	3	xcomp	_	_
+5	another	_	_	DT	_	6	det	_	_
+6	one	_	_	NN	_	4	obj	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 22
+1	but	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	keeps	_	_	VBZ	_	0	ROOT	_	_
+4	moving	_	_	VBG	_	3	xcomp	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 23
+1	and	_	_	CC	_	8	cc	_	_
+2	um	_	_	UH	_	8	discourse	_	_
+3	a	_	_	DT	_	4	det	_	_
+4	piece	_	_	NN	_	8	nsubj	_	_
+5	of	_	_	IN	_	7	case	_	_
+6	red	_	_	JJ	_	7	amod	_	_
+7	paint	_	_	NN	_	4	nmod	_	_
+8	hits	_	_	VBZ	_	0	ROOT	_	_
+9	his	_	_	PRP$	_	10	nmod:poss	_	_
+10	thing	_	_	NN	_	8	obj	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 24
+1	and	_	_	CC	_	4	cc	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	seal	_	_	NN	_	4	nsubj	_	_
+4	laughed	_	_	VBD	_	0	ROOT	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 25
+1	and	_	_	CC	_	3	cc	_	_
+2	they	_	_	PRP	_	3	nsubj	_	_
+3	shoot	_	_	VBP	_	0	ROOT	_	_
+4	paint	_	_	NN	_	3	obj	_	_
+5	at	_	_	IN	_	6	case	_	_
+6	each	_	_	DT	_	3	obl	_	_
+7	other	_	_	JJ	_	6	fixed	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 26
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	starts	_	_	VBZ	_	0	ROOT	_	_
+4	throwing	_	_	VBG	_	3	xcomp	_	_
+5	paint	_	_	NN	_	4	obj	_	_
+6	at	_	_	IN	_	8	case	_	_
+7	the	_	_	DT	_	8	det	_	_
+8	seal	_	_	NN	_	4	obl	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 27
+1	the	_	_	DT	_	3	det	_	_
+2	seal	_	_	NN	_	3	compound	_	_
+3	rolls	_	_	VBZ	_	0	ROOT	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 28
+1	and	_	_	CC	_	3	cc	_	_
+2	she	_	_	PRP	_	3	nsubj	_	_
+3	get	_	_	VB	_	0	ROOT	_	_
+4	hits	_	_	VBN	_	3	obj	_	_
+5	with	_	_	IN	_	7	case	_	_
+6	yellow	_	_	JJ	_	7	amod	_	_
+7	paint	_	_	NN	_	4	nmod	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 29
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	laughs	_	_	VBZ	_	0	ROOT	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 30
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	closes	_	_	VBZ	_	0	ROOT	_	_
+4	the	_	_	DT	_	5	det	_	_
+5	suitcase	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 31
+1	and	_	_	CC	_	4	cc	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	seal	_	_	NN	_	4	nsubj	_	_
+4	starts	_	_	VBZ	_	0	ROOT	_	_
+5	balancing	_	_	VBG	_	4	xcomp	_	_
+6	the	_	_	DT	_	7	det	_	_
+7	paint	_	_	NN	_	5	obj	_	_
+8	on	_	_	IN	_	10	case	_	_
+9	her	_	_	PRP$	_	10	nmod:poss	_	_
+10	nose	_	_	NN	_	5	obl	_	_
+
+# participantId = PIL027-C_82F
+# textType = Artist
+# cUnit = 32
+1	and	_	_	CC	_	4	cc	_	_
+2	they	_	_	PRP	_	4	nsubj	_	_
+3	were	_	_	VBD	_	4	aux	_	_
+4	painting	_	_	VBG	_	0	ROOT	_	_
+5	together	_	_	RB	_	4	advmod	_	_

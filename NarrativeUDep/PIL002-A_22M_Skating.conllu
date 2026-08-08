@@ -1,0 +1,992 @@
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 1
+1	alright	_	_	UH	_	6	discourse	_	[2]:-1
+2	uh	_	_	UH	_	6	discourse	_	[6]:-1
+3	so	_	_	RB	_	6	advmod	_	[8]:-1
+4	we	_	_	PRP	_	6	nsubj	_	[8]:-1
+5	have	_	_	VBP	_	6	aux	_	[8]:-1
+6	got	_	_	VBN	_	0	ROOT	_	[8]:-1
+7	uh	_	_	UH	_	8	discourse	_	[10]:-1
+8	Pingu	_	_	NNP	_	6	obj	_	[10]:-1
+9	and	_	_	CC	_	10	cc	_	[10]:-1
+10	some	_	_	DT	_	8	conj	_	[10]:-1
+11	of	_	_	IN	_	13	case	_	[10]:-1
+12	his	_	_	PRP$	_	13	nmod:poss	_	[10]:-1
+13	friends	_	_	NNS	_	10	nmod	_	[10]:-1
+14	skating	_	_	VBG	_	6	xcomp	_	[12]:-1
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 2
+1	uh	_	_	UH	_	3	discourse	_	[14]:-2
+2	one	_	_	CD	_	3	nummod	_	[16]:-2
+3	guy	_	_	NN	_	0	ROOT	_	[16]:-2
+4	his	_	_	PRP$	_	5	nmod:poss	_	[18]:-2
+5	head	_	_	NN	_	7	nsubj	_	[18]:-2
+6	on	_	_	RB	_	7	case	_	[18]:-2
+7	backwards	_	_	RB	_	3	advmod	_	[18]:-2
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 3
+1	that	_	_	DT	_	5	nsubj	_	[20]:-3
+2	can	_	_	MD	_	5	aux	_	[20]:-3
+3	not	_	_	RB	_	5	advmod	_	[20]:-3
+4	be	_	_	VB	_	5	cop	_	[20]:-3
+5	safe	_	_	JJ	_	0	ROOT	_	[22]:-3
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 4
+1	uh	_	_	UH	_	4	discourse	_	[24]:-4
+2	they	_	_	PRP	_	4	nsubj	_	[24]:-4
+3	are	_	_	VBP	_	4	aux	_	[24]:-4
+4	doing	_	_	VBG	_	0	ROOT	_	[24]:-4
+5	er	_	_	UH	_	6	reparandum	_	[26]:-4
+6	some	_	_	DT	_	7	det	_	[26]:-4
+7	spinning	_	_	NN	_	4	obj	_	[26]:-4
+8	at	_	_	IN	_	10	advmod	_	[28]:-4
+9	least	_	_	JJS	_	8	fixed	_	[28]:-4
+10	going	_	_	VBG	_	4	advcl	_	[30]:-4
+11	around	_	_	RB	_	10	advmod	_	[30]:-4
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 5
+1	Pingu	_	_	NNP	_	2	nsubj	_	[32]:-5
+2	is	_	_	VBZ	_	0	ROOT	_	[32]:-5
+3	just	_	_	RB	_	9	advmod	_	[32]:-5
+4	uh	_	_	UH	_	9	discourse	_	[34]:-5
+5	he	_	_	PRP	_	9	nsubj	_	[34]:-5
+6	’s	_	_	VBZ	_	9	aux	_	[34]:-5
+7	not	_	_	RB	_	9	advmod	_	[34]:-5
+8	even	_	_	RB	_	9	advmod	_	[34]:-5
+9	using	_	_	VBG	_	2	parataxis	_	[34]:-5
+10	the	_	_	DT	_	11	det	_	[34]:-5
+11	skates	_	_	NNS	_	9	obj	_	[34]:-5
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 6
+1	uh	_	_	UH	_	9	discourse	_	[36]:-6
+2	but	_	_	CC	_	9	cc	_	[38]:-6
+3	then	_	_	RB	_	9	advmod	_	[38]:-6
+4	the	_	_	DT	_	6	det	_	[38]:-6
+5	one	_	_	CD	_	6	nummod	_	[38]:-6
+6	guy	_	_	NN	_	9	nsubj	_	[38]:-6
+7	is	_	_	VBZ	_	9	aux	_	[38]:-6
+8	like	_	_	IN	_	9	discourse	_	[38]:-6
+9	come	_	_	VB	_	0	ROOT	_	[40]:-6
+10	over	_	_	RB	_	9	advmod	_	[40]:-6
+11	here	_	_	RB	_	9	advmod	_	[40]:-6
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 7
+1	let	_	_	VB	_	0	ROOT	_	[42]:-7
+2	us	_	_	PRP	_	1	obj	_	[42]:-7
+3	go	_	_	VB	_	1	xcomp	_	[42]:-7
+4	off	_	_	IN	_	6	case	_	[42]:-7
+5	the	_	_	DT	_	6	det	_	[42]:-7
+6	jump	_	_	NN	_	3	obl	_	[42]:-7
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 8
+1	and	_	_	CC	_	3	cc	_	[44]:-8
+2	he	_	_	PRP	_	3	nsubj	_	[44]:-8
+3	’s	_	_	VBZ	_	0	ROOT	_	[44]:-8
+4	like	_	_	IN	_	3	compound:prt	_	[44]:-8
+5	alright	_	_	UH	_	3	discourse	_	[44]:-8
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 9
+1	so	_	_	RB	_	4	advmod	_	[46]:-9
+2	he	_	_	PRP	_	4	nsubj	_	[46]:-9
+3	’s	_	_	VBZ	_	4	aux	_	[46]:-9
+4	going	_	_	VBG	_	0	ROOT	_	[46]:-9
+5	for	_	_	IN	_	6	case	_	[46]:-9
+6	it	_	_	PRP	_	4	obl	_	[46]:-9
+7	speeding	_	_	VBG	_	4	advcl	_	[46]:-9
+8	up	_	_	RP	_	7	compound:prt	_	[46]:-9
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 10
+1	and	_	_	CC	_	6	cc	_	[48]:-10
+2	that	_	_	DT	_	6	nsubj	_	[50]:-10
+3	is	_	_	VBZ	_	6	cop	_	[50]:-10
+4	a	_	_	DT	_	6	det	_	[50]:-10
+5	good	_	_	JJ	_	6	amod	_	[50]:-10
+6	jump	_	_	NN	_	0	ROOT	_	[50]:-10
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 11
+1	and	_	_	CC	_	4	cc	_	[54]:-11
+2	his	_	_	PRP$	_	3	nmod:poss	_	[54]:-11
+3	friends	_	_	NNS	_	4	nsubj	_	[54]:-11
+4	are	_	_	VBP	_	0	ROOT	_	[54]:-11
+5	like	_	_	IN	_	4	compound:prt	_	[54]:-11
+6	yeah	_	_	UH	_	9	discourse	_	[54]:-11
+7	that	_	_	DT	_	9	nsubj	_	[54]:-11
+8	is	_	_	VBZ	_	9	cop	_	[54]:-11
+9	good	_	_	JJ	_	4	ccomp	_	[54]:-11
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 12
+1	some	_	_	DT	_	3	det	_	[56]:-12
+2	other	_	_	JJ	_	3	amod	_	[56]:-12
+3	guy	_	_	NN	_	4	nsubj	_	[56]:-12
+4	is	_	_	VBZ	_	0	ROOT	_	[56]:-12
+5	like	_	_	IN	_	4	compound:prt	_	[56]:-12
+6	alright	_	_	UH	_	9	discourse	_	[56]:-12
+7	I	_	_	PRP	_	9	nsubj	_	[56]:-12
+8	am	_	_	VBP	_	9	aux	_	[56]:-12
+9	gon	_	_	VBG	_	4	ccomp	_	[56]:-12
+10	na	_	_	TO	_	11	mark	_	[56]:-12
+11	do	_	_	VB	_	9	xcomp	_	[56]:-12
+12	it	_	_	PRP	_	11	obj	_	[56]:-12
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 13
+1	so	_	_	RB	_	3	advmod	_	[58]:-13
+2	he	_	_	PRP	_	3	nsubj	_	[60]:-13
+3	goes	_	_	VBZ	_	0	ROOT	_	[60]:-13
+4	for	_	_	IN	_	5	case	_	[60]:-13
+5	it	_	_	PRP	_	3	obl	_	[60]:-13
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 14
+1	and	_	_	CC	_	3	cc	_	[62]:-14
+2	he	_	_	PRP	_	3	nsubj	_	[62]:-14
+3	goes	_	_	VBZ	_	0	ROOT	_	[62]:-14
+4	off	_	_	RB	_	3	advmod	_	[62]:-14
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 15
+1	and	_	_	CC	_	6	cc	_	[64]:-15
+2	that	_	_	DT	_	6	nsubj	_	[64]:-15
+3	is	_	_	VBZ	_	6	cop	_	[64]:-15
+4	a	_	_	DT	_	6	det	_	[64]:-15
+5	good	_	_	JJ	_	6	amod	_	[64]:-15
+6	jump	_	_	NN	_	0	ROOT	_	[64]:-15
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 16
+1	and	_	_	CC	_	3	cc	_	[66]:-16
+2	they	_	_	PRP	_	3	nsubj	_	[66]:-16
+3	like	_	_	VBP	_	0	ROOT	_	[66]:-16
+4	it	_	_	PRP	_	3	obj	_	[66]:-16
+5	too	_	_	RB	_	3	advmod	_	[66]:-16
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 17
+1	so	_	_	RB	_	6	advmod	_	[68]:-17
+2	the	_	_	DT	_	4	det	_	[68]:-17
+3	last	_	_	JJ	_	4	amod	_	[68]:-17
+4	guy	_	_	NN	_	6	dislocated	_	[68]:-17
+5	he	_	_	PRP	_	6	nsubj	_	[68]:-17
+6	’s	_	_	VBZ	_	0	ROOT	_	[68]:-17
+7	like	_	_	IN	_	6	compound:prt	_	[68]:-17
+8	alright	_	_	UH	_	11	discourse	_	[68]:-17
+9	I	_	_	PRP	_	11	nsubj	_	[68]:-17
+10	am	_	_	VBP	_	11	aux	_	[68]:-17
+11	gon	_	_	VBG	_	6	ccomp	_	[68]:-17
+12	na	_	_	TO	_	13	mark	_	[68]:-17
+13	do	_	_	VB	_	11	xcomp	_	[68]:-17
+14	it	_	_	PRP	_	13	obj	_	[68]:-17
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 18
+1	he	_	_	PRP	_	2	nsubj	_	[70]:-18
+2	goes	_	_	VBZ	_	0	ROOT	_	[70]:-18
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 19
+1	he	_	_	PRP	_	2	nsubj	_	[72]:-19
+2	sticks	_	_	VBZ	_	0	ROOT	_	[72]:-19
+3	the	_	_	DT	_	4	det	_	[72]:-19
+4	landing	_	_	NN	_	2	obj	_	[72]:-19
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 20
+1	and	_	_	CC	_	4	cc	_	[74]:-20
+2	then	_	_	RB	_	4	advmod	_	[74]:-20
+3	they	_	_	PRP	_	4	nsubj	_	[74]:-20
+4	are	_	_	VBP	_	0	ROOT	_	[74]:-20
+5	like	_	_	IN	_	4	compound:prt	_	[74]:-20
+6	alright	_	_	UH	_	4	discourse	_	[74]:-20
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 21
+1	Pingu	_	_	NNP	_	3	nsubj	_	[76]:-21
+2	has	_	_	VBZ	_	3	aux	_	[76]:-21
+3	got	_	_	VBN	_	0	ROOT	_	[76]:-21
+4	ta	_	_	TO	_	5	mark	_	[76]:-21
+5	do	_	_	VB	_	3	xcomp	_	[76]:-21
+6	it	_	_	PRP	_	5	obj	_	[76]:-21
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 22
+1	Pingu	_	_	NNP	_	3	nsubj	_	[78]:-22
+2	is	_	_	VBZ	_	3	aux	_	[78]:-22
+3	going	_	_	VBG	_	0	ROOT	_	[78]:-22
+4	slow	_	_	RB	_	3	advmod	_	[80]:-22
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 23
+1	he	_	_	PRP	_	4	nsubj	_	[82]:-23
+2	ai	_	_	VBP	_	4	aux	_	[82]:-23
+3	n’t	_	_	RB	_	4	advmod	_	[82]:-23
+4	doing	_	_	VBG	_	0	ROOT	_	[82]:-23
+5	it	_	_	PRP	_	4	obj	_	[82]:-23
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 24
+1	he	_	_	PRP	_	3	nsubj	_	[84]:-24
+2	barely	_	_	RB	_	3	advmod	_	[84]:-24
+3	gets	_	_	VBZ	_	0	ROOT	_	[86]:-24
+4	any	_	_	DT	_	5	det	_	[86]:-24
+5	air	_	_	NN	_	3	obj	_	[86]:-24
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 25
+1	he	_	_	PRP	_	2	nsubj	_	[88]:-25
+2	seems	_	_	VBZ	_	0	ROOT	_	[88]:-25
+3	alright	_	_	JJ	_	2	xcomp	_	[88]:-25
+4	though	_	_	RB	_	2	advmod	_	[88]:-25
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 26
+1	he	_	_	PRP	_	2	nsubj	_	[90]:-26
+2	seems	_	_	VBZ	_	0	ROOT	_	[90]:-26
+3	happy	_	_	JJ	_	2	xcomp	_	[90]:-26
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 27
+1	and	_	_	CC	_	4	cc	_	[92]:-27
+2	then	_	_	RB	_	4	advmod	_	[92]:-27
+3	he	_	_	PRP	_	4	nsubj	_	[92]:-27
+4	sees	_	_	VBZ	_	0	ROOT	_	[92]:-27
+5	a	_	_	DT	_	7	det	_	[94]:-27
+6	girl	_	_	NN	_	7	compound	_	[94]:-27
+7	penguin	_	_	NN	_	4	obj	_	[94]:-27
+8	also	_	_	RB	_	10	advmod	_	[96]:-27
+9	on	_	_	IN	_	10	case	_	[96]:-27
+10	skates	_	_	NNS	_	7	acl	_	[96]:-27
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 28
+1	they	_	_	PRP	_	5	nsubj	_	[96]:-28
+2	are	_	_	VBP	_	5	cop	_	[96]:-28
+3	all	_	_	RB	_	5	advmod	_	[96]:-28
+4	on	_	_	IN	_	5	case	_	[96]:-28
+5	skates	_	_	NNS	_	0	ROOT	_	[96]:-28
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 29
+1	uh	_	_	UH	_	4	discourse	_	[98]:-29
+2	you	_	_	PRP	_	4	nsubj	_	[98]:-29
+3	can	_	_	MD	_	4	aux	_	[98]:-29
+4	tell	_	_	VB	_	0	ROOT	_	[98]:-29
+5	it	_	_	PRP	_	8	nsubj	_	[98]:-29
+6	is	_	_	VBZ	_	8	cop	_	[98]:-29
+7	a	_	_	DT	_	8	det	_	[98]:-29
+8	girl	_	_	NN	_	4	ccomp	_	[98]:-29
+9	penguin	_	_	NN	_	4	parataxis	_	[98]:-29
+10	’cause	_	_	IN	_	13	mark	_	[98]:-29
+11	she	_	_	PRP	_	13	nsubj	_	[98]:-29
+12	's	_	_	VBZ	_	13	aux	_	[98]:-29
+13	got	_	_	VBN	_	9	advcl	_	[98]:-29
+14	eyelashes	_	_	NNS	_	13	obj	_	[100]:-29
+15	uh	_	_	UH	_	13	discourse	_	[102]:-29
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 30
+1	but	_	_	CC	_	5	cc	_	[104]:-30
+2	then	_	_	RB	_	5	advmod	_	[104]:-30
+3	his	_	_	PRP$	_	4	nmod:poss	_	[106]:-30
+4	friends	_	_	NNS	_	5	nsubj	_	[106]:-30
+5	make	_	_	VBP	_	0	ROOT	_	[106]:-30
+6	fun	_	_	NN	_	5	obj	_	[106]:-30
+7	of	_	_	IN	_	8	case	_	[106]:-30
+8	them	_	_	PRP	_	6	obl	_	[106]:-30
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 31
+1	uh	_	_	UH	_	4	discourse	_	[108]:-31
+2	the	_	_	DT	_	4	reparandum	_	[112]:-31
+3	it	_	_	PRP	_	4	nsubj	_	[120]:-31
+4	was	_	_	VBD	_	0	ROOT	_	[120]:-31
+5	’cause	_	_	IN	_	7	mark	_	[122]:-31
+6	there	_	_	EX	_	7	expl	_	[122]:-31
+7	is	_	_	VBZ	_	4	ccomp	_	[122]:-31
+8	a	_	_	DT	_	9	det	_	[122]:-31
+9	girl	_	_	NN	_	7	nsubj	_	[122]:-31
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 32
+1	but	_	_	CC	_	3	cc	_	[124]:-32
+2	they	_	_	PRP	_	3	nsubj	_	[124]:-32
+3	make	_	_	VBP	_	0	ROOT	_	[124]:-32
+4	a	_	_	DT	_	6	det	_	[126]:-32
+5	rude	_	_	JJ	_	6	amod	_	[126]:-32
+6	gesture	_	_	NN	_	3	obj	_	[126]:-32
+7	at	_	_	IN	_	8	case	_	[126]:-32
+8	him	_	_	PRP	_	6	nmod	_	[126]:-32
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 33
+1	and	_	_	CC	_	4	cc	_	[128]:-33
+2	then	_	_	RB	_	4	advmod	_	[128]:-33
+3	he	_	_	PRP	_	4	nsubj	_	[128]:-33
+4	goes	_	_	VBZ	_	0	ROOT	_	[128]:-33
+5	off	_	_	RB	_	4	compound:prt	_	[128]:-33
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 34
+1	and	_	_	CC	_	3	cc	_	[128]:-34
+2	he	_	_	PRP	_	3	nsubj	_	[128]:-34
+3	’s	_	_	VBZ	_	0	ROOT	_	[128]:-34
+4	like	_	_	IN	_	3	compound:prt	_	[128]:-34
+5	alright	_	_	UH	_	3	discourse	_	[128]:-34
+6	I	_	_	PRP	_	8	nsubj	_	[128]:-34
+7	will	_	_	MD	_	8	aux	_	[128]:-34
+8	show	_	_	VB	_	3	ccomp	_	[128]:-34
+9	you	_	_	PRP	_	8	iobj	_	[128]:-34
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 35
+1	uh	_	_	UH	_	4	discourse	_	[130]:-35
+2	so	_	_	RB	_	4	advmod	_	[130]:-35
+3	he	_	_	PRP	_	4	nsubj	_	[130]:-35
+4	goes	_	_	VBZ	_	0	ROOT	_	[130]:-35
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 36
+1	he	_	_	PRP	_	2	nsubj	_	[132]:-36
+2	speeds	_	_	VBZ	_	0	ROOT	_	[132]:-36
+3	up	_	_	RP	_	2	compound:prt	_	[132]:-36
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 37
+1	he	_	_	PRP	_	5	nsubj	_	[132]:-37
+2	’s	_	_	VBZ	_	5	cop	_	[132]:-37
+3	off	_	_	IN	_	5	case	_	[132]:-37
+4	the	_	_	DT	_	5	det	_	[132]:-37
+5	jump	_	_	NN	_	0	ROOT	_	[132]:-37
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 38
+1	he	_	_	PRP	_	2	nsubj	_	[134]:-38
+2	does	_	_	VBZ	_	0	ROOT	_	[134]:-38
+3	a	_	_	DT	_	5	det	_	[134]:-38
+4	spinning	_	_	VBG	_	5	amod	_	[134]:-38
+5	jump	_	_	NN	_	2	obj	_	[134]:-38
+6	very	_	_	RB	_	7	advmod	_	[134]:-38
+7	impressive	_	_	JJ	_	5	amod	_	[134]:-38
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 39
+1	all	_	_	DT	_	6	nsubj:pass	_	[136]:-39
+2	of	_	_	IN	_	4	case	_	[136]:-39
+3	his	_	_	PRP$	_	4	nmod:poss	_	[136]:-39
+4	friends	_	_	NNS	_	1	nmod	_	[136]:-39
+5	are	_	_	VBP	_	6	aux:pass	_	[136]:-39
+6	impressed	_	_	JJ	_	0	ROOT	_	[136]:-39
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 40
+1	they	_	_	PRP	_	2	nsubj	_	[138]:-40
+2	are	_	_	VBP	_	0	ROOT	_	[138]:-40
+3	like	_	_	IN	_	2	discourse	_	[138]:-40
+4	damn	_	_	UH	_	2	discourse	_	[138]:-40
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 41
+1	he	_	_	PRP	_	3	nsubj	_	[140]:-41
+2	’s	_	_	VBZ	_	3	cop	_	[140]:-41
+3	cool	_	_	JJ	_	0	ROOT	_	[140]:-41
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 42
+1	the	_	_	DT	_	3	det	_	[142]:-42
+2	girl	_	_	NN	_	3	compound	_	[142]:-42
+3	penguin	_	_	NN	_	5	nsubj:pass	_	[142]:-42
+4	is	_	_	VBZ	_	5	aux:pass	_	[142]:-42
+5	impressed	_	_	JJ	_	0	ROOT	_	[142]:-42
+6	too	_	_	RB	_	5	advmod	_	[142]:-42
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 43
+1	he	_	_	PRP	_	2	nsubj	_	[144]:-43
+2	’s	_	_	VBZ	_	0	ROOT	_	[144]:-43
+3	like	_	_	IN	_	2	discourse	_	[144]:-43
+4	come	_	_	VB	_	2	ccomp	_	[144]:-43
+5	along	_	_	RB	_	4	advmod	_	[144]:-43
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 44
+1	we	_	_	PRP	_	3	nsubj	_	[146]:-44
+2	will	_	_	MD	_	3	aux	_	[146]:-44
+3	go	_	_	VB	_	0	ROOT	_	[146]:-44
+4	over	_	_	RB	_	5	advmod	_	[148]:-44
+5	there	_	_	RB	_	3	advmod	_	[148]:-44
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 45
+1	uh	_	_	UH	_	5	discourse	_	[150]:-45
+2	and	_	_	CC	_	5	cc	_	[150]:-45
+3	so	_	_	RB	_	5	advmod	_	[150]:-45
+4	she	_	_	PRP	_	5	nsubj	_	[150]:-45
+5	goes	_	_	VBZ	_	0	ROOT	_	[150]:-45
+6	off	_	_	RB	_	5	compound:prt	_	[150]:-45
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 46
+1	uh	_	_	UH	_	6	discourse	_	[152]:-46
+2	and	_	_	CC	_	6	cc	_	[154]:-46
+3	then	_	_	RB	_	6	advmod	_	[154]:-46
+4	yeah	_	_	UH	_	6	discourse	_	[156]:-46
+5	he	_	_	PRP	_	6	nsubj	_	[158]:-46
+6	looks	_	_	VBZ	_	0	ROOT	_	[158]:-46
+7	at	_	_	IN	_	9	case	_	[160]:-46
+8	his	_	_	PRP$	_	9	nmod:poss	_	[160]:-46
+9	friends	_	_	NNS	_	6	obl	_	[160]:-46
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 47
+1	and	_	_	CC	_	3	cc	_	[160]:-47
+2	they	_	_	PRP	_	3	nsubj	_	[160]:-47
+3	are	_	_	VBP	_	0	ROOT	_	[160]:-47
+4	like	_	_	IN	_	3	compound:prt	_	[160]:-47
+5	oh	_	_	UH	_	8	discourse	_	[162]:-47
+6	they	_	_	PRP	_	8	nsubj	_	[162]:-47
+7	are	_	_	VBP	_	8	aux	_	[162]:-47
+8	gon	_	_	VBG	_	3	ccomp	_	[162]:-47
+9	na	_	_	TO	_	8	xcomp	_	[162]:-47
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 48
+1	and	_	_	CC	_	5	cc	_	[164]:-48
+2	they	_	_	PRP	_	5	nsubj	_	[164]:-48
+3	are	_	_	VBP	_	5	cop	_	[164]:-48
+4	like	_	_	IN	_	5	discourse	_	[164]:-48
+5	come	_	_	VB	_	0	ROOT	_	[164]:-48
+6	with	_	_	IN	_	7	case	_	[164]:-48
+7	us	_	_	PRP	_	5	obl	_	[164]:-48
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 49
+1	and	_	_	CC	_	3	cc	_	[166]:-49
+2	he	_	_	PRP	_	3	nsubj	_	[166]:-49
+3	’s	_	_	VBZ	_	0	ROOT	_	[166]:-49
+4	like	_	_	IN	_	3	compound:prt	_	[166]:-49
+5	no	_	_	UH	_	3	ccomp	_	[166]:-49
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 50
+1	but	_	_	CC	_	3	cc	_	[168]:-50
+2	he	_	_	PRP	_	3	nsubj	_	[168]:-50
+3	skates	_	_	VBZ	_	0	ROOT	_	[168]:-50
+4	off	_	_	RB	_	3	advmod	_	[168]:-50
+5	in	_	_	IN	_	8	case	_	[170]:-50
+6	the	_	_	DT	_	8	det	_	[170]:-50
+7	other	_	_	JJ	_	8	amod	_	[170]:-50
+8	direction	_	_	NN	_	3	obl	_	[170]:-50
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 51
+1	then	_	_	RB	_	3	advmod	_	[172]:-51
+2	they	_	_	PRP	_	3	nsubj	_	[172]:-51
+3	are	_	_	VBP	_	0	ROOT	_	[172]:-51
+4	like	_	_	IN	_	3	compound:prt	_	[172]:-51
+5	well	_	_	UH	_	3	discourse	_	[172]:-51
+6	alright	_	_	UH	_	8	discourse	_	[172]:-51
+7	well	_	_	UH	_	8	discourse	_	[172]:-51
+8	let	_	_	VB	_	3	parataxis	_	[172]:-51
+9	us	_	_	PRP	_	8	obj	_	[172]:-51
+10	go	_	_	VB	_	8	xcomp	_	[172]:-51
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 52
+1	uh	_	_	UH	_	6	discourse	_	[174]:-52
+2	but	_	_	CC	_	6	cc	_	[176]:-52
+3	then	_	_	RB	_	6	advmod	_	[176]:-52
+4	one	_	_	CD	_	5	nummod	_	[178]:-52
+5	guy	_	_	NN	_	6	nsubj	_	[178]:-52
+6	tries	_	_	VBZ	_	0	ROOT	_	[180]:-52
+7	to	_	_	TO	_	8	mark	_	[180]:-52
+8	do	_	_	VB	_	6	xcomp	_	[180]:-52
+9	a	_	_	DT	_	11	det	_	[180]:-52
+10	fancy	_	_	JJ	_	11	amod	_	[180]:-52
+11	jump	_	_	NN	_	8	obj	_	[180]:-52
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 53
+1	but	_	_	CC	_	3	cc	_	[182]:-53
+2	he	_	_	PRP	_	3	nsubj	_	[182]:-53
+3	messes	_	_	VBZ	_	0	ROOT	_	[182]:-53
+4	it	_	_	PRP	_	3	obj	_	[182]:-53
+5	up	_	_	RP	_	3	compound:prt	_	[182]:-53
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 54
+1	and	_	_	CC	_	4	cc	_	[184]:-54
+2	his	_	_	PRP$	_	3	nmod:poss	_	[184]:-54
+3	friends	_	_	NNS	_	4	nsubj	_	[184]:-54
+4	laugh	_	_	VBP	_	0	ROOT	_	[184]:-54
+5	at	_	_	IN	_	6	case	_	[184]:-54
+6	him	_	_	PRP	_	4	obl	_	[184]:-54
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 55
+1	um	_	_	UH	_	0	ROOT	_	[186]:-55
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 56
+1	but	_	_	CC	_	4	cc	_	[188]:-56
+2	then	_	_	RB	_	4	advmod	_	[188]:-56
+3	Pingu	_	_	NNP	_	4	nsubj	_	[188]:-56
+4	sneaks	_	_	NNS	_	0	ROOT	_	[190]:-56
+5	along	_	_	RB	_	4	advmod	_	[190]:-56
+6	out	_	_	IN	_	8	case	_	[192]:-56
+7	of	_	_	IN	_	8	case	_	[192]:-56
+8	sight	_	_	NN	_	4	obl	_	[192]:-56
+9	over	_	_	IN	_	4	compound:prt	_	[194]:-56
+10	to	_	_	TO	_	11	case	_	[194]:-56
+11	where	_	_	WRB	_	4	obl	_	[194]:-56
+12	the	_	_	DT	_	14	det	_	[196]:-56
+13	girl	_	_	NN	_	14	compound	_	[196]:-56
+14	penguin	_	_	NN	_	15	nsubj	_	[196]:-56
+15	is	_	_	VBZ	_	11	advcl:relcl	_	[196]:-56
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 57
+1	and	_	_	CC	_	4	cc	_	[198]:-57
+2	she	_	_	PRP	_	4	nsubj	_	[200]:-57
+3	’s	_	_	VBZ	_	4	aux	_	[200]:-57
+4	doing	_	_	VBG	_	0	ROOT	_	[200]:-57
+5	spinnies	_	_	NNS	_	4	obj	_	[200]:-57
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 58
+1	she	_	_	PRP	_	3	nsubj	_	[202]:-58
+2	’s	_	_	VBZ	_	3	aux	_	[202]:-58
+3	spinning	_	_	VBG	_	0	ROOT	_	[202]:-58
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 59
+1	he	_	_	PRP	_	3	nsubj	_	[204]:-59
+2	’s	_	_	VBZ	_	3	cop	_	[204]:-59
+3	happy	_	_	JJ	_	0	ROOT	_	[204]:-59
+4	about	_	_	IN	_	5	case	_	[204]:-59
+5	that	_	_	DT	_	3	obl	_	[204]:-59
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 60
+1	so	_	_	RB	_	3	advmod	_	[204]:-60
+2	they	_	_	PRP	_	3	nsubj	_	[204]:-60
+3	go	_	_	VBP	_	0	ROOT	_	[204]:-60
+4	off	_	_	RB	_	3	compound:prt	_	[204]:-60
+5	and	_	_	CC	_	6	cc	_	[204]:-60
+6	do	_	_	VB	_	3	conj	_	[204]:-60
+7	some	_	_	DT	_	10	det	_	[204]:-60
+8	ice	_	_	NN	_	9	compound	_	[206]:-60
+9	skating	_	_	NN	_	10	compound	_	[206]:-60
+10	dance	_	_	NN	_	6	obj	_	[206]:-60
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 61
+1	and	_	_	CC	_	4	cc	_	[208]:-61
+2	they	_	_	PRP	_	4	nsubj	_	[208]:-61
+3	are	_	_	VBP	_	4	aux	_	[208]:-61
+4	dancing	_	_	VBG	_	0	ROOT	_	[208]:-61
+5	around	_	_	RB	_	4	advmod	_	[208]:-61
+6	dancing	_	_	VBG	_	4	advcl	_	[210]:-61
+7	dancing	_	_	VBG	_	6	obj	_	[210]:-61
+8	going	_	_	VBG	_	6	advcl	_	[212]:-61
+9	for	_	_	IN	_	11	case	_	[212]:-61
+10	the	_	_	DT	_	11	det	_	[212]:-
+11	smooch	_	_	NN	_	8	obl	_	[212]:-61
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 62
+1	but	_	_	CC	_	5	cc	_	[212]:-62
+2	then	_	_	RB	_	5	advmod	_	[212]:-62
+3	his	_	_	PRP$	_	4	nmod:poss	_	[212]:-62
+4	friends	_	_	NNS	_	5	nsubj	_	[212]:-62
+5	come	_	_	VBP	_	0	ROOT	_	[212]:-62
+6	by	_	_	RB	_	5	advmod	_	[212]:-62
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 63
+1	and	_	_	CC	_	4	cc	_	[212]:-63
+2	they	_	_	PRP	_	4	nsubj	_	[212]:-63
+3	are	_	_	VBP	_	4	aux	_	[212]:-63
+4	making	_	_	VBG	_	0	ROOT	_	[212]:-63
+5	fun	_	_	NN	_	4	obj	_	[212]:-63
+6	of	_	_	IN	_	7	case	_	[212]:-63
+7	them	_	_	PRP	_	5	obl	_	[212]:-63
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 64
+1	and	_	_	CC	_	4	cc	_	[214]:-64
+2	then	_	_	RB	_	4	advmod	_	[214]:-64
+3	they	_	_	PRP	_	4	nsubj	_	[214]:-64
+4	are	_	_	VBP	_	0	ROOT	_	[214]:-64
+5	like	_	_	IN	_	4	compound:prt	_	[214]:-64
+6	well	_	_	UH	_	4	discourse	_	[214]:-64
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 65
+1	that	_	_	DT	_	3	nsubj:outer	_	[218]:-65
+2	is	_	_	VBZ	_	3	cop	_	[218]:-65
+3	mean	_	_	JJ	_	0	ROOT	_	[218]:-65
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 66
+1	says	_	_	VBZ	_	0	ROOT	_	[220]:-66
+2	some	_	_	DT	_	6	det	_	[220]:-66
+3	very	_	_	RB	_	4	advmod	_	[220]:-66
+4	rude	_	_	JJ	_	6	amod	_	[220]:-66
+5	penguin	_	_	NN	_	6	compound	_	[220]:-66
+6	things	_	_	NNS	_	1	nsubj	_	[220]:-66
+7	I	_	_	PRP	_	9	nsubj	_	[222]:-66
+8	am	_	_	VBP	_	9	cop	_	[222]:-66
+9	sure	_	_	JJ	_	0	ROOT	_	[222]:-66
+10	in	_	_	IN	_	12	case	_	[222]:-66
+11	penguin	_	_	NN	_	12	amod	_	[222]:-66
+12	language	_	_	NN	_	9	obl	_	[222]:-66
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 67
+1	uh	_	_	UH	_	4	discourse	_	[224]:-67
+2	but	_	_	CC	_	4	cc	_	[226]:-67
+3	they	_	_	PRP	_	4	nsubj	_	[226]:-67
+4	go	_	_	VBP	_	0	ROOT	_	[226]:-67
+5	off	_	_	RB	_	4	compound:prt	_	[226]:-67
+6	in	_	_	IN	_	9	case	_	[228]:-67
+7	a	_	_	DT	_	9	det	_	[228]:-67
+8	different	_	_	JJ	_	9	amod	_	[228]:-67
+9	place	_	_	NN	_	4	obl	_	[228]:-67
+10	to	_	_	TO	_	11	mark	_	[230]:-67
+11	do	_	_	VB	_	4	advcl	_	[230]:-67
+12	things	_	_	NNS	_	11	obj	_	[230]:-67
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 68
+1	but	_	_	CC	_	4	cc	_	[230]:-68
+2	then	_	_	RB	_	4	advmod	_	[230]:-68
+3	he	_	_	PRP	_	4	nsubj	_	[230]:-68
+4	hit	_	_	VBD	_	0	ROOT	_	[230]:-68
+5	him	_	_	PRP	_	4	obj	_	[230]:-68
+6	with	_	_	IN	_	8	case	_	[230]:-68
+7	the	_	_	DT	_	8	det	_	[230]:-68
+8	snowball	_	_	NN	_	4	obl	_	[230]:-68
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 69
+1	and	_	_	CC	_	4	cc	_	[230]:-69
+2	they	_	_	PRP	_	4	nsubj	_	[230]:-69
+3	are	_	_	VBP	_	4	aux	_	[230]:-69
+4	going	_	_	VBG	_	0	ROOT	_	[230]:-69
+5	along	_	_	RB	_	4	advmod	_	[230]:-69
+6	and	_	_	CC	_	7	cc	_	[230]:-69
+7	making	_	_	VBG	_	4	conj	_	[230]:-69
+8	fun	_	_	NN	_	7	obj	_	[230]:-69
+9	of	_	_	IN	_	10	case	_	[230]:-69
+10	him	_	_	PRP	_	8	obl	_	[230]:-69
+11	more	_	_	RBR	_	7	advmod	_	[230]:-69
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 70
+1	he	_	_	PRP	_	2	nsubj	_	[232]:-70
+2	says	_	_	VBZ	_	0	ROOT	_	[232]:-70
+3	mad	_	_	JJ	_	2	xcomp	_	[234]:-70
+4	at	_	_	IN	_	5	case	_	[234]:-70
+5	them	_	_	PRP	_	3	obl	_	[234]:-70
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 71
+1	he	_	_	PRP	_	2	nsubj	_	[234]:-71
+2	says	_	_	VBZ	_	0	ROOT	_	[234]:-71
+3	more	_	_	JJR	_	4	amod	_	[234]:-71
+4	penguin	_	_	NN	_	5	nsubj	_	[236]:-71
+5	mean	_	_	JJ	_	6	amod	_	[238]:-71
+6	things	_	_	NNS	_	2	ccomp	_	[238]:-71
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 72
+1	uh	_	_	UH	_	5	discourse	_	[240]:-72
+2	so	_	_	RB	_	5	advmod	_	[240]:-72
+3	he	_	_	PRP	_	5	nsubj	_	[240]:-72
+4	’s	_	_	VBZ	_	5	aux	_	[240]:-72
+5	getting	_	_	VBG	_	0	ROOT	_	[240]:-72
+6	along	_	_	RB	_	5	advmod	_	[240]:-72
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 73
+1	the	_	_	DT	_	3	det	_	[244]:-73
+2	penguin	_	_	NN	_	3	compound	_	[244]:-73
+3	lady	_	_	NN	_	5	nsubj	_	[244]:-73
+4	is	_	_	VBZ	_	5	aux	_	[244]:-73
+5	sitting	_	_	VBG	_	0	ROOT	_	[244]:-73
+6	on	_	_	IN	_	8	case	_	[244]:-73
+7	some	_	_	DT	_	8	det	_	[244]:-73
+8	ice	_	_	NN	_	5	obl	_	[244]:-73
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 74
+1	and	_	_	CC	_	4	cc	_	[246]:-74
+2	they	_	_	PRP	_	4	nsubj	_	[246]:-74
+3	are	_	_	VBP	_	4	cop	_	[246]:-74
+4	happy	_	_	JJ	_	0	ROOT	_	[246]:-74
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 75
+1	but	_	_	CC	_	5	cc	_	[248]:-75
+2	then	_	_	RB	_	5	advmod	_	[248]:-75
+3	the	_	_	DT	_	4	det	_	[248]:-75
+4	friends	_	_	NNS	_	5	nsubj	_	[248]:-75
+5	come	_	_	VBP	_	0	ROOT	_	[248]:-75
+6	up	_	_	RB	_	5	compound:prt	_	[248]:-75
+7	and	_	_	CC	_	8	cc	_	[248]:-75
+8	scare	_	_	VBP	_	5	conj	_	[248]:-75
+9	them	_	_	PRP	_	8	obj	_	[248]:-75
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 76
+1	and	_	_	CC	_	4	cc	_	[250]:-76
+2	they	_	_	PRP	_	4	nsubj	_	[250]:-76
+3	are	_	_	VBP	_	4	cop	_	[250]:-76
+4	mean	_	_	JJ	_	0	ROOT	_	[250]:-76
+5	yeah	_	_	UH	_	8	discourse	_	[252]:-76
+6	he	_	_	PRP	_	8	nsubj	_	[252]:-76
+7	’s	_	_	VBZ	_	8	aux	_	[252]:-76
+8	yelling	_	_	VBG	_	4	ccomp	_	[252]:-76
+9	at	_	_	IN	_	10	case	_	[252]:-76
+10	them	_	_	PRP	_	8	obl	_	[252]:-76
+11	again	_	_	RB	_	8	advmod	_	[252]:-76
+12	like	_	_	IN	_	13	discourse	_	[254]:-76
+13	come	_	_	VB	_	8	parataxis	_	[254]:-76
+14	on	_	_	RP	_	13	compound:prt	_	[254]:-76
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 77
+1	so	_	_	RB	_	4	advmod	_	[256]:-77
+2	he	_	_	PRP	_	4	nsubj	_	[256]:-77
+3	’s	_	_	VBZ	_	4	aux	_	[256]:-77
+4	going	_	_	VBG	_	0	ROOT	_	[256]:-77
+5	along	_	_	RB	_	4	advmod	_	[256]:-77
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 78
+1	but	_	_	CC	_	6	cc	_	[258]:-78
+2	then	_	_	RB	_	6	advmod	_	[258]:-78
+3	the	_	_	DT	_	5	det	_	[260]:-78
+4	girl	_	_	NN	_	5	compound	_	[260]:-78
+5	penguin	_	_	NN	_	6	nsubj	_	[260]:-78
+6	comes	_	_	VBZ	_	0	ROOT	_	[260]:-78
+7	out	_	_	RB	_	6	compound:prt	_	[260]:-78
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 79
+1	she	_	_	PRP	_	2	nsubj	_	[262]:-79
+2	’s	_	_	VBZ	_	0	ROOT	_	[262]:-79
+3	like	_	_	IN	_	2	compound:prt	_	[262]:-79
+4	hey	_	_	UH	_	6	discourse	_	[262]:-79
+5	back	_	_	RB	_	6	advmod	_	[264]:-79
+6	here	_	_	RB	_	2	ccomp	_	[264]:-79
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 80
+1	and	_	_	CC	_	4	cc	_	[264]:-80
+2	we	_	_	PRP	_	4	nsubj	_	[264]:-80
+3	will	_	_	MD	_	4	aux	_	[264]:-80
+4	hide	_	_	VB	_	0	ROOT	_	[264]:-80
+5	from	_	_	IN	_	6	case	_	[264]:-80
+6	them	_	_	PRP	_	4	obl	_	[264]:-80
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 81
+1	and	_	_	CC	_	3	cc	_	[266]:-81
+2	they	_	_	PRP	_	3	nsubj	_	[266]:-81
+3	do	_	_	VBP	_	0	ROOT	_	[266]:-81
+4	when	_	_	WRB	_	8	advmod	_	[266]:-81
+5	the	_	_	DT	_	7	det	_	[270]:-81
+6	friend	_	_	NN	_	7	compound	_	[270]:-81
+7	penguins	_	_	NNS	_	8	nsubj	_	[270]:-81
+8	go	_	_	VBP	_	3	advcl	_	[270]:-81
+9	past	_	_	RB	_	8	advmod	_	[270]:-81
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 82
+1	they	_	_	PRP	_	2	nsubj	_	[272]:-82
+2	are	_	_	VBP	_	0	ROOT	_	[272]:-82
+3	like	_	_	IN	_	2	compound:prt	_	[272]:-82
+4	alright	_	_	UH	_	2	discourse	_	[272]:-82
+5	well	_	_	UH	_	6	discourse	_	[272]:-82
+6	let	_	_	VB	_	2	parataxis	_	[276]:-82
+7	us	_	_	PRP	_	6	obj	_	[276]:-82
+8	go	_	_	VB	_	6	xcomp	_	[276]:-82
+9	hide	_	_	VB	_	8	xcomp	_	[276]:-82
+10	out	_	_	RP	_	9	compound:prt	_	[276]:-82
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 83
+1	the	_	_	DT	_	2	det	_	[278]:-83
+2	friend	_	_	NN	_	3	compound	_	[278]:-83
+3	penguins	_	_	NNS	_	5	nsubj	_	[278]:-83
+4	are	_	_	VBP	_	5	cop	_	[278]:-83
+5	like	_	_	IN	_	0	ROOT	_	[278]:-83
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 84
+1	we	_	_	PRP	_	2	nsubj	_	[280]:-84
+2	lost	_	_	VBD	_	0	ROOT	_	[280]:-84
+3	them	_	_	PRP	_	2	obj	_	[280]:-84
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 85
+1	I	_	_	PRP	_	4	nsubj	_	[282]:-85
+2	do	_	_	VBP	_	4	aux	_	[282]:-85
+3	n’t	_	_	RB	_	4	advmod	_	[282]:-85
+4	know	_	_	VB	_	0	ROOT	_	[282]:-85
+5	where	_	_	WRB	_	7	advmod	_	[282]:-85
+6	they	_	_	PRP	_	7	nsubj	_	[282]:-85
+7	went	_	_	VBD	_	4	ccomp	_	[282]:-85
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 86
+1	and	_	_	CC	_	2	cc	_	[284]:-86
+2	Pingu	_	_	NNP	_	0	ROOT	_	[284]:-86
+3	and	_	_	CC	_	6	cc	_	[284]:-86
+4	the	_	_	DT	_	6	det	_	[284]:-86
+5	girl	_	_	NN	_	6	compound	_	[284]:-86
+6	penguin	_	_	NN	_	2	conj	_	[284]:-86
+7	they	_	_	PRP	_	8	nsubj	_	[284]:-86
+8	smooch	_	_	VBP	_	6	parataxis	_	[284]:-86
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 87
+1	they	_	_	PRP	_	3	nsubj	_	[286]:-87
+2	are	_	_	VBP	_	3	cop	_	[286]:-87
+3	happy	_	_	JJ	_	0	ROOT	_	[286]:-87
+4	about	_	_	IN	_	5	case	_	[288]:-87
+5	it	_	_	PRP	_	3	obl	_	[288]:-87
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 88
+1	they	_	_	PRP	_	2	nsubj	_	[290]:-88
+2	got	_	_	VBD	_	0	ROOT	_	[290]:-88
+3	away	_	_	RB	_	2	advmod	_	[290]:-88
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 89
+1	and	_	_	CC	_	4	cc	_	[292]:-89
+2	they	_	_	PRP	_	4	nsubj	_	[294]:-89
+3	are	_	_	VBP	_	4	aux	_	[294]:-89
+4	doing	_	_	VBG	_	0	ROOT	_	[294]:-89
+5	more	_	_	JJR	_	8	amod	_	[294]:-89
+6	ice	_	_	NN	_	7	compound	_	[294]:-89
+7	skating	_	_	NN	_	8	compound	_	[294]:-89
+8	tricks	_	_	NNS	_	4	obj	_	[294]:-89
+
+# participantId = PIL002-A_22M
+# textType = Skating
+# cUnit = 90
+1	and	_	_	CC	_	4	cc	_	[296]:-90
+2	the	_	_	DT	_	4	det	_	[298]:-90
+3	other	_	_	JJ	_	4	amod	_	[298]:-90
+4	penguins	_	_	NNS	_	0	ROOT	_	[298]:-90
+5	proud	_	_	JJ	_	4	orphan	_	[304]:-90
+6	of	_	_	IN	_	7	case	_	[304]:-90
+7	them	_	_	PRP	_	5	obl	_	[304]:-90
+8	’cause	_	_	IN	_	13	mark	_	[306]:-90
+9	those	_	_	DT	_	13	nsubj	_	[308]:-90
+10	are	_	_	VBP	_	13	cop	_	[308]:-90
+11	some	_	_	DT	_	13	det	_	[308]:-90
+12	fancy	_	_	JJ	_	13	amod	_	[308]:-90
+13	tricks	_	_	NNS	_	5	advcl	_	[308]:-90

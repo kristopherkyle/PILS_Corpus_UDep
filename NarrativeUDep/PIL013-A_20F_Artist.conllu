@@ -1,0 +1,504 @@
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 1
+1	okay	_	_	UH	_	4	discourse	_	[2]:-1
+2	Pingu	_	_	NNP	_	4	nsubj	_	[2]:-1
+3	is	_	_	VBZ	_	4	aux	_	[2]:-1
+4	going	_	_	VBG	_	0	ROOT	_	[4]:-1
+5	into	_	_	IN	_	8	case	_	[4]:-1
+6	his	_	_	PRP$	_	8	nmod:poss	_	[4]:-1
+7	igloo	_	_	NN	_	8	compound	_	[4]:-1
+8	house	_	_	NN	_	4	obl	_	[4]:-1
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 2
+1	he	_	_	PRP	_	2	nsubj	_	[4]:-2
+2	opens	_	_	VBZ	_	0	ROOT	_	[4]:-2
+3	the	_	_	DT	_	4	det	_	[4]:-2
+4	door	_	_	NN	_	2	obj	_	[4]:-2
+5	trots	_	_	VBZ	_	2	conj	_	[6]:[4]:-2
+6	inside	_	_	RB	_	5	advmod	_	[8]:-2
+7	goes	_	_	VBZ	_	2	conj	_	[10]:-2
+8	past	_	_	IN	_	10	case	_	[10]:-2
+9	his	_	_	PRP$	_	10	nmod:poss	_	[10]:-2
+10	workbench	_	_	NN	_	7	obl	_	[10]:-2
+11	and	_	_	CC	_	15	cc	_	[10]:-2
+12	into	_	_	IN	_	14	case	_	[10]:-2
+13	his	_	_	PRP$	_	14	nmod:poss	_	[10]:-2
+14	crate	_	_	NN	_	15	obl	_	[12]:-2
+15	puts	_	_	VBZ	_	7	conj	_	[14]:-2
+16	his	_	_	PRP$	_	17	nmod:poss	_	[14]:-2
+17	canvases	_	_	NNS	_	15	obj	_	[16]:-2
+18	on	_	_	IN	_	20	case	_	[16]:-2
+19	his	_	_	PRP$	_	20	nmod:poss	_	[16]:-2
+20	sled	_	_	NN	_	15	obl	_	[16]:-2
+21	opens	_	_	VBZ	_	2	conj	_	[18]:-2
+22	the	_	_	DT	_	23	det	_	[18]:-2
+23	crate	_	_	NN	_	21	obj	_	[18]:-2
+24	looks	_	_	VBZ	_	2	conj	_	[20]:-2
+25	around	_	_	RB	_	24	advmod	_	[20]:-2
+26	throws	_	_	VBZ	_	2	conj	_	[20]:-2
+27	everything	_	_	NN	_	26	obj	_	[22]:-2
+28	out	_	_	RP	_	26	compound:prt	_	[22]:-2
+29	except	_	_	IN	_	32	case	_	[24]:-2
+30	for	_	_	IN	_	32	case	_	[24]:-2
+31	his	_	_	PRP$	_	32	nmod:poss	_	[26]:-2
+32	suitcase	_	_	NN	_	26	obl	_	[26]:-2
+33	puts	_	_	VBZ	_	2	conj	_	[28]:-2
+34	his	_	_	PRP$	_	35	nmod:poss	_	[28]:-2
+35	suitcase	_	_	NN	_	33	obj	_	[28]:-2
+36	onto	_	_	IN	_	38	case	_	[28]:-2
+37	his	_	_	PRP$	_	38	nmod:poss	_	[28]:-2
+38	sled	_	_	NN	_	33	obl	_	[28]:-2
+39	which	_	_	WDT	_	41	nsubj	_	[28]:-2
+40	is	_	_	VBZ	_	41	cop	_	[28]:-2
+41	full	_	_	JJ	_	38	acl:relcl	_	[28]:-2
+42	of	_	_	IN	_	43	case	_	[28]:-2
+43	paint	_	_	NN	_	41	obl	_	[28]:-2
+44	and	_	_	CC	_	46	cc	_	[30]:-2
+45	paint	_	_	NN	_	46	compound	_	[30]:-2
+46	brushes	_	_	NNS	_	43	conj	_	[30]:-2
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 3
+1	and	_	_	CC	_	3	cc	_	[32]:-3
+2	he	_	_	PRP	_	3	nsubj	_	[32]:-3
+3	takes	_	_	VBZ	_	0	ROOT	_	[32]:-3
+4	his	_	_	PRP$	_	5	nmod:poss	_	[34]:-3
+5	suitcase	_	_	NN	_	3	obj	_	[34]:-3
+6	on	_	_	IN	_	8	case	_	[34]:-3
+7	the	_	_	DT	_	8	det	_	[34]:-3
+8	sled	_	_	NN	_	3	obl	_	[34]:-3
+9	over	_	_	RB	_	3	advmod	_	[36]:-3
+10	to	_	_	TO	_	12	case	_	[36]:-3
+11	his	_	_	PRP$	_	12	nmod:poss	_	[36]:-3
+12	easel	_	_	NN	_	3	obl	_	[38]:-3
+13	puts	_	_	VBZ	_	3	conj	_	[40]:-3
+14	the	_	_	DT	_	15	det	_	[40]:-3
+15	easel	_	_	NN	_	13	obj	_	[40]:-3
+16	onto	_	_	IN	_	18	case	_	[40]:-3
+17	the	_	_	DT	_	18	det	_	[42]:-3
+18	sled	_	_	NN	_	13	obl	_	[42]:-3
+19	along	_	_	RB	_	22	case	_	[42]:-3
+20	with	_	_	IN	_	22	case	_	[42]:-3
+21	his	_	_	PRP$	_	22	nmod:poss	_	[42]:-3
+22	hat	_	_	NN	_	13	obl	_	[44]:-3
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 4
+1	he	_	_	PRP	_	2	nsubj	_	[46]:-4
+2	puts	_	_	VBZ	_	0	ROOT	_	[46]:-4
+3	it	_	_	PRP	_	2	obj	_	[46]:-4
+4	on	_	_	IN	_	6	case	_	[46]:-4
+5	his	_	_	PRP$	_	6	nmod:poss	_	[46]:-4
+6	head	_	_	NN	_	2	obl	_	[46]:-4
+7	seems	_	_	VBZ	_	0	ROOT	_	[48]:-4
+8	very	_	_	RB	_	9	advmod	_	[48]:-4
+9	happy	_	_	JJ	_	7	xcomp	_	[48]:-4
+10	about	_	_	IN	_	11	case	_	[48]:-4
+11	it	_	_	PRP	_	9	obl	_	[48]:-4
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 5
+1	um	_	_	UH	_	3	discourse	_	[50]:-5
+2	he	_	_	PRP	_	3	nsubj	_	[50]:-5
+3	takes	_	_	VBZ	_	0	ROOT	_	[50]:-5
+4	his	_	_	PRP$	_	5	nmod:poss	_	[50]:-5
+5	sled	_	_	JJ	_	3	obj	_	[50]:-5
+6	and	_	_	CC	_	7	cc	_	[52]:-5
+7	pulls	_	_	VBZ	_	3	conj	_	[52]:-5
+8	it	_	_	PRP	_	7	obj	_	[52]:-5
+9	out	_	_	IN	_	13	case	_	[54]:-5
+10	of	_	_	IN	_	13	case	_	[54]:-5
+11	his	_	_	PRP$	_	13	nmod:poss	_	[54]:-5
+12	igloo	_	_	NNP	_	13	compound	_	[54]:-5
+13	house	_	_	NNP	_	7	obl	_	[54]:-5
+14	starts	_	_	NNS	_	3	conj	_	[56]:-5
+15	waddling	_	_	VBG	_	14	xcomp	_	[58]:-5
+16	over	_	_	RP	_	15	compound:prt	_	[58]:-5
+17	into	_	_	IN	_	20	case	_	[60]:-5
+18	the	_	_	DT	_	20	det	_	[60]:-5
+19	ice	_	_	NN	_	20	compound	_	[62]:-5
+20	range	_	_	NN	_	15	obl	_	[66]:-5
+21	then	_	_	RB	_	23	advmod	_	[68]:-5
+22	is	_	_	VBZ	_	23	aux	_	[68]:-5
+23	looking	_	_	VBG	_	14	parataxis	_	[68]:-5
+24	for	_	_	IN	_	27	case	_	[68]:-5
+25	the	_	_	DT	_	27	det	_	[70]:-5
+26	perfect	_	_	JJ	_	27	amod	_	[70]:-5
+27	sculpture	_	_	NN	_	23	obl	_	[70]:-5
+28	to	_	_	TO	_	29	mark	_	[72]:-5
+29	repaint	_	_	VB	_	27	acl	_	[72]:[70]:-5
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 6
+1	he	_	_	PRP	_	2	nsubj	_	[76]:-6
+2	looks	_	_	VBZ	_	0	ROOT	_	[76]:-6
+3	at	_	_	IN	_	6	case	_	[76]:-6
+4	the	_	_	DT	_	6	det	_	[76]:-6
+5	first	_	_	JJ	_	6	amod	_	[76]:-6
+6	sculpture	_	_	NN	_	2	obl	_	[76]:-6
+7	starts	_	_	VBZ	_	2	xcomp	_	[78]:-6
+8	mapping	_	_	VBG	_	7	xcomp	_	[78]:-6
+9	it	_	_	PRP	_	8	obj	_	[78]:-6
+10	out	_	_	RP	_	8	compound:prt	_	[78]:-6
+11	does	_	_	VBZ	_	13	aux	_	[78]:-6
+12	n't	_	_	RB	_	11	advmod	_	[78]:-6
+13	like	_	_	VB	_	2	parataxis	_	[78]:-6
+14	it	_	_	PRP	_	15	nsubj	_	[78]:-6
+15	starts	_	_	VBZ	_	13	ccomp	_	[80]:-6
+16	to	_	_	TO	_	17	mark	_	[80]:-6
+17	waddle	_	_	VB	_	15	xcomp	_	[80]:-6
+18	away	_	_	RB	_	17	advmod	_	[80]:-6
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 7
+1	then	_	_	RB	_	3	advmod	_	[82]:-7
+2	he	_	_	PRP	_	3	nsubj	_	[82]:-7
+3	moves	_	_	VBZ	_	0	ROOT	_	[82]:-7
+4	on	_	_	RP	_	3	advmod	_	[82]:-7
+5	to	_	_	TO	_	8	case	_	[82]:-7
+6	the	_	_	DT	_	8	det	_	[84]:-7
+7	next	_	_	JJ	_	8	amod	_	[84]:-7
+8	sculpture	_	_	NN	_	3	obl	_	[86]:-7
+9	starts	_	_	VBZ	_	3	advcl	_	[88]:-7
+10	pedaling	_	_	VBG	_	9	xcomp	_	[90]:-7
+11	on	_	_	IN	_	13	case	_	[92]:-7
+12	the	_	_	DT	_	13	det	_	[92]:-7
+13	back	_	_	NN	_	10	obl	_	[92]:-7
+14	of	_	_	IN	_	16	case	_	[92]:-7
+15	his	_	_	PRP$	_	16	nmod:poss	_	[92]:-7
+16	sled	_	_	NN	_	13	nmod	_	[92]:-7
+17	because	_	_	IN	_	20	mark	_	[92]:-7
+18	he	_	_	PRP	_	20	nsubj	_	[92]:-7
+19	’s	_	_	VBZ	_	20	cop	_	[92]:-7
+20	tired	_	_	JJ	_	9	advcl	_	[92]:-7
+21	of	_	_	IN	_	22	mark	_	[92]:-7
+22	dragging	_	_	VBG	_	20	advcl	_	[94]:-7
+23	it	_	_	PRP	_	22	obj	_	[94]:-7
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 8
+1	then	_	_	RB	_	3	advmod	_	[96]:-8
+2	he	_	_	PRP	_	3	nsubj	_	[98]:-8
+3	finds	_	_	VBZ	_	0	ROOT	_	[98]:-8
+4	the	_	_	DT	_	6	det	_	[100]:-8
+5	perfect	_	_	JJ	_	6	amod	_	[100]:-8
+6	sculpture	_	_	NN	_	3	obj	_	[100]:-8
+7	knocks	_	_	VBZ	_	3	conj	_	[104]:-8
+8	his	_	_	PRP$	_	9	nmod:poss	_	[104]:-8
+9	hat	_	_	NN	_	7	obj	_	[104]:-8
+10	off	_	_	RB	_	7	compound:prt	_	[104]:-8
+11	starts	_	_	VBZ	_	7	conj	_	[106]:-8
+12	mapping	_	_	VBG	_	11	xcomp	_	[106]:-8
+13	out	_	_	RP	_	12	compound:prt	_	[106]:-8
+14	the	_	_	DT	_	15	det	_	[106]:-8
+15	sculpture	_	_	NN	_	12	obj	_	[106]:-8
+16	to	_	_	TO	_	17	mark	_	[106]:-8
+17	paint	_	_	VB	_	12	advcl	_	[106]:-8
+18	and	_	_	CC	_	19	cc	_	[108]:-8
+19	sets	_	_	VBZ	_	7	conj	_	[108]:-8
+20	up	_	_	RP	_	19	compound:prt	_	[108]:-8
+21	his	_	_	PRP$	_	22	nmod:poss	_	[108]:-8
+22	easel	_	_	NN	_	19	obj	_	[108]:-8
+23	opens	_	_	VBZ	_	7	conj	_	[110]:-8
+24	up	_	_	RP	_	23	compound:prt	_	[110]:-8
+25	his	_	_	PRP$	_	26	nmod:poss	_	[112]:-8
+26	chest	_	_	NN	_	23	obj	_	[112]:-8
+27	with	_	_	IN	_	29	case	_	[112]:-8
+28	his	_	_	PRP$	_	29	nmod:poss	_	[112]:-8
+29	paints	_	_	NNS	_	23	obl	_	[112]:-8
+30	and	_	_	CC	_	31	cc	_	[114]:-8
+31	starts	_	_	VBZ	_	7	conj	_	[114]:-8
+32	painting	_	_	VBG	_	31	xcomp	_	[114]:-8
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 9
+1	he	_	_	PRP	_	2	nsubj	_	[116]:-9
+2	starts	_	_	VBZ	_	0	ROOT	_	[116]:-9
+3	only	_	_	RB	_	4	advmod	_	[116]:-9
+4	painting	_	_	VBG	_	2	xcomp	_	[116]:-9
+5	with	_	_	IN	_	6	case	_	[116]:-9
+6	blue	_	_	JJ	_	4	obl	_	[118]:-9
+7	for	_	_	IN	_	10	case	_	[120]:-9
+8	the	_	_	DT	_	10	det	_	[120]:-9
+9	ice	_	_	NN	_	10	compound	_	[120]:-9
+10	sculpture	_	_	NN	_	4	obl	_	[120]:-9
+11	looks	_	_	VBZ	_	2	conj	_	[122]:-9
+12	at	_	_	IN	_	13	case	_	[122]:-9
+13	it	_	_	PRP	_	11	obl	_	[122]:-9
+14	starts	_	_	VBZ	_	2	conj	_	[124]:-9
+15	painting	_	_	VBG	_	14	xcomp	_	[124]:-9
+16	more	_	_	RBR	_	17	advmod	_	[124]:-9
+17	more	_	_	JJR	_	18	amod	_	[126]:-9
+18	details	_	_	NNS	_	15	obj	_	[126]:-9
+19	still	_	_	RB	_	15	advmod	_	[128]:-9
+20	with	_	_	IN	_	23	case	_	[128]:-9
+21	the	_	_	DT	_	23	det	_	[128]:-9
+22	blue	_	_	JJ	_	23	amod	_	[128]:-9
+23	paint	_	_	NN	_	15	obl	_	[128]:-9
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 10
+1	his	_	_	PRP$	_	3	nmod:poss	_	[130]:-10
+2	seal	_	_	NN	_	3	compound	_	[130]:-10
+3	friend	_	_	NN	_	4	nsubj	_	[130]:-10
+4	comes	_	_	VBZ	_	9	csubj	_	[132]:-10
+5	from	_	_	IN	_	8	case	_	[132]:-10
+6	behind	_	_	IN	_	8	case	_	[132]:-10
+7	the	_	_	DT	_	8	det	_	[132]:-10
+8	sculpture	_	_	NN	_	4	obl	_	[132]:-10
+9	starts	_	_	VBZ	_	0	ROOT	_	[134]:-10
+10	talking	_	_	VBG	_	9	xcomp	_	[134]:-10
+11	to	_	_	TO	_	12	case	_	[134]:-10
+12	him	_	_	PRP	_	10	obl	_	[134]:-10
+13	realizes	_	_	VBZ	_	9	parataxis	_	[136]:-10
+14	what	_	_	WP	_	17	obj	_	[138]:-10
+15	Pingu	_	_	NNP	_	17	nsubj	_	[138]:-10
+16	is	_	_	VBZ	_	17	aux	_	[138]:-10
+17	doing	_	_	VBG	_	13	ccomp	_	[138]:-10
+18	is	_	_	VBZ	_	19	cop	_	[140]:-10
+19	painting	_	_	VBG	_	17	xcomp	_	[142]:-10
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 11
+1	the	_	_	DT	_	2	det	_	[144]:-11
+2	seal	_	_	NN	_	3	nsubj	_	[144]:-11
+3	decides	_	_	VBZ	_	0	ROOT	_	[144]:-11
+4	that	_	_	IN	_	6	mark	_	[144]:-11
+5	they	_	_	PRP	_	6	nsubj	_	[146]:-11
+6	want	_	_	VBP	_	3	ccomp	_	[146]:-11
+7	to	_	_	TO	_	8	mark	_	[146]:-11
+8	have	_	_	VB	_	6	xcomp	_	[146]:-11
+9	their	_	_	PRP$	_	12	nmod:poss	_	[148]:-11
+10	self	_	_	NN	_	12	compound	_	[148]:-11
+11	-	_	_	:	_	10	punct	_	[148]:-11
+12	portrait	_	_	NN	_	8	obj	_	[148]:-11
+13	taken	_	_	VBN	_	8	xcomp	_	[148]:-11
+14	of	_	_	IN	_	15	case	_	[148]:-11
+15	them	_	_	PRP	_	13	obl	_	[148]:-11
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 12
+1	so	_	_	RB	_	3	advmod	_	[150]:-12
+2	Pingu	_	_	NNP	_	3	nsubj	_	[150]:-12
+3	starts	_	_	VBZ	_	0	ROOT	_	[150]:-12
+4	with	_	_	IN	_	6	case	_	[150]:-12
+5	orange	_	_	JJ	_	6	amod	_	[150]:-12
+6	paint	_	_	NN	_	3	obl	_	[150]:-12
+7	starts	_	_	VBZ	_	3	conj	_	[154]:-12
+8	doing	_	_	VBG	_	7	xcomp	_	[154]:-12
+9	a	_	_	DT	_	10	det	_	[154]:-12
+10	portrait	_	_	NN	_	8	obj	_	[154]:-12
+11	of	_	_	IN	_	12	case	_	[154]:-12
+12	them	_	_	PRP	_	10	nmod	_	[154]:-12
+13	um	_	_	UH	_	18	discourse	_	[156]:-12
+14	halfway	_	_	RB	_	17	advmod	_	[158]:-12
+15	into	_	_	IN	_	17	case	_	[158]:-12
+16	the	_	_	DT	_	17	det	_	[158]:-12
+17	portrait	_	_	NN	_	18	obl	_	[158]:-12
+18	realizes	_	_	VBZ	_	3	parataxis	_	[158]:-12
+19	that	_	_	IN	_	23	mark	_	[158]:-12
+20	Pingu	_	_	NNP	_	23	nsubj	_	[160]:-12
+21	does	_	_	VBZ	_	23	aux	_	[160]:-12
+22	n't	_	_	RB	_	23	advmod	_	[160]:-12
+23	like	_	_	VB	_	18	ccomp	_	[160]:-12
+24	it	_	_	PRP	_	25	nsubj	_	[160]:-12
+25	starts	_	_	VBZ	_	23	ccomp	_	[162]:-12
+26	yelling	_	_	VBG	_	25	xcomp	_	[162]:-12
+27	at	_	_	IN	_	29	case	_	[162]:-12
+28	the	_	_	DT	_	29	det	_	[162]:-12
+29	seal	_	_	NN	_	26	obl	_	[162]:-12
+30	to	_	_	TO	_	31	mark	_	[162]:-12
+31	do	_	_	VB	_	26	advcl	_	[162]:-12
+32	different	_	_	JJ	_	33	amod	_	[162]:-12
+33	poses	_	_	NNS	_	31	obj	_	[162]:-12
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 13
+1	Seal	_	_	NNP	_	2	nsubj	_	[164]:-13
+2	starts	_	_	VBZ	_	0	ROOT	_	[164]:-13
+3	doing	_	_	VBG	_	2	xcomp	_	[164]:-13
+4	obnoxious	_	_	JJ	_	5	amod	_	[164]:-13
+5	poses	_	_	NNS	_	3	obj	_	[164]:-13
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 14
+1	Pingu	_	_	NNP	_	2	nsubj	_	[166]:-14
+2	goes	_	_	VBZ	_	0	ROOT	_	[166]:-14
+3	in	_	_	RB	_	2	advmod	_	[166]:-14
+4	with	_	_	IN	_	6	case	_	[166]:-14
+5	the	_	_	DT	_	6	det	_	[166]:-14
+6	tries	_	_	VBZ	_	2	obl	_	[166]:-14
+7	again	_	_	RB	_	2	advmod	_	[166]:-14
+8	3	_	_	CD	_	0	ROOT	_	[167]:-14
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 15
+1	Pingu	_	_	NNP	_	2	nsubj	_	[168]:-15
+2	starts	_	_	VBZ	_	0	ROOT	_	[168]:-15
+3	yelling	_	_	VBG	_	2	xcomp	_	[168]:-15
+4	at	_	_	IN	_	6	case	_	[168]:-15
+5	the	_	_	DT	_	6	det	_	[168]:-15
+6	seal	_	_	NN	_	3	obl	_	[168]:-15
+7	seemingly	_	_	RB	_	9	advmod	_	[170]:-15
+8	to	_	_	TO	_	9	mark	_	[170]:-15
+9	stop	_	_	VB	_	3	xcomp	_	[170]:-15
+10	messing	_	_	VBG	_	9	xcomp	_	[170]:-15
+11	around	_	_	RB	_	10	advmod	_	[170]:-15
+12	and	_	_	CC	_	14	cc	_	[170]:-15
+13	just	_	_	RB	_	14	advmod	_	[170]:-15
+14	pose	_	_	VB	_	9	conj	_	[170]:-15
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 16
+1	Pingu	_	_	NNP	_	3	nsubj	_	[172]:-16
+2	then	_	_	RB	_	3	advmod	_	[172]:-16
+3	goes	_	_	VBZ	_	0	ROOT	_	[172]:-16
+4	in	_	_	RB	_	3	advmod	_	[172]:-16
+5	with	_	_	IN	_	7	case	_	[172]:-16
+6	green	_	_	JJ	_	7	amod	_	[172]:-16
+7	paint	_	_	NN	_	3	obl	_	[172]:-16
+8	starts	_	_	VBZ	_	3	conj	_	[174]:-16
+9	to	_	_	TO	_	10	mark	_	[174]:-16
+10	take	_	_	VB	_	8	xcomp	_	[174]:-16
+11	a	_	_	DT	_	12	det	_	[174]:-16
+12	photo	_	_	NN	_	10	obj	_	[174]:-16
+13	again	_	_	RB	_	10	advmod	_	[174]:-16
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 17
+1	and	_	_	CC	_	4	cc	_	[176]:-17
+2	the	_	_	DT	_	3	det	_	[178]:-17
+3	seal	_	_	NN	_	4	nsubj	_	[178]:-17
+4	splashes	_	_	VBZ	_	0	ROOT	_	[180]:-17
+5	red	_	_	JJ	_	6	amod	_	[180]:-17
+6	paint	_	_	NN	_	4	obj	_	[180]:-17
+7	onto	_	_	IN	_	9	case	_	[180]:-17
+8	the	_	_	DT	_	9	det	_	[180]:-17
+9	painting	_	_	NN	_	4	obl	_	[180]:-17
+10	and	_	_	CC	_	12	cc	_	[180]:-17
+11	onto	_	_	IN	_	12	case	_	[182]:-17
+12	Pingu	_	_	NNP	_	9	conj	_	[184]:-17
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 18
+1	Pingu	_	_	NNP	_	3	nsubj:pass	_	[186]:-18
+2	is	_	_	VBZ	_	3	aux:pass	_	[186]:-18
+3	upset	_	_	JJ	_	0	ROOT	_	[186]:-18
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 19
+1	the	_	_	DT	_	2	det	_	[188]:-19
+2	seal	_	_	NN	_	3	nsubj	_	[188]:-19
+3	starts	_	_	VBZ	_	0	ROOT	_	[190]:-19
+4	acting	_	_	VBG	_	3	xcomp	_	[190]:-19
+5	obnoxiously	_	_	RB	_	4	advmod	_	[190]:-19
+6	once	_	_	RB	_	7	advmod	_	[190]:-19
+7	again	_	_	RB	_	4	advmod	_	[190]:-19
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 20
+1	Pingu	_	_	NNP	_	2	nsubj	_	[192]:-20
+2	tries	_	_	VBZ	_	0	ROOT	_	[192]:-20
+3	to	_	_	TO	_	4	mark	_	[192]:-20
+4	grab	_	_	VB	_	2	xcomp	_	[192]:-20
+5	green	_	_	JJ	_	6	amod	_	[192]:-20
+6	paint	_	_	NN	_	4	obj	_	[192]:-20
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 21
+1	Seal	_	_	NNP	_	3	nsubj	_	[194]:-21
+2	is	_	_	VBZ	_	3	aux	_	[194]:-21
+3	observing	_	_	VBG	_	0	ROOT	_	[194]:-21
+4	the	_	_	DT	_	6	det	_	[194]:-21
+5	other	_	_	JJ	_	6	amod	_	[194]:-21
+6	paintings	_	_	NNS	_	3	obj	_	[194]:-21
+7	that	_	_	WDT	_	9	obj	_	[194]:-21
+8	Pingu	_	_	NNP	_	9	nsubj	_	[194]:-21
+9	did	_	_	VBD	_	6	acl:relcl	_	[194]:-21
+10	of	_	_	IN	_	11	case	_	[194]:-21
+11	him	_	_	PRP	_	9	obl	_	[194]:-21
+12	in	_	_	IN	_	13	case	_	[196]:-21
+13	disapproval	_	_	NN	_	9	obl	_	[196]:-21
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 22
+1	Seal	_	_	NNP	_	2	nsubj	_	[198]:-22
+2	starts	_	_	VBZ	_	0	ROOT	_	[200]:-22
+3	rolling	_	_	VBG	_	2	xcomp	_	[202]:-22
+4	around	_	_	RB	_	3	advmod	_	[202]:-22
+5	in	_	_	IN	_	7	case	_	[202]:-22
+6	a	_	_	DT	_	7	det	_	[202]:-22
+7	ball	_	_	NN	_	3	obl	_	[202]:-22
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 23
+1	Seal	_	_	NNP	_	3	nsubj	_	[204]:-23
+2	is	_	_	VBZ	_	3	cop	_	[204]:-23
+3	angry	_	_	JJ	_	0	ROOT	_	[204]:-23
+4	now	_	_	RB	_	3	advmod	_	[204]:-23
+5	and	_	_	CC	_	6	cc	_	[206]:-23
+6	splashes	_	_	VBZ	_	3	conj	_	[206]:-23
+7	yellow	_	_	JJ	_	8	amod	_	[206]:-23
+8	paint	_	_	NN	_	6	obj	_	[206]:-23
+9	all	_	_	RB	_	11	advmod	_	[206]:-23
+10	over	_	_	RB	_	11	case	_	[206]:-23
+11	Pingu	_	_	NNP	_	6	obl	_	[206]:-23
+12	as	_	_	IN	_	14	mark	_	[208]:-23
+13	Pingu	_	_	NNP	_	14	nsubj	_	[208]:-23
+14	splashs	_	_	VBZ	_	6	advcl	_	[210]:-23
+15	orange	_	_	JJ	_	16	amod	_	[210]:-23
+16	paint	_	_	NN	_	14	obj	_	[210]:-23
+17	onto	_	_	IN	_	19	case	_	[210]:-23
+18	the	_	_	DT	_	19	det	_	[210]:-23
+19	seal	_	_	NN	_	14	obl	_	[210]:-23
+20	starts	_	_	VBZ	_	6	advcl	_	[212]:-23
+21	laughing	_	_	VBG	_	20	xcomp	_	[212]:-23
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 24
+1	Pingu	_	_	NNP	_	3	nsubj	_	[214]:-24
+2	then	_	_	RB	_	3	advmod	_	[214]:-24
+3	closes	_	_	VBZ	_	0	ROOT	_	[214]:-24
+4	up	_	_	RP	_	3	compound:prt	_	[214]:-24
+5	his	_	_	PRP$	_	6	nmod:poss	_	[216]:-24
+6	chest	_	_	NN	_	3	obj	_	[216]:-24
+7	full	_	_	JJ	_	6	amod	_	[216]:-24
+8	of	_	_	IN	_	9	case	_	[216]:-24
+9	paint	_	_	NN	_	7	nmod	_	[216]:-24
+
+# participantId = PIL013-A_20F
+# textType = Artist
+# cUnit = 25
+1	Seal	_	_	NNP	_	2	nsubj	_	[218]:-25
+2	starts	_	_	VBZ	_	0	ROOT	_	[218]:-25
+3	balancing	_	_	VBG	_	2	xcomp	_	[218]:-25
+4	the	_	_	DT	_	5	det	_	[218]:-25
+5	easel	_	_	NN	_	3	obj	_	[218]:-25
+6	on	_	_	IN	_	8	case	_	[218]:-25
+7	his	_	_	PRP$	_	8	nmod:poss	_	[218]:-25
+8	nose	_	_	NN	_	3	obl	_	[218]:-25

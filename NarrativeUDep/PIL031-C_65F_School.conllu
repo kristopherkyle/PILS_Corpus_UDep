@@ -1,0 +1,618 @@
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 1
+1	so	_	_	RB	_	4	advmod	_	_
+2	like	_	_	UH	_	4	discourse	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	did	_	_	VBD	_	0	ROOT	_	_
+5	it	_	_	PRP	_	4	obj	_	_
+6	like	_	_	IN	_	7	case	_	_
+7	that	_	_	DT	_	4	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 2
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	stomped	_	_	VBD	_	0	ROOT	_	_
+3	his	_	_	PRP$	_	4	nmod:poss	_	_
+4	feet	_	_	NNS	_	5	nsubj	_	_
+5	shaked	_	_	VBD	_	2	ccomp	_	_
+6	his	_	_	PRP$	_	7	nmod:poss	_	_
+7	body	_	_	NN	_	5	obj	_	_
+8	shaked	_	_	VBD	_	5	conj	_	_
+9	his	_	_	PRP$	_	10	nmod:poss	_	_
+10	head	_	_	NN	_	8	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 3
+1	the	_	_	DT	_	2	det	_	_
+2	mom	_	_	NN	_	4	nsubj	_	_
+3	was	_	_	VBD	_	4	aux	_	_
+4	making	_	_	VBG	_	0	ROOT	_	_
+5	um	_	_	UH	_	7	discourse	_	_
+6	a	_	_	DT	_	7	det	_	_
+7	sheet	_	_	NN	_	4	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 4
+1	the	_	_	DT	_	2	det	_	_
+2	baby	_	_	NN	_	3	nsubj	_	_
+3	walked	_	_	VBD	_	0	ROOT	_	_
+4	over	_	_	RB	_	3	advmod	_	_
+5	had	_	_	VBD	_	3	advcl	_	_
+6	a	_	_	DT	_	7	det	_	_
+7	bag	_	_	NN	_	5	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 5
+1	and	_	_	CC	_	3	cc	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	shaked	_	_	VBD	_	0	ROOT	_	_
+4	his	_	_	PRP$	_	5	nmod:poss	_	_
+5	head	_	_	NN	_	3	obj	_	_
+6	again	_	_	RB	_	3	advmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 6
+1	the	_	_	DT	_	3	det	_	_
+2	big	_	_	JJ	_	3	amod	_	_
+3	kid	_	_	NN	_	5	nsubj	_	_
+4	was	_	_	VBD	_	5	aux	_	_
+5	reading	_	_	VBG	_	0	ROOT	_	_
+6	a	_	_	DT	_	7	det	_	_
+7	book	_	_	NN	_	5	obj	_	_
+8	in	_	_	IN	_	11	case	_	_
+9	his	_	_	PRP$	_	11	nmod:poss	_	_
+10	little	_	_	JJ	_	11	amod	_	_
+11	chair	_	_	NN	_	5	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 7
+1	so	_	_	RB	_	4	advmod	_	_
+2	the	_	_	DT	_	3	det	_	_
+3	girls	_	_	NNS	_	4	nsubj	_	_
+4	walked	_	_	VBD	_	0	ROOT	_	_
+5	over	_	_	RB	_	4	advmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 8
+1	two	_	_	CD	_	2	nummod	_	_
+2	man	_	_	NN	_	3	compound	_	_
+3	sled	_	_	VBD	_	0	ROOT	_	_
+4	down	_	_	RB	_	3	advmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 9
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	looked	_	_	VBD	_	0	ROOT	_	_
+3	over	_	_	RB	_	2	advmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 10
+1	one	_	_	CD	_	2	nummod	_	_
+2	guy	_	_	NN	_	3	nsubj	_	_
+3	said	_	_	VBD	_	0	ROOT	_	_
+4	hi	_	_	UH	_	3	ccomp	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 11
+1	and	_	_	CC	_	5	cc	_	_
+2	then	_	_	RB	_	5	advmod	_	_
+3	the	_	_	DT	_	4	det	_	_
+4	guy	_	_	NN	_	5	nsubj	_	_
+5	said	_	_	VBD	_	0	ROOT	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 12
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	shaked	_	_	VBD	_	0	ROOT	_	_
+3	his	_	_	PRP$	_	4	nmod:poss	_	_
+4	hand	_	_	NN	_	2	obj	_	_
+5	no	_	_	UH	_	2	xcomp	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 13
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	said	_	_	VBD	_	0	ROOT	_	_
+5	something	_	_	NN	_	4	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 14
+1	so	_	_	RB	_	3	advmod	_	_
+2	everyone	_	_	NN	_	3	nsubj	_	_
+3	was	_	_	VBD	_	0	ROOT	_	_
+4	I	_	_	PRP	_	5	nsubj	_	_
+5	mean	_	_	VBP	_	3	ccomp	_	_
+6	making	_	_	VBG	_	5	xcomp	_	_
+7	a	_	_	DT	_	8	det	_	_
+8	hat	_	_	NN	_	9	compound	_	_
+9	something	_	_	NN	_	6	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 15
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	shaked	_	_	VBD	_	0	ROOT	_	_
+3	his	_	_	PRP$	_	4	nmod:poss	_	_
+4	hands	_	_	NNS	_	2	obj	_	_
+5	together	_	_	RB	_	2	xcomp	_	_
+6	um	_	_	UH	_	2	discourse	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 16
+1	and	_	_	CC	_	5	cc	_	_
+2	then	_	_	RB	_	5	advmod	_	_
+3	they	_	_	PRP	_	5	nsubj	_	_
+4	both	_	_	DT	_	3	det	_	_
+5	shaked	_	_	VBD	_	0	ROOT	_	_
+6	hands	_	_	NNS	_	5	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 17
+1	and	_	_	CC	_	3	cc	_	_
+2	then	_	_	RB	_	3	advmod	_	_
+3	yawns	_	_	VBZ	_	0	ROOT	_	_
+4	they	_	_	PRP	_	6	nsubj	_	_
+5	all	_	_	DT	_	4	det	_	_
+6	maked	_	_	VBD	_	3	parataxis	_	_
+7	hats	_	_	NNS	_	6	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 18
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	they	_	_	PRP	_	4	nsubj	_	_
+4	why	_	_	WRB	_	0	ROOT	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 19
+1	so	_	_	RB	_	3	advmod	_	_
+2	they	_	_	PRP	_	3	nsubj	_	_
+3	maked	_	_	VBD	_	0	ROOT	_	_
+4	hats	_	_	NNS	_	3	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 20
+1	then	_	_	RB	_	5	advmod	_	_
+2	she	_	_	PRP	_	5	nsubj	_	_
+3	did	_	_	VBD	_	5	aux	_	_
+4	n’t	_	_	RB	_	5	advmod	_	_
+5	know	_	_	VB	_	0	ROOT	_	_
+6	how	_	_	WRB	_	8	advmod	_	_
+7	to	_	_	TO	_	8	mark	_	_
+8	make	_	_	VB	_	5	ccomp	_	_
+9	a	_	_	DT	_	10	det	_	_
+10	hat	_	_	NN	_	8	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 21
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	said	_	_	VBD	_	0	ROOT	_	_
+3	no	_	_	UH	_	2	ccomp	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 22
+1	but	_	_	CC	_	3	cc	_	_
+2	they	_	_	PRP	_	3	nsubj	_	_
+3	wanted	_	_	VBD	_	0	ROOT	_	_
+4	another	_	_	DT	_	5	det	_	_
+5	piece	_	_	NN	_	3	obj	_	_
+6	of	_	_	IN	_	7	case	_	_
+7	paper	_	_	NN	_	5	nmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 23
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	got	_	_	VBD	_	0	ROOT	_	_
+3	two	_	_	CD	_	4	nummod	_	_
+4	piece	_	_	NN	_	2	obj	_	_
+5	of	_	_	IN	_	6	case	_	_
+6	papers	_	_	NNS	_	4	nmod	_	_
+7	one	_	_	CD	_	10	compound	_	_
+8	by	_	_	IN	_	9	case	_	_
+9	one	_	_	CD	_	7	nmod	_	_
+10	yellow	_	_	NN	_	4	nmod	_	_
+11	with	_	_	IN	_	12	case	_	_
+12	red	_	_	NN	_	4	nmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 24
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	made	_	_	VBD	_	0	ROOT	_	_
+5	hat	_	_	NN	_	4	obj	_	_
+6	for	_	_	IN	_	7	case	_	_
+7	him	_	_	PRP	_	4	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 25
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	made	_	_	VBD	_	0	ROOT	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	hat	_	_	NN	_	4	obj	_	_
+7	for	_	_	IN	_	8	case	_	_
+8	hisself	_	_	PRP	_	6	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 26
+1	so	_	_	RB	_	5	advmod	_	_
+2	the	_	_	DT	_	4	det	_	_
+3	other	_	_	JJ	_	4	amod	_	_
+4	ones	_	_	NNS	_	5	nsubj	_	_
+5	made	_	_	VBD	_	0	ROOT	_	_
+6	the	_	_	DT	_	7	det	_	_
+7	hat	_	_	NN	_	5	obj	_	_
+8	for	_	_	IN	_	11	case	_	_
+9	their	_	_	PRP$	_	11	nmod:poss	_	_
+10	own	_	_	JJ	_	11	amod	_	_
+11	selves	_	_	NNS	_	5	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 27
+1	the	_	_	DT	_	2	det	_	_
+2	girl	_	_	NN	_	3	nsubj	_	_
+3	put	_	_	VBD	_	0	ROOT	_	_
+4	music	_	_	NN	_	3	obj	_	_
+5	on	_	_	RP	_	3	compound:prt	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 28
+1	they	_	_	PRP	_	3	nsubj	_	_
+2	all	_	_	DT	_	1	det	_	_
+3	dance	_	_	VBP	_	0	ROOT	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 29
+1	they	_	_	PRP	_	3	nsubj	_	_
+2	all	_	_	DT	_	1	det	_	_
+3	danced	_	_	VBD	_	0	ROOT	_	_
+4	in	_	_	IN	_	5	case	_	_
+5	line	_	_	NN	_	3	obl	_	_
+6	clapped	_	_	VBD	_	3	obl	_	_
+7	clapped	_	_	VBD	_	6	goeswith	_	_
+8	and	_	_	CC	_	10	cc	_	_
+9	clap	_	_	VB	_	10	compound	_	_
+10	clap	_	_	VB	_	6	conj	_	_
+11	clapped	_	_	VBD	_	10	flat	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 30
+1	and	_	_	CC	_	5	cc	_	_
+2	then	_	_	RB	_	5	advmod	_	_
+3	they	_	_	PRP	_	5	nsubj	_	_
+4	all	_	_	DT	_	3	det	_	_
+5	turned	_	_	VBD	_	0	ROOT	_	_
+6	into	_	_	IN	_	9	case	_	_
+7	a	_	_	DT	_	9	det	_	_
+8	little	_	_	JJ	_	9	amod	_	_
+9	kind	_	_	NN	_	5	obl	_	_
+10	of	_	_	IN	_	11	case	_	_
+11	circle	_	_	NN	_	9	nmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 31
+1	they	_	_	PRP	_	3	nsubj	_	_
+2	all	_	_	DT	_	1	det	_	_
+3	went	_	_	VBD	_	0	ROOT	_	_
+4	down	_	_	IN	_	6	case	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	slide	_	_	NN	_	3	obl	_	_
+7	one	_	_	CD	_	8	nsubj	_	_
+8	pushed	_	_	VBD	_	3	parataxis	_	_
+9	him	_	_	PRP	_	8	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 32
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	fell	_	_	VBD	_	0	ROOT	_	_
+3	on	_	_	IN	_	5	case	_	_
+4	the	_	_	DT	_	5	det	_	_
+5	ground	_	_	NN	_	2	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 33
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	laughed	_	_	VBD	_	0	ROOT	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 34
+1	both	_	_	DT	_	5	nsubj	_	_
+2	of	_	_	IN	_	3	case	_	_
+3	those	_	_	DT	_	1	nmod	_	_
+4	were	_	_	VBD	_	5	aux	_	_
+5	standing	_	_	VBG	_	0	ROOT	_	_
+6	there	_	_	RB	_	5	advmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 35
+1	they	_	_	PRP	_	3	nsubj	_	_
+2	both	_	_	DT	_	1	det	_	_
+3	lied	_	_	VBD	_	0	ROOT	_	_
+4	down	_	_	RP	_	3	advmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 36
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	hit	_	_	VBD	_	0	ROOT	_	_
+3	the	_	_	DT	_	4	det	_	_
+4	guy	_	_	NN	_	2	obj	_	_
+5	again	_	_	RB	_	2	advmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 37
+1	so	_	_	RB	_	4	advmod	_	_
+2	she	_	_	PRP	_	4	nsubj	_	_
+3	was	_	_	VBD	_	4	aux	_	_
+4	reading	_	_	VBG	_	0	ROOT	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	book	_	_	NN	_	4	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 38
+1	then	_	_	RB	_	3	advmod	_	_
+2	she	_	_	PRP	_	3	nsubj	_	_
+3	was	_	_	VBD	_	0	ROOT	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 39
+1	then	_	_	RB	_	5	advmod	_	_
+2	they	_	_	PRP	_	5	nsubj	_	_
+3	were	_	_	VBD	_	5	aux	_	_
+4	all	_	_	DT	_	5	advmod	_	_
+5	sitting	_	_	VBG	_	0	ROOT	_	_
+6	on	_	_	IN	_	7	case	_	_
+7	something	_	_	NN	_	5	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 40
+1	um	_	_	UH	_	3	discourse	_	_
+2	they	_	_	PRP	_	3	nsubj	_	_
+3	said	_	_	VBD	_	0	ROOT	_	_
+4	bye	_	_	UH	_	3	obj	_	_
+5	with	_	_	IN	_	8	case	_	_
+6	all	_	_	PDT	_	8	det:predet	_	_
+7	their	_	_	PRP$	_	8	nmod:poss	_	_
+8	stuff	_	_	NN	_	3	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 41
+1	she	_	_	PRP	_	2	nsubj	_	_
+2	said	_	_	VBD	_	0	ROOT	_	_
+3	mhm	_	_	UH	_	2	ccomp	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 42
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	was	_	_	VBD	_	3	cop	_	_
+3	happy	_	_	JJ	_	0	ROOT	_	_
+4	she	_	_	PRP	_	5	nsubj	_	_
+5	said	_	_	VBD	_	3	advcl	_	_
+6	something	_	_	NN	_	5	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 43
+1	no	_	_	UH	_	0	ROOT	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 44
+1	I	_	_	PRP	_	4	nsubj	_	_
+2	do	_	_	VBP	_	4	aux	_	_
+3	n’t	_	_	RB	_	4	advmod	_	_
+4	want	_	_	VB	_	0	ROOT	_	_
+5	to	_	_	TO	_	4	xcomp	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 45
+1	and	_	_	CC	_	2	cc	_	_
+2	then	_	_	RB	_	0	ROOT	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 46
+1	do	_	_	VBP	_	3	aux	_	_
+2	I	_	_	PRP	_	3	nsubj	_	_
+3	have	_	_	VB	_	0	ROOT	_	_
+4	to	_	_	TO	_	5	mark	_	_
+5	do	_	_	VB	_	3	xcomp	_	_
+6	another	_	_	DT	_	7	det	_	_
+7	one	_	_	NN	_	5	obj	_	_
+8	of	_	_	IN	_	9	case	_	_
+9	these	_	_	DT	_	7	nmod	_	_
+10	?	_	_	.	_	3	punct	_	_
+11	okay	_	_	UH	_	0	ROOT	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 47
+1	um	_	_	UH	_	3	mark	_	_
+2	he	_	_	PRP	_	3	nsubj	_	_
+3	tapped	_	_	VBD	_	0	ROOT	_	_
+4	his	_	_	PRP$	_	5	nmod:poss	_	_
+5	head	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 48
+1	they	_	_	PRP	_	3	nsubj	_	_
+2	both	_	_	DT	_	1	det	_	_
+3	tapped	_	_	VBD	_	0	ROOT	_	_
+4	head	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 49
+1	the	_	_	DT	_	2	det	_	_
+2	guy	_	_	NN	_	3	nsubj	_	_
+3	made	_	_	VBD	_	0	ROOT	_	_
+4	a	_	_	DT	_	5	det	_	_
+5	hat	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 50
+1	then	_	_	RB	_	5	advmod	_	_
+2	um	_	_	UH	_	5	discourse	_	_
+3	they	_	_	PRP	_	5	nsubj	_	_
+4	both	_	_	DT	_	3	det	_	_
+5	make	_	_	VBP	_	0	ROOT	_	_
+6	snow	_	_	NN	_	7	compound	_	_
+7	ball	_	_	NN	_	5	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 51
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	throw	_	_	VBP	_	0	ROOT	_	_
+3	it	_	_	PRP	_	2	obj	_	_
+4	in	_	_	IN	_	6	case	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	water	_	_	NN	_	2	obl	_	_
+7	and	_	_	CC	_	9	cc	_	_
+8	it	_	_	PRP	_	9	nsubj	_	_
+9	pushed	_	_	VBD	_	2	conj	_	_
+10	the	_	_	DT	_	11	det	_	_
+11	boat	_	_	NN	_	9	obj	_	_
+12	away	_	_	RB	_	9	advmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 52
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	they	_	_	PRP	_	4	nsubj	_	_
+4	tried	_	_	VBD	_	0	ROOT	_	_
+5	to	_	_	TO	_	7	mark	_	_
+6	first	_	_	RB	_	7	advmod	_	_
+7	throw	_	_	VB	_	4	xcomp	_	_
+8	snowballs	_	_	NNS	_	7	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 53
+1	then	_	_	RB	_	5	advmod	_	_
+2	a	_	_	DT	_	3	det	_	_
+3	walrus	_	_	NN	_	5	nsubj	_	_
+4	was	_	_	VBD	_	5	aux	_	_
+5	holding	_	_	VBG	_	0	ROOT	_	_
+6	them	_	_	PRP	_	5	obj	_	_
+7	in	_	_	IN	_	9	case	_	_
+8	the	_	_	DT	_	9	det	_	_
+9	water	_	_	NN	_	5	obl	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 54
+1	the	_	_	DT	_	2	det	_	_
+2	two	_	_	CD	_	3	nsubj	_	_
+3	clapped	_	_	VBD	_	0	ROOT	_	_
+4	their	_	_	PRP$	_	5	nmod:poss	_	_
+5	hands	_	_	NNS	_	3	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 55
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	made	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	4	det	_	_
+4	trick	_	_	NN	_	2	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 56
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	waved	_	_	VBD	_	0	ROOT	_	_
+3	his	_	_	PRP$	_	4	nmod:poss	_	_
+4	hands	_	_	NNS	_	2	obj	_	_
+5	sat	_	_	VBD	_	2	xcomp	_	_
+6	on	_	_	IN	_	8	case	_	_
+7	a	_	_	DT	_	8	det	_	_
+8	rock	_	_	NN	_	5	obl	_	_
+9	said	_	_	VBD	_	5	conj	_	_
+10	something	_	_	NN	_	9	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 57
+1	and	_	_	CC	_	4	cc	_	_
+2	then	_	_	RB	_	4	advmod	_	_
+3	he	_	_	PRP	_	4	nsubj	_	_
+4	got	_	_	VBD	_	0	ROOT	_	_
+5	his	_	_	PRP$	_	6	nmod:poss	_	_
+6	hands	_	_	NNS	_	4	obj	_	_
+7	like	_	_	IN	_	8	case	_	_
+8	that	_	_	DT	_	9	nsubj	_	_
+9	did	_	_	VBD	_	4	parataxis	_	_
+10	another	_	_	DT	_	11	det	_	_
+11	trick	_	_	NN	_	9	obj	_	_
+12	and	_	_	CC	_	13	cc	_	_
+13	did	_	_	VBD	_	9	conj	_	_
+14	another	_	_	DT	_	15	det	_	_
+15	trick	_	_	NN	_	13	obj	_	_
+16	three	_	_	CD	_	17	nummod	_	_
+17	tricks	_	_	NNS	_	13	obl:npmod	_	_
+18	in	_	_	IN	_	20	case	_	_
+19	a	_	_	DT	_	20	det	_	_
+20	day	_	_	NN	_	17	nmod	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 58
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	shake	_	_	VBP	_	0	ROOT	_	_
+3	their	_	_	PRP$	_	4	nmod:poss	_	_
+4	heads	_	_	NNS	_	2	obj	_	_
+
+# participantId = PIL031-C_65F
+# textType = School
+# cUnit = 59
+1	then	_	_	RB	_	4	advmod	_	_
+2	they	_	_	PRP	_	4	nsubj	_	_
+3	all	_	_	DT	_	2	det	_	_
+4	laughed	_	_	VBD	_	0	ROOT	_	_

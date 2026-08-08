@@ -1,0 +1,425 @@
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 1
+1	Bobby	_	_	NNP	_	3	nsubj	_	_
+2	is	_	_	VBZ	_	3	aux	_	_
+3	walking	_	_	VBG	_	0	ROOT	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 2
+1	Bobby	_	_	NNP	_	2	nsubj	_	_
+2	went	_	_	VBD	_	0	ROOT	_	_
+3	in	_	_	IN	_	5	case	_	_
+4	the	_	_	DT	_	5	det	_	_
+5	house	_	_	NN	_	2	obl	_	_
+6	walking	_	_	VBG	_	2	advcl	_	_
+7	walking	_	_	VBG	_	2	advcl	_	_
+8	walking	_	_	VBG	_	7	xcomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 3
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	found	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	4	det	_	_
+4	way	_	_	NN	_	2	obj	_	_
+5	he	_	_	PRP	_	6	nsubj	_	_
+6	found	_	_	VBD	_	4	acl:relcl	_	_
+7	a	_	_	DT	_	8	det	_	_
+8	box	_	_	NN	_	6	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 4
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	opened	_	_	VBD	_	0	ROOT	_	_
+3	it	_	_	PRP	_	2	obj	_	_
+4	up	_	_	RP	_	2	compound:prt	_	_
+5	throw	_	_	VB	_	2	parataxis	_	_
+6	things	_	_	NNS	_	5	obj	_	_
+7	out	_	_	RP	_	5	compound:prt	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 5
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	found	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	4	det	_	_
+4	case	_	_	NN	_	2	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 6
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	paint	_	_	VB	_	0	ROOT	_	_
+3	fancy	_	_	JJ	_	4	amod	_	_
+4	paint	_	_	NN	_	2	obj	_	_
+5	with	_	_	IN	_	2	obl	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 7
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	got	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	5	det	_	_
+4	a	_	_	DT	_	5	det	_	_
+5	chain	_	_	NN	_	2	obj	_	_
+6	walking	_	_	VBG	_	5	acl	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 8
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	found	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	4	det	_	_
+4	hat	_	_	NN	_	2	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 9
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	opened	_	_	VBD	_	0	ROOT	_	_
+3	the	_	_	DT	_	4	det	_	_
+4	door	_	_	NN	_	2	obj	_	_
+5	walking	_	_	VBG	_	2	advcl	_	_
+6	out	_	_	RP	_	5	compound:prt	_	_
+7	walking	_	_	VBG	_	5	advcl	_	_
+8	out	_	_	RP	_	7	compound:prt	_	_
+9	walking	_	_	VBG	_	5	conj	_	_
+10	out	_	_	RP	_	9	compound:prt	_	_
+11	walking	_	_	VBG	_	9	xcomp	_	_
+12	walking	_	_	VBG	_	5	advcl	_	_
+13	walking	_	_	VBG	_	5	advcl	_	_
+14	walking	_	_	VBG	_	13	xcomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 10
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	is	_	_	VBZ	_	3	aux	_	_
+3	walking	_	_	VBG	_	0	ROOT	_	_
+4	walking	_	_	VBG	_	3	xcomp	_	_
+5	walking	_	_	VBG	_	4	xcomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 11
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	found	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	5	det	_	_
+4	tall	_	_	JJ	_	5	amod	_	_
+5	ice	_	_	NN	_	2	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 12
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	hold	_	_	VB	_	0	ROOT	_	_
+3	on	_	_	RP	_	2	compound:prt	_	_
+4	to	_	_	IN	_	6	case	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	chain	_	_	NN	_	2	obl	_	_
+7	walking	_	_	VBG	_	6	acl	_	_
+8	walking	_	_	VBG	_	7	xcomp	_	_
+9	walking	_	_	VBG	_	7	conj	_	_
+10	walking	_	_	VBG	_	7	conj	_	_
+11	walking	_	_	VBG	_	7	conj	_	_
+12	walking	_	_	VBG	_	7	conj	_	_
+13	got	_	_	VBD	_	2	parataxis	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 13
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	hopped	_	_	VBD	_	0	ROOT	_	_
+3	on	_	_	RB	_	2	advmod	_	_
+4	and	_	_	CC	_	5	cc	_	_
+5	pushing	_	_	VBG	_	2	conj	_	_
+6	it	_	_	PRP	_	5	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 14
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	found	_	_	VBD	_	0	ROOT	_	_
+3	one	_	_	CD	_	2	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 15
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	put	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	5	det	_	_
+4	him	_	_	PRP	_	5	compound	_	_
+5	hat	_	_	NN	_	2	obj	_	_
+6	back	_	_	RB	_	2	advmod	_	_
+7	on	_	_	RP	_	2	advmod	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 16
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	found	_	_	VBD	_	0	ROOT	_	_
+3	the	_	_	DT	_	4	det	_	_
+4	one	_	_	CD	_	2	obj	_	_
+5	he	_	_	PRP	_	6	nsubj	_	_
+6	wan	_	_	VBP	_	4	acl:relcl	_	_
+7	na	_	_	TO	_	8	mark	_	_
+8	paint	_	_	VB	_	6	xcomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 17
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	got	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	5	det	_	_
+4	paint	_	_	NN	_	5	compound	_	_
+5	brush	_	_	NN	_	2	obj	_	_
+6	out	_	_	RP	_	2	compound:prt	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 18
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	painting	_	_	VBG	_	0	ROOT	_	_
+3	it	_	_	PRP	_	2	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 19
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	said	_	_	VBD	_	0	ROOT	_	_
+3	yes	_	_	UH	_	2	ccomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 20
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	started	_	_	VBD	_	0	ROOT	_	_
+3	paint	_	_	NN	_	2	xcomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 21
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	making	_	_	VBG	_	0	ROOT	_	_
+4	more	_	_	JJR	_	5	amod	_	_
+5	things	_	_	NNS	_	3	obj	_	_
+6	on	_	_	IN	_	7	case	_	_
+7	it	_	_	PRP	_	3	obl	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 22
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	making	_	_	VBG	_	0	ROOT	_	_
+4	lines	_	_	NNS	_	3	obj	_	_
+5	on	_	_	IN	_	6	case	_	_
+6	it	_	_	PRP	_	3	obl	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 23
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	making	_	_	VBG	_	0	ROOT	_	_
+4	the	_	_	DT	_	5	det	_	_
+5	outside	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 24
+1	and	_	_	CC	_	4	cc	_	_
+2	a	_	_	DT	_	3	det	_	_
+3	seal	_	_	NN	_	4	nsubj	_	_
+4	came	_	_	VBD	_	0	ROOT	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 25
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	painting	_	_	VBG	_	0	ROOT	_	_
+4	a	_	_	DT	_	5	det	_	_
+5	walrus	_	_	NN	_	3	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 26
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	is	_	_	VBZ	_	3	aux	_	_
+3	talking	_	_	VBG	_	0	ROOT	_	_
+4	to	_	_	TO	_	6	case	_	_
+5	a	_	_	DT	_	6	det	_	_
+6	walrus	_	_	NN	_	3	obl	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 27
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	took	_	_	VBD	_	0	ROOT	_	_
+3	a	_	_	DT	_	5	det	_	_
+4	painting	_	_	NN	_	5	compound	_	_
+5	painting	_	_	NN	_	2	obj	_	_
+6	off	_	_	RP	_	2	compound:prt	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 28
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	got	_	_	VBD	_	0	ROOT	_	_
+3	some	_	_	DT	_	4	det	_	_
+4	yellow	_	_	NN	_	2	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 29
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	paint	_	_	VB	_	0	ROOT	_	_
+3	walrus	_	_	NN	_	2	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 30
+1	he	_	_	PRP	_	3	det	_	_
+2	painting	_	_	VBG	_	3	compound	_	_
+3	paint	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 31
+1	a	_	_	DT	_	2	det	_	_
+2	walrus	_	_	NN	_	3	nsubj	_	_
+3	moving	_	_	VBG	_	0	ROOT	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 32
+1	he	_	_	PRP	_	4	nsubj	_	_
+2	into	_	_	IN	_	4	case	_	_
+3	a	_	_	DT	_	4	det	_	_
+4	walrus	_	_	NN	_	0	ROOT	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 33
+1	a	_	_	DT	_	2	det	_	_
+2	walrus	_	_	NN	_	3	nsubj	_	_
+3	pushed	_	_	VBD	_	0	ROOT	_	_
+4	him	_	_	PRP	_	3	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 34
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	talking	_	_	VBG	_	0	ROOT	_	_
+4	to	_	_	TO	_	6	case	_	_
+5	the	_	_	DT	_	6	det	_	_
+6	walrus	_	_	NN	_	3	obl	_	_
+7	talking	_	_	VBG	_	3	xcomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 35
+1	the	_	_	DT	_	2	det	_	_
+2	walrus	_	_	NN	_	4	nsubj	_	_
+3	is	_	_	VBZ	_	4	aux	_	_
+4	clapping	_	_	VBG	_	0	ROOT	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 36
+1	a	_	_	DT	_	2	det	_	_
+2	walrus	_	_	NN	_	4	nsubj	_	_
+3	is	_	_	VBZ	_	4	aux	_	_
+4	rolling	_	_	VBG	_	0	ROOT	_	_
+5	saying	_	_	VBG	_	4	advcl	_	_
+6	no	_	_	UH	_	5	obj	_	_
+7	to	_	_	TO	_	8	case	_	_
+8	him	_	_	PRP	_	6	obl	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 37
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	saying	_	_	VBG	_	0	ROOT	_	_
+4	said	_	_	VBD	_	3	ccomp	_	_
+5	yes	_	_	UH	_	4	ccomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 38
+1	he	_	_	PRP	_	2	nsubj	_	_
+2	puts	_	_	VBZ	_	0	ROOT	_	_
+3	yellow	_	_	NN	_	2	obj	_	_
+4	on	_	_	IN	_	5	case	_	_
+5	it	_	_	PRP	_	2	obl	_	_
+6	and	_	_	CC	_	9	cc	_	_
+7	an	_	_	DT	_	8	det	_	_
+8	orange	_	_	NN	_	9	nsubj	_	_
+9	got	_	_	VBD	_	2	conj	_	_
+10	on	_	_	IN	_	11	case	_	_
+11	it	_	_	PRP	_	9	obl	_	_
+12	and	_	_	CC	_	15	cc	_	_
+13	orange	_	_	JJ	_	15	amod	_	_
+14	paint	_	_	NN	_	15	compound	_	_
+15	dot	_	_	NN	_	18	nsubj	_	_
+16	on	_	_	IN	_	18	case	_	_
+17	him	_	_	PRP	_	18	nmod:poss	_	_
+18	head	_	_	NN	_	9	conj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 39
+1	penguin	_	_	NN	_	2	nsubj	_	_
+2	throws	_	_	VBZ	_	0	ROOT	_	_
+3	it	_	_	PRP	_	2	obj	_	_
+4	up	_	_	RB	_	2	advmod	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 40
+1	a	_	_	DT	_	2	det	_	_
+2	walrus	_	_	NN	_	4	nsubj:pass	_	_
+3	is	_	_	VBZ	_	4	aux:pass	_	_
+4	told	_	_	VBN	_	0	ROOT	_	_
+5	stop	_	_	VB	_	4	xcomp	_	_
+6	jumping	_	_	VBG	_	5	xcomp	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 41
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	is	_	_	VBZ	_	3	aux	_	_
+3	clapping	_	_	VBG	_	0	ROOT	_	_
+4	him	_	_	PRP	_	5	nmod:poss	_	_
+5	hands	_	_	NNS	_	3	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 42
+1	he	_	_	PRP	_	3	nsubj	_	_
+2	’s	_	_	VBZ	_	3	aux	_	_
+3	walking	_	_	VBG	_	0	ROOT	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 43
+1	a	_	_	DT	_	2	det	_	_
+2	walrus	_	_	NN	_	4	nsubj	_	_
+3	is	_	_	VBZ	_	4	aux	_	_
+4	following	_	_	VBG	_	0	ROOT	_	_
+5	him	_	_	PRP	_	4	obj	_	_
+
+# participantId = PIL025-C_64M
+# textType = Artist
+# cUnit = 44
+1	they	_	_	PRP	_	2	nsubj	_	_
+2	paint	_	_	VBP	_	0	ROOT	_	_
+3	on	_	_	IN	_	4	case	_	_
+4	a	_	_	DT	_	2	obl	_	_

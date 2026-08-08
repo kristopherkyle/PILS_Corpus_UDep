@@ -1,0 +1,449 @@
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 1
+0	it	_	_	PRP	_	_	_	_	[2]:-1
+1	is	_	_	VBZ	_	_	_	_	[2]:-1
+2	just	_	_	RB	_	_	_	_	[2]:-1
+3	walking	_	_	VBG	_	_	_	_	[2]:-1
+4	right	_	_	RB	_	_	_	_	[2]:-1
+5	now	_	_	RB	_	_	_	_	[2]:-1
+6	going	_	_	VBG	_	_	_	_	[6]:-1
+7	to	_	_	IN	_	_	_	_	[6]:-1
+8	the	_	_	DT	_	_	_	_	[6]:-1
+9	left	_	_	<<<<<	_	_	_	_	[6]:-1
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 2
+0	is	_	_	VBZ	_	_	_	_	[8]:-2
+1	that	_	_	<<<<<	_	_	_	_	[8]:-2
+2	someone	_	_	NN	_	_	_	_	[8]:-2
+3	's	_	_	<<<<<	_	_	_	_	[8]:-2
+4	home	_	_	NN	_	_	_	_	[8]:-2
+5	?	_	_	.	_	_	_	_	[8]:-2
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 3
+0	he	_	_	PRP	_	_	_	_	[10]:-3
+1	went	_	_	VBD	_	_	_	_	[10]:-3
+2	into	_	_	IN	_	_	_	_	[10]:-3
+3	someone	_	_	NN	_	_	_	_	[10]:-3
+4	's	_	_	POS	_	_	_	_	[10]:-3
+5	home	_	_	NN	_	_	_	_	[10]:-3
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 4
+0	why	_	_	WRB	_	_	_	_	[12]:-4
+1	did	_	_	VBD	_	_	_	_	[12]:-4
+2	he	_	_	PRP	_	_	_	_	[12]:-4
+3	go	_	_	VB	_	_	_	_	[12]:-4
+4	in	_	_	RB	_	_	_	_	[12]:-4
+5	there	_	_	RB	_	_	_	_	[12]:-4
+6	?	_	_	.	_	_	_	_	[12]:-4
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 5
+0	he	_	_	PRP	_	_	_	_	[14]:-5
+1	opening	_	_	VBG	_	_	_	_	[16]:-5
+2	a	_	_	DT	_	_	_	_	[16]:-5
+3	box	_	_	NN	_	_	_	_	[16]:-5
+4	he	_	_	PRP	_	_	_	_	[16]:-5
+5	’s	_	_	VBZ	_	_	_	_	[16]:-5
+6	throwing	_	_	VBG	_	_	_	_	[18]:-5
+7	stuff	_	_	NN	_	_	_	_	[18]:-5
+8	out	_	_	RP	_	_	_	_	[18]:-5
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 6
+0	maybe	_	_	RB	_	_	_	_	[18]:-6
+1	it	_	_	PRP	_	_	_	_	[18]:-6
+2	is	_	_	VBZ	_	_	_	_	[18]:-6
+3	his	_	_	PRP$	_	_	_	_	[18]:-6
+4	house	_	_	NN	_	_	_	_	[18]:-6
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 7
+0	so	_	_	RB	_	_	_	_	[20]:-7
+1	looks	_	_	VBZ	_	_	_	_	[20]:-7
+2	like	_	_	IN	_	_	_	_	[20]:-7
+3	it	_	_	PRP	_	_	_	_	[22]:-7
+4	is	_	_	VBZ	_	_	_	_	[22]:-7
+5	his	_	_	PRP$	_	_	_	_	[22]:-7
+6	home	_	_	NN	_	_	_	_	[22]:-7
+7	’cause	_	_	IN	_	_	_	_	[22]:-7
+8	he	_	_	PRP	_	_	_	_	[22]:-7
+9	found	_	_	VBD	_	_	_	_	[22]:-7
+10	all	_	_	PDT	_	_	_	_	[22]:-7
+11	that	_	_	DT	_	_	_	_	[22]:-7
+12	stuff	_	_	NN	_	_	_	_	[22]:-7
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 8
+0	looks	_	_	VBZ	_	_	_	_	[24]:-8
+1	like	_	_	IN	_	_	_	_	[24]:-8
+2	he	_	_	PRP	_	_	_	_	[24]:-8
+3	’s	_	_	VBZ	_	_	_	_	[24]:-8
+4	gon	_	_	VBG	_	_	_	_	[24]:-8
+5	na	_	_	TO	_	_	_	_	[24]:-8
+6	go	_	_	VB	_	_	_	_	[24]:-8
+7	for	_	_	IN	_	_	_	_	[24]:-8
+8	a	_	_	DT	_	_	_	_	[24]:-8
+9	ride	_	_	NN	_	_	_	_	[24]:-8
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 9
+0	now	_	_	RB	_	_	_	_	[26]:-9
+1	he	_	_	PRP	_	_	_	_	[30]:-9
+2	’s	_	_	VBZ	_	_	_	_	[30]:-9
+3	walking	_	_	VBG	_	_	_	_	[30]:-9
+4	walking	_	_	VBG	_	_	_	_	[30]:-9
+5	walking	_	_	VBG	_	_	_	_	[30]:-9
+6	walking	_	_	VBG	_	_	_	_	[30]:-9
+7	walking	_	_	VBG	_	_	_	_	[30]:-9
+8	walking	_	_	VBG	_	_	_	_	[30]:-9
+9	walking	_	_	VBG	_	_	_	_	[30]:-9
+10	walking	_	_	VBG	_	_	_	_	[30]:-9
+11	walking	_	_	VBG	_	_	_	_	[30]:-9
+12	walking	_	_	VBG	_	_	_	_	[30]:-9
+13	walking	_	_	VBG	_	_	_	_	[30]:-9
+14	walking	_	_	VBG	_	_	_	_	[30]:-9
+15	walking	_	_	VBG	_	_	_	_	[32]:-9
+16	walking	_	_	VBG	_	_	_	_	[32]:-9
+17	walking	_	_	VBG	_	_	_	_	[32]:-9
+18	walking	_	_	VBG	_	_	_	_	[32]:-9
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 10
+0	right	_	_	UH	_	_	_	_	[38]:-10
+1	he	_	_	PRP	_	_	_	_	[40]:-10
+2	’s	_	_	VBZ	_	_	_	_	[40]:-10
+3	looking	_	_	VBG	_	_	_	_	[40]:-10
+4	at	_	_	IN	_	_	_	_	[40]:-10
+5	a	_	_	DT	_	_	_	_	[40]:-10
+6	big	_	_	JJ	_	_	_	_	[40]:-10
+7	snow	_	_	NN	_	_	_	_	[40]:-10
+8	pile	_	_	NN	_	_	_	_	[40]:-10
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 11
+0	he	_	_	PRP	_	_	_	_	[42]:-11
+1	’s	_	_	VBZ	_	_	_	_	[42]:-11
+2	walking	_	_	VBG	_	_	_	_	[42]:-11
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 12
+0	he	_	_	PRP	_	_	_	_	[44]:-12
+1	’s	_	_	VBZ	_	_	_	_	[44]:-12
+2	walking	_	_	VBG	_	_	_	_	[44]:-12
+3	and	_	_	CC	_	_	_	_	[44]:-12
+4	walking	_	_	VBG	_	_	_	_	[44]:-12
+5	and	_	_	CC	_	_	_	_	[44]:-12
+6	walking	_	_	VBG	_	_	_	_	[44]:-12
+7	walk	_	_	NN	_	_	_	_	[44]:-12
+8	laughs	_	_	NNS	_	_	_	_	[46]:-12
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 13
+0	he	_	_	PRP	_	_	_	_	[48]:-13
+1	’s	_	_	VBZ	_	_	_	_	[48]:-13
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 14
+0	he	_	_	PRP	_	_	_	_	[52]:-14
+1	’s	_	_	VBZ	_	_	_	_	[52]:-14
+2	getting	_	_	VBG	_	_	_	_	[52]:-14
+3	ready	_	_	JJ	_	_	_	_	[52]:-14
+4	to	_	_	TO	_	_	_	_	[52]:-14
+5	paint	_	_	VB	_	_	_	_	[52]:-14
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 15
+0	looks	_	_	VBZ	_	_	_	_	[56]:-15
+1	like	_	_	IN	_	_	_	_	[56]:-15
+2	there	_	_	EX	_	_	_	_	[58]:-15
+3	is	_	_	VBZ	_	_	_	_	[58]:-15
+4	something	_	_	NN	_	_	_	_	[58]:-15
+5	behind	_	_	<<<<<	_	_	_	_	[58]:-15
+6	there	_	_	<<<<<	_	_	_	_	[58]:-15
+7	maybe	_	_	RB	_	_	_	_	[62]:-15
+8	the	_	_	DT	_	_	_	_	[62]:-15
+9	seal	_	_	NN	_	_	_	_	[62]:-15
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 16
+0	he	_	_	PRP	_	_	_	_	[64]:-16
+1	’s	_	_	VBZ	_	_	_	_	[64]:-16
+2	painting	_	_	VBG	_	_	_	_	[64]:-16
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 17
+0	it	_	_	PRP	_	_	_	_	[68]:-17
+1	is	_	_	VBZ	_	_	_	_	[68]:-17
+2	like	_	_	IN	_	_	_	_	[68]:-17
+3	a	_	_	DT	_	_	_	_	[68]:-17
+4	mountain	_	_	NN	_	_	_	_	[68]:-17
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 18
+0	looks	_	_	VBZ	_	_	_	_	[70]:-18
+1	like	_	_	IN	_	_	_	_	[70]:-18
+2	he	_	_	PRP	_	_	_	_	[70]:-18
+3	’s	_	_	VBZ	_	_	_	_	[70]:-18
+4	painting	_	_	VBG	_	_	_	_	[70]:-18
+5	right	_	_	RB	_	_	_	_	[70]:-18
+6	now	_	_	RB	_	_	_	_	[70]:-18
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 19
+0	there	_	_	EX	_	_	_	_	[72]:-19
+1	is	_	_	VBZ	_	_	_	_	[72]:-19
+2	something	_	_	NN	_	_	_	_	[72]:-19
+3	behind	_	_	<<<<<	_	_	_	_	[72]:-19
+4	the	_	_	DT	_	_	_	_	[74]:-19
+5	seal	_	_	NN	_	_	_	_	[74]:-19
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 20
+0	the	_	_	DT	_	_	_	_	[76]:-20
+1	seal	_	_	NN	_	_	_	_	[76]:-20
+2	came	_	_	VBD	_	_	_	_	[78]:-20
+3	out	_	_	RP	_	_	_	_	[78]:-20
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 21
+0	he	_	_	PRP	_	_	_	_	[80]:-21
+1	stopped	_	_	VBD	_	_	_	_	[80]:-21
+2	painting	_	_	VBG	_	_	_	_	[80]:-21
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 22
+0	now	_	_	RB	_	_	_	_	[82]:-22
+1	he	_	_	PRP	_	_	_	_	[82]:-22
+2	’s	_	_	VBZ	_	_	_	_	[82]:-22
+3	done	_	_	VBN	_	_	_	_	[84]:-22
+4	with	_	_	IN	_	_	_	_	[84]:-22
+5	his	_	_	PRP$	_	_	_	_	[84]:-22
+6	picture	_	_	NN	_	_	_	_	[84]:-22
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 23
+0	and	_	_	CC	_	_	_	_	[84]:-23
+1	he	_	_	PRP	_	_	_	_	[84]:-23
+2	’s	_	_	VBZ	_	_	_	_	[84]:-23
+3	gon	_	_	VBG	_	_	_	_	[84]:-23
+4	na	_	_	TO	_	_	_	_	[84]:-23
+5	draw	_	_	VB	_	_	_	_	[84]:-23
+6	another	_	_	DT	_	_	_	_	[84]:-23
+7	seal	_	_	NN	_	_	_	_	[84]:-23
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 24
+0	he	_	_	PRP	_	_	_	_	[86]:-24
+1	’s	_	_	VBZ	_	_	_	_	[86]:-24
+2	painting	_	_	VBG	_	_	_	_	[86]:-24
+3	again	_	_	RB	_	_	_	_	[86]:-24
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 25
+0	he	_	_	PRP	_	_	_	_	[92]:-25
+1	’s	_	_	VBZ	_	_	_	_	[92]:-25
+2	fighting	_	_	VBG	_	_	_	_	[92]:-25
+3	with	_	_	IN	_	_	_	_	[92]:-25
+4	the	_	_	DT	_	_	_	_	[92]:-25
+5	seal	_	_	NN	_	_	_	_	[92]:-25
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 26
+0	I	_	_	PRP	_	_	_	_	[94]:-26
+1	do	_	_	VBP	_	_	_	_	[94]:-26
+2	n’t	_	_	<<<<<	_	_	_	_	[94]:-26
+3	know	_	_	VB	_	_	_	_	[94]:-26
+4	’cause	_	_	IN	_	_	_	_	[94]:-26
+5	he	_	_	PRP	_	_	_	_	[96]:-26
+6	thinks	_	_	VBZ	_	_	_	_	[96]:-26
+7	the	_	_	DT	_	_	_	_	[98]:-26
+8	seal	_	_	NN	_	_	_	_	[98]:-26
+9	is	_	_	VBZ	_	_	_	_	[98]:-26
+10	being	_	_	VBG	_	_	_	_	[98]:-26
+11	dangerous	_	_	JJ	_	_	_	_	[98]:-26
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 27
+0	but	_	_	CC	_	_	_	_	[98]:-27
+1	he	_	_	PRP	_	_	_	_	[98]:-27
+2	’s	_	_	VBZ	_	_	_	_	[98]:-27
+3	not	_	_	RB	_	_	_	_	[98]:-27
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 28
+0	he	_	_	PRP	_	_	_	_	[102]:-28
+1	’s	_	_	VBZ	_	_	_	_	[102]:-28
+2	painting	_	_	VBG	_	_	_	_	[102]:-28
+3	again	_	_	RB	_	_	_	_	[102]:-28
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 29
+0	he	_	_	PRP	_	_	_	_	[104]:-29
+1	’s	_	_	VBZ	_	_	_	_	[104]:-29
+2	sad	_	_	JJ	_	_	_	_	[104]:-29
+3	now	_	_	RB	_	_	_	_	[106]:-29
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 30
+0	why	_	_	WRB	_	_	_	_	[106]:-30
+1	is	_	_	VBZ	_	_	_	_	[106]:-30
+2	he	_	_	PRP	_	_	_	_	[106]:-30
+3	sad	_	_	JJ	_	_	_	_	[106]:-30
+4	?	_	_	.	_	_	_	_	[106]:-30
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 31
+0	the	_	_	DT	_	_	_	_	[108]:-31
+1	seal	_	_	NN	_	_	_	_	[108]:-31
+2	is	_	_	VBZ	_	_	_	_	[108]:-31
+3	sad	_	_	JJ	_	_	_	_	[108]:-31
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 32
+0	he	_	_	PRP	_	_	_	_	[116]:-32
+1	’s	_	_	<<<<<	_	_	_	_	[116]:-32
+2	threw	_	_	VBD	_	_	_	_	[116]:-32
+3	paint	_	_	NN	_	_	_	_	[116]:-32
+4	at	_	_	IN	_	_	_	_	[118]:-32
+5	the	_	_	DT	_	_	_	_	[120]:-32
+6	penguin	_	_	NN	_	_	_	_	[120]:-32
+7	's	_	_	POS	_	_	_	_	[120]:-32
+8	picture	_	_	NN	_	_	_	_	[120]:-32
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 33
+0	why	_	_	WRB	_	_	_	_	[124]:-33
+1	were	_	_	VBD	_	_	_	_	[124]:-33
+2	they	_	_	PRP	_	_	_	_	[124]:-33
+3	being	_	_	VBG	_	_	_	_	[124]:-33
+4	mean	_	_	JJ	_	_	_	_	[124]:-33
+5	to	_	_	<<<<<	_	_	_	_	[124]:-33
+6	each	_	_	DT	_	_	_	_	[124]:-33
+7	other	_	_	<<<<<	_	_	_	_	[124]:-33
+8	?	_	_	.	_	_	_	_	[124]:-33
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 34
+0	he	_	_	PRP	_	_	_	_	[126]:-34
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 35
+0	they	_	_	PRP	_	_	_	_	[132]:-35
+1	fighting	_	_	VBG	_	_	_	_	[134]:-35
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 36
+0	and	_	_	CC	_	_	_	_	[136]:-36
+1	he	_	_	PRP	_	_	_	_	[138]:-36
+2	being	_	_	VBG	_	_	_	_	[140]:-36
+3	silly	_	_	JJ	_	_	_	_	[140]:-36
+4	laughs	_	_	<<<<<	_	_	_	_	[142]:-36
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 37
+0	he	_	_	PRP	_	_	_	_	[144]:-37
+2	all	_	_	RB	_	_	_	_	[144]:-37
+3	over	_	_	IN	_	_	_	_	[144]:-37
+4	the	_	_	DT	_	_	_	_	[144]:-37
+5	seal	_	_	NN	_	_	_	_	[144]:-37
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 38
+0	he	_	_	PRP	_	_	_	_	[146]:-38
+1	’s	_	_	VBZ	_	_	_	_	[146]:-38
+2	getting	_	_	VBG	_	_	_	_	[148]:-38
+3	ready	_	_	JJ	_	_	_	_	[148]:-38
+4	to	_	_	TO	_	_	_	_	[148]:-38
+5	go	_	_	VB	_	_	_	_	[148]:-38
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 39
+0	he	_	_	PRP	_	_	_	_	[150]:-39
+1	’s	_	_	VBZ	_	_	_	_	[150]:-39
+2	poking	_	_	VBG	_	_	_	_	[150]:-39
+3	hisself	_	_	<<<<<	_	_	_	_	[150]:-39
+4	the	_	_	DT	_	_	_	_	[152]:-39
+5	seal	_	_	NN	_	_	_	_	[152]:-39
+6	is	_	_	VBZ	_	_	_	_	[152]:-39
+7	why	_	_	WRB	_	_	_	_	[154]:-39
+8	is	_	_	VBZ	_	_	_	_	[154]:-39
+9	he	_	_	PRP	_	_	_	_	[154]:-39
+10	doing	_	_	VBG	_	_	_	_	[154]:-39
+11	that	_	_	DT	_	_	_	_	[154]:-39
+12	?	_	_	.	_	_	_	_	[154]:-39
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 40
+0	he	_	_	PRP	_	_	_	_	[156]:-40
+1	’s	_	_	VBZ	_	_	_	_	[156]:-40
+2	gon	_	_	VBG	_	_	_	_	[156]:-40
+3	na	_	_	TO	_	_	_	_	[156]:-40
+4	go	_	_	VB	_	_	_	_	[156]:-40
+5	bye	_	_	UH	_	_	_	_	[156]:-40
+6	bye	_	_	UH	_	_	_	_	[156]:-40
+7	now	_	_	RB	_	_	_	_	[156]:-40
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 41
+0	he	_	_	PRP	_	_	_	_	[156]:-41
+1	’s	_	_	VBZ	_	_	_	_	[156]:-41
+2	going	_	_	VBG	_	_	_	_	[156]:-41
+
+# participantId = PIL035-C_65M
+# textType = Artist
+# cUnit = 42
+0	why	_	_	WRB	_	_	_	_	[160]:-42
+1	did	_	_	VBD	_	_	_	_	[160]:-42
+2	they	_	_	PRP	_	_	_	_	[160]:-42
+3	leave	_	_	VB	_	_	_	_	[162]:-42
+4	all	_	_	<<<<<	_	_	_	_	[164]:-42
+5	that	_	_	DT	_	_	_	_	[164]:-42
+6	paint	_	_	NN	_	_	_	_	[164]:-42
+7	on	_	_	<<<<<	_	_	_	_	[166]:-42
+8	the	_	_	DT	_	_	_	_	[166]:-42
+9	snow	_	_	NN	_	_	_	_	[166]:-42
+10	?	_	_	.	_	_	_	_	[166]:-42
